@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "skills": {
+    "agent-browser": {
+      "source": "vercel-labs/agent-browser",
+      "sourceType": "github",
+      "skillPath": "skills/agent-browser/SKILL.md",
+      "computedHash": "228f87d57035100d9dc6efcfc05aafd4b6e3962adacaa04b8217ab2fadb15dc8"
+    },
+    "efficient-literature-survey": {
+      "source": "namooubn/efficient-literature-survey",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "74313c6614ebb6ee04d878959f58700826db087aa4b973f16d9e8587abc7420b"
+    },
+    "find-skills": {
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "computedHash": "9e1c8b3103f92fa8092568a44fe64858de7c5c9dc65ce4bea8f168080e889cfd"
+    },
+    "paper-analyst": {
+      "source": "flyer-Li/paper-analyst",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "c1f9cab40a5b9c76e5d0eea691240edc769fb53d748cdb7b6f63bf42e797525d"
+    },
+    "pptx": {
+      "source": "anthropics/skills",
+      "sourceType": "github",
+      "skillPath": "skills/pptx/SKILL.md",
+      "computedHash": "2275e4d8dba1790d52f6619b3e2fed04edc948beef545a2ad18e4a1be644426d"
+    }
+  }
+}

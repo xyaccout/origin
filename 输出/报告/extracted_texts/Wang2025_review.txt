@@ -1,0 +1,716 @@
+FILE: A comprehensive review on the fretting wear of electrical contact interface.pdf
+LABEL: Wang2025_review
+=== TOTAL PAGES: 17 ===
+
+
+### FIRST 3 PAGES (Intro/Abstract)
+
+
+--- Page 1 ---
+
+Friction
+Review Article
+A comprehensive review on the fretting wear of electrical
+contact interface
+Dongwei Wang1,✉ , Jiankun Xu1, Fanyu Wang1, Yang Zhao1, Zaiyu Xiang2, Haohao Ding3
+Cite this article: Wang DW, Xu JK, Wang FY, et al. Friction 2025, 13(8): 9441012. https://doi.org/10.26599/FRICT.2025.9441012
+ABSTRACT: In the actual working process of the electronic
+connector, due to the influence of temperature changes and vibration
+and other factors, the electrical contact area will produce fretting wear
+behavior, resulting in the increase of contact resistance and finally the
+failure of the electronic connector, thus ensuring the normal operation
+of the electronic connector is of great significance to ensure the
+operational stability and reliability of the electronic system. In this
+work, the research progress of fretting wear related to electrical
+contact systems (ECS) in recent years is reviewed from five aspects, i.e.
+experimental research and analysis, modeling simulation and analysis,
+research and analysis of influencing factors, failure mechanism, and
+improvement measurement. In addition, some problems, thoughts,
+and suggestion on this issue are proposed. The purpose of this paper is to provide a new research idea for solving of wear problem
+in electrical contact, and to provide a useful design reference for the engineers of ECS.
+KEYWORDS: fretting; friction and wear; tribology; electrical contact system; electronic connector
+1 Introduction located, the plating choice of the contact material necessities to
+consider various variables, such as contact resistance, abrasion
+As a significant transitional connection in circuit association and resistance, vibration resistance, deformation behavior,
+sign transmission, electronic connectors are broadly utilized in environmental suitability, and so forth [16, 17]. The different
+communication equipment, rail transportation, aviation, nuclear plating materials due to their own properties will inevitably lead to
+power, and other significant fields [1−5]. Research reports state significant differences in the friction and wear performances, in
+that the Shenzhou spacecraft has equipped almost 500 this manner the examination on the plating material has gotten a
+arrangements of electrical connectors in the drive module and lot of consideration as of late [15, 17, 18]. In summary, the failure
+power supply framework alone. While for the nuclear electrical of electronic connector involves tribology, materials science,
+instrument control system, every control cabinet includes dynamics, electronics, physical chemistry, thermodynamics, and
+incalculable electrical connectors. The factual outcomes show that other disciplines [18]. Before fully comprehending the failure
+the connectors failure probability accounts for 40%–50% of the mechanisms of electronic connectors, a great deal of research is
+total number of electronic system failure cases [6]. Although the still required.
+electronic connector plays an important role in the electrical In reality, the exploration on electrical contact has a
+equipment, the current friction and wear problem of the background marked by over 100 years, and electrical contact has
+connectors in service is still very serious, which has become the gradually turned into a subject until the 1950s. After Holm altered
+focus of academic and industrial attention [7, 8]. the specialized material science of electrical contact in 1941 [19],
+Generally, in order to improve the wear degree and enhance with the rising intricacy of electronic frameworks, the electrical
+the stability of electrical contact system (ECS), the base metal of contact gradually attracted more and more consideration. In 1974,
+electrical contact equipment is usually coated with a layer of a paper on the electrical contact related to fretting wear was first
+plating, such as gold, silver, tin, nickel group materials, and other published at the IEEE Holm Conference [20]. Since then, the
+alloys [7, 9−12] , so as to cope with some serious environmental issues connected with fretting wear of ECS have attracted wide
+conditions [13−15]. Due to the different working circumstances attention. In summary, there are the following difficulties in the
+and operating conditions in which the electrical connectors are research work of this field:
+1 National Key Laboratory of Nuclear Reactor Technology, Nuclear Power Institute of China, Chengdu 610213, China. 2 School of Mechanical Engineering,
+Guangxi University, Nanning 530004, China. 3 School of Mechanical Engineering, Southwest Jiaotong University, Chengdu 610031, China.
+✉ Corresponding author. E-mail: dongwei1013@sina.cn
+Received: June 26, 2024; Revised: August 13, 2024; Accepted: September 22, 2024
+© The Author(s) 2025. This is an open access article under the terms of the Creative Commons Attribution 4.0 International License (CC BY 4.0,
+h ttp://creativecommons.org/licenses/by/4.0/).
+https://doi.org/10.26599/FRICT.2025.9441012
+
+--- Page 2 ---
+
+9441012-2 Wang DW, Xu JK, Wang FY, et al.
+(1) The wear of the ECS has time-varying characteristics, and technology, the surface topography, wear area, and element
+its wear mechanism varies with the friction contact materials, composition of the contact area are analyzed and tested.
+working conditions, and application stages. According to the relevant results, the phenomenon and
+(2) The interface wear behavior of the ECS has a cross-scale mechanism are further analyzed. According to the different test
+effect, as illustrated in Fig. 1. The essence of the electrical contact approaches, the tests can be divided into three ways, i.e. in-suit
+interface is the mutual contact between micro-asperities, thus the test, connector physical test, and small sample test. These test
+actual contact area is often less than 1% of the nominal contact approaches correspond to different research purposes, and the test
+area [3]. On the macro level, the interface displacement, electric difficulty, cost, and period are different as well.
+current, temperature, and vibration signals will vary during the (1) In-suit test
+electrical contact process, and these signals possess visible time- For the in-suit test of electronic connectors or ECS, the test
+varying characteristics under the coupling effect of mechanical- equipment for real-time signal acquisition is placed in the real
+electrical-thermal multi-physical fields. In addition, the wear work site of electrical connector, as shown in Fig. 2. This test
+behavior of interfacial micro-asperities and macro signal strategy can well mirror the failure cycle of electronic connectors
+characteristics interact with each other, and their potential in their functioning condition, and give thoughts to the
+relationship is not a simple linear superposition. Although the improvement of the reliability of electronic connectors.
+macroscopic displacement, electric current, and temperature Nonetheless, this sort of test approach frequently needs a long
+signals can be measured by sensors, the slip and damage of period, significant expense, and restricted working circumstances,
+microscopic contact areas are difficult to be quantitatively and can only duplicate certain or a few kinds of failure cases inside
+monitored in real time by experimental means [21]. a restricted test cycle. Therefore, this type of research work is
+(3) The surface microstructure of the ECS has strong relatively rare and occurs mainly in cases oriented towards
+randomness and uncertainty, and the friction interface is in a practical engineering applications [23]. EI Abdir et al. [24]
+dynamic change state during the friction process [22], resulting in conducted in-suit measurements on the electronic connectors in a
+the repeatability of the test cannot be guaranteed, thus it is difficult certain vehicle and obtained the real evolution data of the contact
+to deeply understand the friction and wear characteristics of the resistance of the connectors, which can be used to evaluate the
+ECS. reliability of the connectors.
+Nowadays, the research results on the fretting wear (2) Connector physical test
+characteristics of ECS are scattered in various literatures, and there Compared with the in-suite test, the connector physical test is
+are few reviews on fretting wear of ECS in recent years. To this to isolate the electronic connector structure from the real
+end, this work intends to elaborate the research status of fretting electronic system, by laying out a particular test bench to
+wear of ECS from five aspects, i.e. experimental research and reproduce the different working circumstances, such as vibration
+analysis, modeling simulation and analysis, influencing factors environment, temperature environment, humidity environment,
+research and analysis, failure mechanism, and improvement or corrosion environment, etc. This sort of test strategy is more
+measurements. This work aims to give new exploration thoughts general, and it is of incredible importance to comprehend the
+entire failure process of connectors and the effect of different
+to most of analysts, yet additionally give valuable design references
+working factors. Zhang and Flowers [25] established a connector
+for engineers.
+test device to study the influence of axial vibration on fretting wear
+2 Experimental research and analysis of electronic connectors. Flowers et al. [26] established a
+connector test setup with 6 pairs of friction pairs, and
+As a fundamental examination strategy, experimental analysis is systematically explored the relationship between axial/lateral
+helpful to comprehend the wear characteristics and key vibration and fretting wear. In addition, Fu et al. [27] also
+influencing factors of fretting wear of ECS, and can give direct conducted relevant experimental research on the friction fretting
+proof for the theoretical analysis, simulation modeling, and characteristics of electric vehicle connectors. Visibly, according to
+mechanism discussion. According to the purpose of the test, the the different purposes of research, the test setup built are also
+research work on the ECS fretting wear mainly includes the different. Table 1 lists the relevant research work on the connector
+evaluation of the electrical contact wear characteristics, and the physical test which has been published recently.
+analysis of the influence of different factors (environmental (3) Small sample test
+factors, material factors, and structural factors, etc.) on the Compared with the above two test methods, the small sample
+electrical contact stability. Experimental test commonly focuses on test method starts from the material itself. By constructing a
+the variation of contact signal (voltage, current, and resistance), customized test device based on a traditional friction test device,
+relative displacement of contact area, normal force, friction force, such as the pin-on-disc or ball-on-disc contact configuration, the
+vibration acceleration, and surface temperature in real time during effect of some influencing factors on surface interface tribological
+the test. After the test, combined with the surface analysis properties, circuit signal properties, and fatigue failure
+Fig. 1 Cross-scale model of the electrical contact interface.
+Friction, 2025, 13(8): 9441012
+
+--- Page 3 ---
+
+A comprehensive review on the fretting wear of electrical contact interface 9441012-3
+conducted a specific analysis of the influence factors including
+material factors, environmental factors, and vibration factors, and
+provided an important reference for the material selection and
+failure mechanism analysis of connectors. Fouvry et al. [39−41]
+from École Centrale de Lyon established a test bench which was
+characterized by a crossed-cylinders configuration to simulate the
+contact state of electronic connectors. The influences of coating
+characteristics, environmental factors, and vibration factors on the
+fretting wear behavior of connectors were discussed, and the
+criteria for connector failure were established. In addition, many
+well-known universities and research institutions have built their
+own small sample test set-up for the simulation of connector
+fretting wear, as illustrated in Fig. 3. Visibly, the small sample test
+provides an important means for understanding the fretting
+failure mechanism of electronic connectors, and the research
+results obtained on this basis will have a positive and beneficial
+impact on engineering applications. Table 2 lists the research work
+on the small sample test with different contact configurations.
+Fig. 2 In-suit test diagram of vehicle electronic connector.
+3 Modeling and simulation analysis
+characteristics is explored. Song and Schinow [37] built a ball-on-
+With the enhancement of computer performance and the
+plate contact set-up to explore the relationship between friction, maturity of finite element analysis algorithm, the contact behavior
+wear, and contact resistance of silver-plated electronic connectors. simulation of electronic connectors has received a lot of attention,
+Ren et al. [38] built the ball-on-plate contact test bench, and which provides an important reference for understanding the
+Table 1 Relevant research work on the connector physical test
+Connector type Study aim Reference
+Physical contact (PC) connector Study the physical characteristics of vibration-induced fretting wear [26]
+High power automotive connectors Study the change of contact resistance caused by vibration [27]
+Sub-miniature A (SMA) connector Study the influence of fretting wear on electrical performance [28]
+Study the influence of the closing amount of electrical connector contacts on fretting
+YXXP circular aerospace electrical connector [29]
+wear under a vibration environment
+Type-M circular double-pin electrical connector Detect the fretting wear of the connector by ultrasonic detection technology [30]
+Type-M round two-pin electrical connectors Identification and sensing of wear debris generated from fretting wear [31]
+Study the quantitative correlations between fretting wear and the evolution of DC
+Radio frequency (RF) connectors [32]
+and phase-noise parameters
+Coaxial connector Study the vibration induced fretting in degraded contact interface [33]
+Audio-jack electronic connectors Wear analysis and verification of metallic terminals [34]
+Eyed-on (EON) connectors Contact performance of electronic EON connectors under axial vibration [35]
+Junior power timer (JPT) electric connector Electrical contact failure of JPT electric connectors under multiple stresses [36]
+Fig. 3 Small sample electrical contact tribological test with ball-on-plate configurations [43, 44], crossed-cylinders configuration [45], pin-on-plate configuration [21],
+ring-to-ring configuration [46], and rod-to-rod configuration [47]. Reproduced with permission from Ref. [21], © Elsevier B. V. 2017; Ref. [43], © Elsevier B. V. 2014; Ref.
+[44], © Elsevier B. V. 2017; Ref. [45], © Elsevier B. V. 2019; Ref. [46], © Elsevier B. V. 2015; Ref. [47], © Elsevier Ltd. 2016..
+https://doi.org/10.26599/FRICT.2025.9441012
+
+--- Page 6 (mid 30%) ---
+
+9441012-6 Wang DW, Xu JK, Wang FY, et al.
+is concerned. Combing with the accelerated degradation testing on the electrical contact performance subject to fretting wear, as
+(ADT) and statistical analysis method, some models which can shown in Fig. 6. Jiang et al. [88] numerically studied the wear
+effectively assess the useful remain life (URL) have been proposed characteristics of a sliding-based representative electrical
+as well [76, 77]. connector by using the Archard wear model, they proposed a
+The solution of simplified mathematical has an important prediction model to evaluate the electrical connector endurance
+reference significance for understanding the dynamic behavior of (ECE) based on the contact stress and geometrical changes during
+the ECS, and can solve and analyze the multi-physical field effect the wear process. Yuan et al. [89] introduced surface roughness
+according to the coupling dynamic equation, and accordingly and micro-asperities shape into the electric contact surface, and
+beneficial for establishing the internal relationship among the established an electrical contact simulation method based on
+dynamics, heat, and electricity of ECS [78, 79]. However, due to Archard wear equation. By modifying the wear coefficient of the
+the simplification of the real connector to some extent, the model, the wear degree of the silver coating was predicted
+mathematical model cannot thoroughly reflect the real structural successfully. Zhang et al. [49] established a three-dimensional
+characteristics of the connector, thus the research results have (3D) fretting wear model by introducing the elastoplastic
+certain limitations in practical engineering applications. constitutive model of AgNi 10 . The calculation of the wear profile
+(2) Finite element analysis and wear volume was based on an energy dissipation wear model
+Taking into account that the inner structure of electrical through the UMESHMOTION subroutine. The ECR endurance,
+connector is relatively complicat
+
+--- Page 9 (mid 50%) ---
+
+A comprehensive review on the fretting wear of electrical contact interface 9441012-9
+resistance joule heat, and arc heat, and the resulting oxides will
+cause the contact resistance and temperature to rise, and
+accordingly destroy the surface film structure and lead to the
+lubrication failure. When some oxide fragments are detached
+from the surface, they will cause the occurrence of serious abrasive
+wear [24, 25]. In addition, the Joule heat caused by the current will
+soften the surface layer of the composite material and inhibit the
+bonding between the friction film and the base material, thus
+affecting the tribological characteristics. In summary, the effect of
+current on the electrical contact interface is relatively complicated,
+which can not only affect the properties of the contact material
+through chemical action, but also produce physical effects, which
+jointly affect the tribological properties and electrical properties of
+the contact surface. According to the present research results, with
+the increase of the electric current, the interface friction coefficient
+decreases, and the wear amount increases. However, the research
+results of Poljanec et al. [102] showed that whether the electric
+current would definitely have a negative effect on the contact
+interface also depends on the material parameters of the contact
+pair.
+(6) Vibration effect
+Under vibration excitation, fretting wear characteristics of
+electronic connectors are most widely studied, and the focus is on
+axial vibration and transverse vibration [26, 81−83]. Flowers et al.
+[26, 27, 81, 82] considered the effect of lateral vibration on fretting
+corrosion and introduced a transfer function as a criterion for a
+given connector system at a specified frequency. Ibrahim et al.
+[103] developed a technique to evaluate the frictional wear
+characteristics of the connector contact interface under vibration.
+It can be seen that fretting wear caused by vibration environment
+is considered to be the key factor
+
+--- Page 12 (mid 70%) ---
+
+9441012-12 Wang DW, Xu JK, Wang FY, et al.
+temperature resistance, and other capabilities. However, the cost excellent lubricating performance under both low and high load
+of precious metal should also be considered comprehensively. In conditions, as shown in Fig. 14. With the effect of current, the
+addition, multi-component nickel alloy coating is generally used breakdown of the absorbed ion layers near the electrified contact
+with high temperature resistance, corrosion resistance, and interface was main reason for the low contact resistance, as shown
+electromagnetic interference resistance. The coating has low in Fig. 15.
+resistivity, small contact resistance, and good welding Nowadays, new two-dimensional material, such as graphene,
+performance, which has a good potential in improving the has attracted wide attention due to its excellent thermal
+reliability of electrical contact [110]. According to the above conductivity, optical, mechanical properties, good electrical
+analysis, the selection of appropriate coating is of great conductivity, and excellent friction and wear properties [119].
+significance to the electrical contact reliability, and the selection of Berman et al. [120] deposited graphene on the gold substrate,
+coating should be comprehensively considered from the aspects of which was slide against titanium nitride ball. They found that the
+application environment, cost, and purpose of use [10, 16]. graphene could significantly improve the tribological behavior by
+(2) Coating surface modification reducing both friction (by factor of 2–3) and wear (by 2 orders).
+Studies have shown that there is a correlation between wear rate In addition, the graphene could stable and low the electrical
+and electrical contact life. The researchers believe that many of the resistance at the interface regardless of the test environment. Cao
+measures used to improve the wear of bearing materials can also et al. [121] also found that the Ag/graphene composite coatings
+be ap
+
+### LAST 3 PAGES (Discussion/Conclusion)
+
+
+--- Page 15 ---
+
+A comprehensive review on the fretting wear of electrical contact interface 9441012-15
+response. In: Proceedings of the IEEE 61st Holm Conference on [53] Liu X L, Cai Z B, He J F, Peng J F, Zhu M H. Effect of elevated
+Electrical Contacts, 2015: 22–28. temperature on fretting wear under electric contact. Wear 376:
+[33] Li Q Y, Gao J C, Flowers G T, Yi W, Jackson R L, Hamilton M. 643–655 (2017)
+Investigation on vibration induced fretting in degraded contact [54] Noh H J, Kim J W, Lee S M, Jang H. Effect of grain size on the
+interface. Microelectron Reliab 139: 114794 (2022) electrical failure of copper contacts in fretting motion. Tribol Int
+[34] Hsu S W, Liao K C. Wear analysis and verification of metallic 111: 39–45 (2017)
+terminals for electronic connectors. Eng Fail Anal 25: 71–80 (2012) [55] Esteves M, Ramalho A, Ramos F. Electrical performance of textured
+[35] Wu B-H, Lee C-Y, Chiang Y C, Cao S Z, Cao X, Zhang G D, Zhou S stainless steel under fretting. Tribol Int 110: 41–51 (2017)
+P, Wang B Q. Study on the contact performance of electronic EON [56] Han D W, Kim H K. Effect of normal forces on fretting corrosion of
+connectors under axial vibration. IEEE Trans Compon, Packag tin-coated electrical contacts. Microelectron Reliab 79: 321–327
+Manufact Technol 8(12): 2090–2097 (2018) (2017)
+[36] Liu X L, Hu S X, Xiao Q, Deng G H, Zheng Y T, Gao M S, Zhang D, [57] Kim M J, Kim H K. Effects of temperature and span amplitude on
+Cao H Y, Wang Z, Chen D Y, et al. An investigation of the electrical fretting corrosion behavior of tin-plated electrical contacts.
+contact failure of JPT electric connectors used in automobiles under Microelectron Reliab 69: 80–87 (2017)
+multiple stresses. Wear 552: 205458 (2024) [58] Park Y W, Ramesh Bapu G N K, Lee K Y. Studies of tin coated brass
+[37] Song J, Schinow V. Correlation between friction and wear contacts in fretting conditions under different normal loads and
+properties and electrical performance of silver coated electrical frequencies. Surf Coat Technol 201(18): 7939–7951 (2007)
+connectors. Wear 330: 400–405 (2015) [59] Park Y W, Sankara Narayanan T S N, Lee K Y. Fretting corrosion of
+[38] Ren W B, Zhang X, Meng X X. Fretting behavior of gold-plated tin-plated contacts. Tribol Int 41(7): 616–628 (2008)
+contact materials used in high-frequency vibration and different [60] Beloufa A. Conduction degradation by fretting corrosion
+temperature environment. IEEE Trans Compon Packag Manuf phenomena for contact samples made of high-copper alloys. Tribol
+Technol 7(4): 572–581 (2017) Int 43(11): 2110–2119 (2010)
+[39] Fouvry S, Jedrzejczyk P, Chalandon P. Introduction of an [61] Park C, Jung D, Chun E J, Ahn S, Jang H, Kim Y J. Effect of laser
+exponential formulation to quantify the electrical endurance of shock peening without coating on fretting corrosion of copper
+contacts. Appl Surf Sci 514: 145917 (2020)
+micro-contacts enduring fretting wear: Application to Sn, Ag and
+[62] Pompanon F, Fouvry S, Alquier O. Influence of the relative
+Au coatings. Wear 271(9–10): 1524–1534 (2011)
+[40] Hannel S, Fouvry S, Kapsa P, Vincent L. The fretting sliding humidity and H 2 S - SO 2 polluted air on the fretting wear behavior
+of silver-plated electrical contacts. Wear 508: 204455 (2022)
+transition as a criterion for electrical contact performance. Wear
+[63] Laporte J, Fouvry S, Alquier O. Prediction of electrical contact
+249(9): 761–770 (2001)
+resistance failure of Ag/Ag plated contact subjected to complex
+[41] Jedrzejczyk P, Fouvry S, Chalandon P. A fast methodology to
+fretting-reciprocating sliding. Wear 376: 656–669 (2017)
+quantify electrical-contact behaviour under fretting loading
+[64] Fouvry S, Liskiewicz T, Kapsa P, Hannel S, Sauger E. An energy
+conditions. Wear 267(9–10): 1731–1740 (2009)
+description of wear mechanisms and its applications to oscillating
+[42] Tian H, Saka N, Rabinowicz E. Fretting failure of electroplated gold
+sliding contacts. Wear 255(1–6): 287–298 (2003)
+contacts. Wear 142(2): 265–289 (1991)
+[65] Du J B, Lu M C, Fang J M, Li W, Chen D X. Current-carrying
+[43] Ren W B, Du Y W, Cui L, Wang P, Song J. Research on fretting
+friction behavior and wear mechanism of Ag coatings by rotary
+Regimes of gold-plated copper alloy electrical contact material
+spray deposition. Wear 546: 205367 (2024)
+under different vibration amplitude and frequency combinations.
+[66] Kogut L, Etsion I. A finite element based elastic-plastic model for
+Wear 321: 70–78 (2014)
+the contact of rough surfaces. Tribol Trans 46(3): 383–390 (2003)
+[44] Liu X L, Cai Z B, Liu S B, Peng J F, Zhu M H. Effect of roughness on
+[67] Ravelo B. Multiphysics analysis of pin-socket electrical dynamic
+electrical contact performance of electronic components.
+contact susceptibility under vibration stress. IEEE Trans
+Microelectron Reliab 74: 100–109 (2017)
+Electromagn Compat 61(2): 344–351 (2019)
+[45] Pompanon F, Laporte J, Fouvry S, Alquier O. Normal force and
+[68] Xu L, Ling S, Li D, Zhai G. Vibration-induced dynamic
+displacement amplitude influences on silver-plated electrical
+characteristics modeling of electrical contact resistance for
+contacts subjected to fretting wear: A basic friction energy–contact
+connectors. Microelectron Reliab 114: 113868 (2020)
+compliance formulation. Wear 426: 652–661 (2019)
+[69] Fu R J, Choe S Y, Jackson R L, Flowers G T, Kim D. Modeling and
+[46] Trinh K E, Tsipenyuk A, Varenberg M, Rosenkranz A, Souza N,
+analysis of vibration-induced changes in connector resistance of
+Mücklich F. Wear debris and electrical resistance in textured Sn-
+high power electrical connectors for hybrid vehicles. Mech Based
+coated Cu contacts subjected to fretting. Wear 344: 86–98 (2015)
+Des Struct Mach 40(3): 349–365 (2012)
+[47] Sung I H, Kim J W, Noh H J, Jang H. Effect of displacement and [70] Esteves M, Ramalho A, Ramos F. A synergetic model to predict the
+humidity on contact resistance of copper electrical contacts. Tribol wear in electric contacts. Tribol Lett 64(2): 21 (2016)
+Int 95: 256–261 (2016) [71] Li Y H, Shen F, Ke L L. Multi-physics electrical contact analysis
+[48] Zhang C Z, Shen F, Ke L L. A comparative study on the electrical considering the electrical resistance and Joule heating. Int J Solids
+contact behavior of CuZn40 and AgCu10 alloys under fretting wear: Struct 256: 111975 (2022)
+Effect of current load. Tribol Int 194: 109523 (2024) [72] Zhang H B, Wu X H, Wang W Z. Modeling contact of Au-coated
+[49] Zhang C Z, Shen F, Ke L L. Electrical contact resistance endurance sphere with rigid flat: Electrical contact resistance, adhesive wear
+of AgNi10 alloy under fretting wear: Experiment and numerical and friction. Int J Mech Sci 246: 108152 (2023)
+prediction. Wear 530: 205009 (2023) [73] Ling S, Xu L, Li D, Zhai G. Fretting wear reliability assessment
+[50] Liskiewicz T W, Kubiak K J, Mann D L, Mathia T G. Analysis of methodology of gold-plated electrical connectors considering
+surface roughness morphology with TRIZ methodology in manufacture parameters distribution. Microelectron Reliab 114:
+automotive electrical contacts: Design against third body fretting- 113787 (2020)
+corrosion. Tribol Int 143: 106019 (2020) [74] Shukla A, Martin R, Probst R, Song J. Comparison of different
+[51] Meng Y, Ren W B, Han Y C, Zhang C. Effects of current load on statistical methods for prediction of lifetime of electrical connectors
+wear and melt erosion of electrical contacts under fretting with short term tests. Microelectron Reliab 150: 115216 (2023)
+condition. Tribol Int 194: 109511 (2024) [75] Zhong L Q, Fan X, Han K K, Chen W H, Qian P. A degradation
+[52] Ren W B, Wang P, Fu Y H, Pan C F, Song J. Effects of temperature model for separable electrical contacts based on the failure caused
+on fretting corrosion behaviors of gold-plated copper alloy by surface oxide film. Microelectron Reliab 139: 114832 (2022)
+electrical contacts. Tribol Int 83: 1–11 (2015) [76] Sun B, Li Y, Wang Z L, Ren Y, Feng Q, Yang D Z, Lu M S, Chen X
+https://doi.org/10.26599/FRICT.2025.9441012
+
+--- Page 16 ---
+
+9441012-16 Wang DW, Xu JK, Wang FY, et al.
+Y. Remaining useful life prediction of aviation circular electrical [94] Li Y H, Shen F, Ali Güler M, Ke L L. Modeling multi-physics
+connectors using vibration-induced physical model and particle electrical contact on rough surfaces considering elastic-plastic
+filtering method. Microelectron Reliab 92: 114–122 (2019) deformation. Int J Mech Sci 269: 109066 (2024)
+[77] Song J, Shukla A, Probst R. Prediction of failure in time (FIT) of [95] Park Y W, Sankara Narayanan T S N, Lee K Y. Effect of fretting
+electrical connectors with short term tests. Microelectron Reliab 138: amplitude and frequency on the fretting corrosion behaviour of tin
+114684 (2022) plated contacts. Surf Coat Technol 201(6): 2181–2192 (2006)
+[78] Li Y H, Shen F, Ali Güler M, Ke L L. An efficient method for electro- [96] Park Y W, Narayanan T S N S, Lee K Y. Effect of temperature on
+thermo-mechanical coupling effect in electrical contact on rough the fretting corrosion of tin plated copper alloy contacts. Wear 262
+surfaces. Int J Heat Mass Transf 226: 125492 (2024) (3–4): 320–330 (2007)
+[79] Dai H C, Shen F, Li Y H, Ke L L. Sliding electrical contact model [97] Narayanan T S N S, Park Y W, Lee K Y. Fretting corrosion of
+considering frictional and joule heating. Acta Mech Solida Sin 37(6): lubricated tin plated copper alloy contacts: Effect of temperature.
+823–836 (2024) Tribol Int 41(2): 87–102 (2008)
+[80] Angadi S V, Jackson R L, Pujar V, Tushar M R. A comprehensive [98] Pompanon F, Fouvry S, Alquier O. Influence of humidity on the
+review of the finite element modeling of electrical connectors endurance of silver-plated electrical contacts subjected to fretting
+including their contacts. IEEE Trans Compon Packag Manuf wear. Surf Coat Technol 354: 246–256 (2018)
+Technol 10(5): 836–844 (2020) [99] Adibnazari S, Hoeppner D W. A fretting fatigue normal pressure
+[81] Flowers G T, Xie F, Bozack M J, Horvath R, Malucci R D, Rickett B threshold concept. Wear 160(1): 33–35 (1993)
+I. Modeling early stage fretting of electrical connectors subjected to [100]Park Y W, Ramesh Bapu G N K, Lee K Y. The influence of current
+random vibration. IEEE Trans Compon Packag Technol 28(4): load on fretting of electrical contacts. Tribol Int 42(5): 682–689
+721–727 (2005) (2009)
+[82] Chen C, Flowers G T, Bozack M, Suhling J, Rickett B I, Malucci R D, [101]
+a
+R
+n
+e
+d
+n W
+fre t
+B
+ti
+,
+n
+W
+g
+a
+c
+n
+o
+g
+rr
+P
+o
+,
+s i
+S
+o
+o
+n
+n g
+o f
+J ,
+g
+Z
+o
+h
+ld
+a
+-
+i
+p
+G
+la t
+F
+e
+.
+d
+E f
+e
+f
+l
+e
+e
+c
+c
+t
+t
+s
+r i
+o
+c
+f
+a l
+c u
+co
+rr
+n
+e
+t
+n
+a
+t
+c t
+lo
+s.
+a
+T
+d
+r
+o
+ib
+n
+o
+w
+l
+e
+In
+ar
+t
+Manlapaz C. (2008) Modeling and analysis of a blade/receptacle
+70: 75–82 (2014)
+pair for the prediction of vibration-induced fretting degradation. In:
+[102]Poljanec D, Kalin M, Kumar L. Influence of contact parameters on
+Proceedings of the 54th IEEE Holm Conference on Electrical
+the tribological behaviour of various graphite/graphite sliding
+Contacts, 2008: 276–283.
+electrical contacts. Wear 406: 75–83 (2018)
+[83] Xie F, Flowers G T, Chen C, Bozack M J, Suhling J C, Rickett B I,
+[103]Ibrahim R D, Chen C, Flowers G T. (2010) Modeling and analysis
+Malucci R D, Manlapaz C. Analysis and prediction of vibration-
+of a blade/receptacle pair for the prediction of thermal cycling and
+induced fretting motion in a blade/receptacle connector pair. IEEE
+temperature dependent vibration driven fretting corrosion. In:
+Trans Comp Packag Technol 32(3): 585–592 (2009)
+Proceedings of the 56th IEEE Holm Conference on Electrical
+[84] Chen C, Flowers G T, Bozack M, Suhling J. (2009) Modeling and
+Contacts, 2010: 1–7.
+analysis of a connector system for the prediction of vibration-
+[104]Liu X L, Cai Z B, Cui Y, Liu S B, Xu X J, Zhu M H. Effect of
+induced fretting degradation. In: Proceedings of the 55th IEEE
+different atmospheres on the electrical contact performance of
+Holm Conference on Electrical Contacts, 2009: 131–137.
+electronic components under fretting wear. J Phys D: Appl Phys 51
+[85] Monnier A, Froidurot B, Jarrige C, Meyer R, Teste P. (2005) A
+(15): 155302 (2018)
+mechanical, electrical, thermal coupled-field simulation of a sphere-
+[105]Gao J C, Chen C, Flowers G T, Jackson R L, Bozack M J. (2010) The
+plane electrical contact. In: Proceedings of the 51st IEEE Holm
+influence of particulate contaminants on vibration-induced fretting
+Conference on Electrical Contacts, 2005: 224–231.
+degradation in electrical connectors. In: Proceedings of the 56th
+[86] Shen F, Ke L L. Numerical study of coupled electrical-thermal-
+IEEE Holm Conference on Electrical Contacts, 2010: 1–5.
+mechanical-wear behavior in electrical contacts. Metals 11(6): 955
+[106]Wang W Z, Sui Y J, Ge X Y, Zhang H B. An efficient method for
+(2021)
+solving electrical constriction resistance of rough surfaces. Tribol
+[87] He W X, Feng Y, Wu S L, Wu K, Ye J X, Wang W. Numerical
+Int 197: 109808 (2024)
+simulation on the effect of current intensity on electrical contact
+[107]He L P, Cai Z B, Peng J F, Deng W L, Li Y, Yang L Y, Zhu M H.
+performance of electrical connectors subject to micro-slip wear.
+Effects of oxidation layer and roughness on the fretting wear
+Wear 542: 205270 (2024)
+behavior of copper under electrical contact. Mater Res Express 6(12):
+[88] Jiang X J, Pan F Q, Shao G Q, Huang J, Hong J, Zhou A C.
+1265e3 (2019)
+Prediction of electrical contact endurance subject to micro-slip [108]Bryant M D. (1993) Resistance buildup in electrical connectors due
+wear using friction energy dissipation approach. Friction 7(6):
+to fretting corrosion of rough surfaces. In: Proceedings of the IEEE
+537–550 (2019)
+Holm Conference on Electrical Contacts, 1993: 178–190.
+[89]
+p
+Y
+r
+u
+e
+a
+d
+n
+ic t
+H
+ion
+M
+o
+,
+f t
+S
+h
+o
+e
+n g
+we
+J
+a
+,
+r
+S
+o
+c
+n
+hi n
+si
+o
+lv
+w
+er -
+V
+co
+.
+a
+S
+te
+im
+d
+u
+e
+l
+l
+a
+e
+t
+c
+i
+t
+o
+r
+n
+ica
+m
+l c
+e
+o
+th
+n
+o
+ta
+d
+c
+o
+ts
+lo g
+w
+y
+ith
+fo
+a
+r [109]
+f
+H
+at
+u
+i
+a
+g
+n
+u
+g
+e
+B
+li
+,
+f e
+Li
+e
+X
+sti m
+B,
+a t
+Z
+io
+e
+n
+ng
+o
+Z
+n
+, C
+fr
+h
+e
+e
+tt
+n
+in
+N
+g
+B
+w
+.
+e a
+M
+r
+e c
+fo
+h
+r
+an
+m
+ica
+ic
+l
+r o
+b
+-
+e
+r
+h
+e
+a
+c
+v
+t
+i
+a
+o
+n
+r
+g u
+a
+l
+n
+a
+d
+r
+sphere/flat configuration. IEEE Trans Compon Packag Manuf electrical connector. Microelectron Reliab 66: 106–112 (2016)
+Technol 8(3): 364–374 (2018) [110]Jia Y, Lai J P, Yu J X, Qi H M, Zhang Y F, He H T. Tribological
+[90] Lv Y K, Li J G, Zhang X M, Pang G L, Liu Q. Simulation study on behaviors of electroless nickel-boron coating on titanium alloy
+pollution accumulation characteristics of XP13-160 porcelain surface. Chin J Mech Eng 37(1): 13 (2024)
+suspension disc insulators. IEEE Trans Dielectr Electr Insul 23(4): [111]Wang D W, Li F Q, Huang Q C, Wang F Y. Improvement of
+2196–2206 (2016) current-carrying tribological behaviour via laser surface texture.
+[91] Ghaednia H, Jackson R L, Gao J C. (2014) A third body contact Surf Eng 39(5): 572–583 (2023)
+model for particle contaminated electrical contacts. In: Proceedings [112]Chudnovsky B H. (2005) Lubrication of electrical contacts. In:
+of the IEEE 60th Holm Conference on Electrical Contacts, 2014: Proceedings of the 51st IEEE Holm Conference on Electrical
+1–5. Contacts, 2005: 107–114.
+[92] Lee K Y, Jeong D K, Kim J H. Simulational study of electrical [113]Lin F H, Xia Y Q, Feng X. Conductive and tribological properties of
+contact degradation under fretting corrosion. Tribol Int 44(12): TiN-Ag composite coatings under grease lubrication. Friction 9(4):
+1651–1658 (2011) 774–788 (2021)
+[93] Wang K, Su B, Ta W R, Zhou Y H. Electro-mechanical contact [114]Zhou Y X, Liu J J, Li X M, Chong H, Han B, Bai Q H. On the
+behavior of rough surfaces in extreme temperature. Tribol Int 192: electric behaviour of conductive grease inside the contact zone.
+109306 (2024) Friction 12(4): 683–697 (2024)
+Friction, 2025, 13(8): 9441012
+
+--- Page 17 ---
+
+A comprehensive review on the fretting wear of electrical contact interface 9441012-17
+[115]Jia J J, Yang G B, Zhang C L, Zhang S M, Zhang Y J, Zhang P Y. different machine learning algorithms. Friction 12(6): 1250–1271
+Effects of magnetic ionic liquid as a lubricant on the friction and (2024)
+wear behavior of a steel-steel sliding contact under elevated [124]Kovalev A, Tian Y, Meng Y G. Prediction of ball-on-plate friction
+temperatures. Friction 9(1): 61–74 (2021) and wear by ANN with data-driven optimization. Friction 12(6):
+[116]Cai M R, Yu Q L, Liu W M, Zhou F. Ionic liquid lubricants: When 1235–1249 (2024)
+chemistry meets tribology. Chem Soc Rev 49(21): 7753–7818 (2020) [125]Paturi U M R, Palakurthy S T, Reddy N S. The role of machine
+[117]Bresme F, Kornyshev A A, Perkin S, Urbakh M. Electrotunable learning in tribology: A systematic review. Arch Comput Meth Eng
+friction with ionic liquid lubricants. Nat Mater 21(8): 848–858 30(2): 1345–1397 (2023)
+(2022) [126]Zhao Y X, Lin L Y, Schlarb A K. Artificial neural network
+[118]Huang W, Kong L L, Wang X L. Electrical sliding friction lubricated accomplished prediction on tribology–A promising procedure to
+with ionic liquids. Tribol Lett 65(1): 17 (2016) facilitate the tribological characterization of polymer composites.
+[119]Novoselov K S, Geim A K, Morozov S V, Jiang D, Zhang Y, Wear 532: 205106 (2023)
+Dubonos S V, Grigorieva I V, Firsov A A. Electric field effect in
+atomically thin carbon films. Science 306(5696): 666–669 (2004) Dongwei Wang received his Ph.D. degree in
+[120]Berman D, Erdemir A, Sumant A V. Graphene as a protective mechanical design and theory from Southwest
+coating and superior lubricant for electrical contacts. Appl Phys Lett Jiaotong University, China, in 2019. He joined
+105(23): 231907 (2014) the Dynamic and Control Group, School of
+[121]Cao Z F, Li R, Shou M J, Luo R, Wei B, Wang T. Mechanical Engineering, University of Liverpool, UK from
+properties and tribological behaviors of Ag/graphene composite 2017 to 2018. He is currently a senior engineer
+coating under sliding friction and current-carrying fretting. Tribol in Science and Technology on Reactor System
+Int 197: 109811 (2024) Design Technology Laboratory, Nuclear Power
+[122]Cao Z F, Xia Y Q, Chen C, Zheng K, Zhang Y. A synergetic strategy Institute of China. Moreover, he serves as the
+based on laser surface texturing and lubricating grease for deputy director of the Research and
+improving the tribological and electrical properties of Ag coating Development Department of the Instrument Control Engineering
+under current-carrying friction. Friction 9(5): 978–989 (2021) Center, Nuclear Power Institute of China. His main research interests are
+[123]Cai Z B, Li C L, You L, Chen X D, He L P, Cao Z Q, Zhang Z N. instrument design and tribological problems of electrical contact systems.
+Prediction of contact resistance of electrical contact wear using He has published more than 50 academic papers.
+https://doi.org/10.26599/FRICT.2025.9441012

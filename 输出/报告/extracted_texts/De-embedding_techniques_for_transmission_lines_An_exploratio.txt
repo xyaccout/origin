@@ -1,0 +1,36 @@
+FILE: De-embedding_techniques_for_transmission_lines_An_exploration_review_and_proposal.pdf
+PAGES: 6
+
+De-embedding Techniques for Transmission Lines:
+An Exploration, Review, and Proposal
+Nicholas Erickson #, Ketan Shringarpure #, Jun Fan#1, Brice Achkir *2, Siming Pan*3, Chulsoon Hwang^4
+#EMC Laboratory, Missouri University of Science and Technology
+4000 Enterprise Drive, Rolla, MO 65401, USA
+1 jfan@mst.edu
+* Cisco Systems, Inc.
+170 West Tasman Drive, San Jose, CA 95134, USA
+2 bachkir@cisco.com
+3sipan@cisco.com
+^Samsung
+(Maetan dong) 129, Samsung-ro Yeongtong-gu, Suwon-si, Gyeonggi-do 443-742, Korea
+4chuls.hwang@samsung.com
+Abstract—In this paper, two transmission line based de- extremely sensitive to variations in transmission line length. On
+embedding techniques are reviewed for application in 3D IC the other hand, the LiLj technique in [3] is said to easily handle
+measurements. In particular, full-wave models of extremely small variations in transmission line length, but cannot handle test
+stripline geometries are investigated. The advantages and
+pads involving a lumped series impedance. Variations in
+drawbacks of each method are discussed in reference to
+transmission line length are nearly inevitable due to
+simulation results, and a new hybrid method is proposed.
+manufacturing tolerances. Additionally, assuming only a shunt
+I. INTRODUCTION admittance for test pads is unrealistic in most situations. This
+paper investigates the validity of these issues in detail. A new,
+In order to accurately characterize the electrical performance
+hybrid technique is also proposed.
+of on-chip structures and devices, parasitics introduced from
+test fixtures (such as test pads and interconnects) must be
+II. CURRENT METHODS (THEORY)
+completely removed from measurement data. De-embedding
+techniques can accurately remove such parasitics by utilizing A. L-2L Method [1]-[2]
+additional on-chip structures. However, the ultra-small size of For the L-2L de-embedding method, the measurement of two
+on-chip structures and the ultra-high operating frequencies of transmission lines is required. 

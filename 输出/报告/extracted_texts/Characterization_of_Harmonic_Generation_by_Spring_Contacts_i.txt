@@ -1,0 +1,195 @@
+FILE: Characterization_of_Harmonic_Generation_by_Spring_Contacts_in_Mobile_Devices.pdf
+PAGES: 8
+
+--- Page 1 ---
+IEEETRANSACTIONSONELECTROMAGNETICCOMPATIBILITY,VOL.64,NO.5,OCTOBER2022 1313
+Characterization of Harmonic Generation by
+Spring Contacts in Mobile Devices
+SenYang ,Member,IEEE,XiongChen ,SeniorMember,IEEE,RuiMi,Cheung-WeiLam ,
+andDavidPommerenke ,Fellow,IEEE
+Abstract—Spring contacts are used in mobile communication interferences are possible. The multiradio signal coexistence
+devicestoconnectmetalplanesneartheantennas.Inappropriate (COEX) has become a growing concern for the industry [1].
+design of the spring contacts will cause harmonic generation at
+Improper handling of the COEX issues will lead to failure in
+the contact which can deteriorate receiver sensitivity at the har-
+the receiver sensitivity test. The harmonics generated at the
+monicfrequency.Inthisarticle,thepassiveradiofrequency(RF)
+harmonic generation phenomenon on spring contacts is studied. spring contacts near the antennas are one of the main con-
+Aspringcontactharmonicgenerationmeasurementsystemisde- tributors to COEX issues in mobile devices [2]. For example,
+veloped.Themeasurementsystemcomprisesofspringcontacttest an 800 MHz cellular transmitting (TX) signal at the spring
+vehicle,forcesensor,xyz-stagewithstepmotors,andRFpath.The
+contact may generate a third-order harmonic of 2400 MHz,
+factorsthatmayhaveanimpactonthespringcontactharmonic
+which falls into the Wi-Fi band. This will couple back to
+generation, such as contact material, contact force, and contact
+resistanceareinvestigated.Itisfoundthattheoverallharmonics the Wi-Fi receiver and thus greatly reduce the Wi-Fi receiver
+generated at the spring contact decreased as the contact force sensitivity.
+increased.Thegold-to-goldcontactisfoundtobesuperiortothe Multiple metal planes exist in a mobile device, such as a
+stainless-steelcontacts.Indicationsarefoundthatthenonlinearity
+displaypanel,printedcircuitboard(PCB),backpanel,etc.They
+at the stainless-steel spring contact is the combination of metal-
+arepartoftheantennastructure.Springcontactsareoftenused
+insulator-metaljunctionsandp-njunctionsformedbythesurface
+oxidelayeronthestainlesssteel.Recommendationstoreducethe to connect them. Relative to screws they ease the production
+harmonicgenerationarediscussed. and compared to the glue they allow repairs. The springs are
+often placed close to the antennas to achieve the best antenna
+Index Terms—Harmonic generation, multiradio coexistence,
+performance.StrongTXsignalcurrentsflowthroughthespring
+passivenonlinearity,wirelesscommunication.
+contacts and induce harmonics which will couple back to the
+victim receiving (RX) system. The systematical characteriza-
+I. INTRODUCTION tionofthespringcontactharmonicgenerationphenomenonis
+MOBILEcommunicationdevicesnowadaysareequipped necessaryforthedesignerstoreducetheharmonicinterference
+economically.
+withvariouswirelesstechnologiessuchas4G/5Gcellu-
+The harmonic generation of electrical contacts has been the
+lar technologies, Wi-Fi, Bluetooth, global navigation satellite
+subject of research for decades [3]–[5]. The total harmonic
+system, near field communication, etc. Many of these radio
+distortionisusedasanindicatorofrelayswitchcontacthealth
+technologies must function at very low receiver (RX) power,
+reported in [3] and detailed in [4]. However, these electrical
+i.e.,theycannottoleratein-bandinterference.Althoughdifferent
+contactharmonicstudiesonlyfocusedonaudiofrequencydis-
+radio technologies often operate in different frequency bands
+tortion, i.e., 10 kHz base frequency and its third harmonic at
+30 kHz. The harmonic generation of electrical contacts in the
+Manuscriptreceived22October2021;revised3April2022;accepted1May radiofrequency(RF)bandisnotwellstudied.Whensubjected
+2022.Dateofpublication27May2022;dateofcurrentversion13October
+tohighRFpower,thepassivecomponentmaydemonstrateweak
+2022.ThisworkwassupportedinpartbytheU.S.NationalScienceFoundation
+underGrantIIP-1916535andinpartbytheNationalScienceFoundationfor nonlinearityforvariousreasons,suchas
+Young Scientists of China under Grant 61901296. (Corresponding author: 1) Metal-insulator-metal(MIM)junctionswherethevoltage
+DavidPommerenke.)
+drop at small contact locations drives tunneling currents
+SenYangandCheung-WeiLamarewithAppleInc.,LosAltos,CA95014
+USA(e-mail:sen_yang@apple.com;lam@apple.com). throughadjacentverythinMIMstructures[6][7].
+Xiong Chen is with the School of Microelectronics, Tianjin University, 2) FerromagneticmaterialhasanonlinearB-Hcurve[8].
+Tianjin 300072, China, and also with the Department of Electronic Engi-
+3) Ferrousmetal,suchasstainlesssteel,andnickel[9].
+neering, The Chinese University of Hong Kong, Hong Kong SAR (e-mail:
+shawn.cc@foxmail.com). 4) Electro-thermaleffectwhereveryrapidheatingandcool-
+RuiMiiswiththeGrazUniversityofTechnology,8010Graz,Austria(e-mail: ingmodulatestheresistance[10],[11].
+rui.mi@tugraz.at).
+Passive intermodulation (PIM) is caused by passive nonlin-
+DavidPommerenkeiswiththeGrazUniversityofTechnology,8010Graz,
+Austria,andalsowithSALGEMCLaboratory,8010Graz,Austria(e-mail: earities that are well known and well studied. PIM is often
+david.pommerenke@ieee.org). seen in satellite communication and the cellular base station
+Color versions of one or more figures in this article are available at
+industries.PIMgenerationmechanismshavebeenstudied,such
+https://doi.org/10.1109/TEMC.2022.3174876.
+DigitalObjectIdentifier10.1109/TEMC.2022.3174876 as MIM, electro-thermal effect. Techniques are developed for
+0018-9375©2022IEEE.Personaluseispermitted,butrepublication/redistributionrequiresIEEEpermission.
+Seehttps://www.ieee.org/publications/rights/index.htmlformoreinformation.
+Authorized licensed use limited to: SOUTHWEST JIAOTONG UNIVERSITY. Downloaded on April 01,2026 at 02:01:05 UTC from IEEE Xplore. Restrictions apply.
+--- Page 2 ---
+1314 IEEETRANSACTIONSONELECTROMAGNETICCOMPATIBILITY,VOL.64,NO.5,OCTOBER2022
+Fig.1. Springclipandlandingpad.Note:dimensionsarenottoscale.
+PIMsourceidentificationandlocalization[12],[13].Thereisa Fig.2. RFpathsoftheharmonicmeasurementsystem.
+distinctdifferencebetweenPIMandharmonicgeneration:
+1) The PIM problem involves at least two base RF tones
+basefrequency(800MHz)uptothethirdharmonicfrequency
+and the intermodulation product is of concern while the
+(2400MHz).
+harmonicgenerationonlyinvolvesonebaseRFtone.
+2) Inmostpracticalcases,thePIMprobleminvolvesmuch
+A. TXBaseFrequencySignalPath
+largerTXpowerthantheharmonicgeneration.ThePIM
+teststandard[13]requirestwo43dBmbasetoneswhile ThegoaloftheTXsignalpathistodeliveronlythebasefre-
+the harmonic generation in the mobile devices only re- quencyTXsignaltotheDUTwhileeliminatingotherfrequency
+quires23dBm(200mW). components(redsolidsignalpathinFig.2).Thebasefrequency
+3) As a result of much lower TX power, the requirements signal is generated by the signal generator and then amplified
+for spring contact material are more relaxed than those bythePA.ThePAhasafixedgainof40dBandP1dBof2W,
+for PIM. The stainless-steel springs are widely used in upto4GHz.Unavoidably,thefrequencycomponentsafterthe
+the industry, as long as the contact point is gold-plated. PAwillcontainharmonicsofthebasefrequency.Thediplexeris
+Whereas PIM studies showed that ferrous metal [9] like essentiallyalowpassfilterfortheTXsignalpathandahighpass
+stainlesssteelcausesPIM. filterfortheharmonicsignalpath.Theharmoniccomponentsof
+4) The test setup to investigate PIM is different from the theTXbasefrequencysignalareremovedbythelow-passfilter
+testsetupsusedforharmonicgeneration.APIMtesteris inthediplexer.ThetypicalTXpowerattheDUTinputportis
+used for PIM testing, it contains two RF signal sources, 23dBm(200mW).
+poweramplifiers(PAs),andduplexers.Ontheotherhand,
+thereisnostandardtestsetupforspringcontactharmonic B. RXHarmonicFrequencySignalPath
+measurement.Thus,itisnecessarytodesignatestsetupto
+About half of the energy of the harmonic generated at
+characterizetheharmonicgenerationatspringcontactsin
+the spring contact at the test vehicle will propagate back to
+theRFbandincludingparameterssuchascontactpressure,
+theinputportandthenpassthroughthehighpassfilterportofthe
+DCbias,etc.
+diplexer(lightbluedashedsignalpathinFig.2).Thediplexer
+SectionIIshowsthemeasurementsystemusedforthespring
+isthecorecomponentofthesetup.Highisolationbetweenthe
+contactharmonicgenerationmeasurement.SectionIIIpresents
+TXbandandtheRXharmonicbandishighlydesiredbecause
+results describing different parameters’ effects on harmonic
+excessive TX power coupled to the RX harmonic band will
+generation. A plausible physical mechanism is discussed in
+generateharmonicsinthespectrumanalyzer(SA)itself.TheSA
+Section IV. Recommendations for the reduction of these har- produceslessthan−135dBmofthird-orderharmonicsat−70
+monicsaregiven.
+dBm input. A customized diplexer used in this measurement
+setuphasanexcellentTXtoRXbandisolationofover100dB.
+II. MEASUREMENTSYSTEMFORSPRINGCONTACT
+HARMONICGENERATION C. ContactDetection
+The spring contacts are typically used for contacting metal Consideringthesmallcontactareaofthespringcontactsand
+referenceplanes(“groundplanes”)neartheantennastructures thebulksizeofthehostingPCBs,itisdifficulttovisuallycheck
+in a mobile communication device. Multiple factors influence ifthespringismakinggoodcontactwiththelandingpad.Thus,a
+theharmonicgenerationatthespringcontacts,suchascontact contactdetectionpathisdesignedintothemeasurementsystem
+material, contact force, surface roughness, aging effect, etc. A (purpledottedsignalpathinFig.2).ThereflectedTXsignalis
+springcontacttestfixtureisdesignedtoinvestigatethesefactors. used as an indicator of contact. The 20 dB directional coupler
+As shown in Fig. 1, the test fixture consists of two microstrip couplesasmallamountofreflectedTXsignalwhichismeasured
+lines. The spring and the contact pad are placed at the end of by the SA, which is Pbase_open. When the spring touches the
+the microstrip lines on each board. The capacitive coupling landing pad, the reflected TX signal is changed, which is now
+between the reference planes of the two PCBs that form the Pbase_touch. By detecting the delta of the reflected TX signal
+device-under-test(DUT)islargeenoughtoensuregoodsignal power,|Pbase_open −Pbase_touch|,wecandetermineifthespring
+propagation.ThelossexpressedinS21islessthan3dBfromthe is making solid contact with the landing pad (see Fig. 3). To
+Authorized licensed use limited to: SOUTHWEST JIAOTONG UNIVERSITY. Downloaded on April 01,2026 at 02:01:05 UTC from IEEE Xplore. Restrictions apply.
+--- Page 8 (last) ---
+1320 IEEETRANSACTIONSONELECTROMAGNETICCOMPATIBILITY,VOL.64,NO.5,OCTOBER2022
+[21] M.G.S.Ferreira,M.DaCunhaBelo,N.E.Hakiki,G.Goodlet,M.F. Rui Mi received the B.S. and M.S. degrees from
+Montemor,andA.M.P.Simões,“Semiconductingpropertiesofoxide theMissouriUniversityofScienceandTechnology,
+andpassivefilmsformedonAISI304stainlesssteelandalloy600,”J. Rolla, MO, USA, in 2019 and 2021, respectively.
+Braz.Chem.Soc.,vol.13,no.4,pp.433–440,2002. HeiscurrentlyworkingtowardthePh.D.degreein
+[22] J.-B. Lee and S.-W. Kim, “Semiconducting properties of passive films electrical engineering with Institute of Electronics,
+formed on Fe–Cr alloys using capacitance measurements and cyclic TUGraz,Austria.
+voltammetrytechniques,”Mater.Chem.Phys.,vol.104,no.1,pp.98–104, HiscurrentresearchinterestsincludeRFcircuits,
+2007. RFnonlineardistortioneffect,electromagneticinter-
+[23] N.E.Hakiki,M.DaCunhaBelo,A.M.P.Simoes,andM.G.S.Ferreira, ferencemeasurement,anddesign.
+“Semiconducting properties of passive films formed on stainless steels
+influenceofthealloyingelements,”J.Electrochem.Soc.,vol.145,no.11,
+pp.3821–3829,1998.
+[24] N.E.Hakiki,M.F.Montemor,M.G.S.Ferreira,andM.daCunhaBelo,
+“SemiconductingpropertiesofthermallygrownoxidefilmsonAISI304
+stainlesssteel,”CorrosionSci.,vol.42,no.4,pp.687–702,2000. Cheung-Wei Lam photograph and biography not available at the time of
+[25] S. Fujimoto and H. Tsuchiya, “Semiconductor properties and protec- publication.
+tive role of passive films of iron base alloys,” Corrosion Sci., vol. 49,
+pp.195–202,2007.
+David Pommerenke (Fellow, IEEE) received the
+SenYang(Member,IEEE)receivedtheB.S.degree diplomaandthePh.D.degreeinelectricalengineer-
+inelectricalengineeringfromtheUniversityofElec- ingfromtheTechnicalUniversityBerlin,Berlin,Ger-
+tronicScienceandTechnologyofChina(UESTC), many,in1989and1995,respectively.
+Chengdu, China, in 2012, and the M.S. and Ph.D. AfterworkingwithHewlettPackardforfiveyears,
+degreesinelectricalengineeringfromMissouriUni- hejoinedtheElectromagneticCompatibilityLabora-
+versityofScienceandTechnology,Rolla,MO,USA, tory,MissouriUniversityofScienceandTechnology,
+in2016and2019,respectively. Rolla,MO,USA,in2001,andchangedtoCTOat
+He is currently with Apple Inc, Cupertino, CA, ESDEMCin2019.Since2020,hehasbeenaPro-
+USA.Hisresearchinterestsincludepassiveintermod- fessorwiththeGrazUniversityofTechnology,Graz,
+ulation, near-field scan, EMC modeling, and mea- Austria,intheEMCandRFCoexistenceLaboratory.
+surementsandsystemlevelESD. Hehascoauthoredmorethan200journalpapersandisinventoron13patents.His
+researchinterestsincludeEMC,RFinteroperability,system-levelESD,electron-
+ics,numericalsimulations,EMCmeasurementmethods,andinstrumentations.
+Dr.PommerenkeisanAssociatedEditorforIEEETRANSACTIONSONELEC-
+Xiong Chen (Senior Member, IEEE) received the TROMAGNETICCOMPATIBILITY.
+Ph.D. degree in electrical engineering from Xi’an
+JiaotongUniversity,Xi’an,China,in2018.
+HejoinedTianjinUniversity,ChinaasanAssis-
+tant Professor in 2019, and promoted as Associate
+professor in 2021. As the first author and invertor,
+he has authored more than 40 journals or confer-
+ence publications and patents (includes US patent)
+on MW/RF component design and reliability, also
+serveastheChairforseveralinternationalMW/RF
+conferencesandworkshopssince2019.Hiscurrent
+researchinterestsincludeMW/RFcircuitdesign,highpowerMW/RFdevice,
+andMW/RFnonlineardistortioneffectinwirelesscommunication.
+Authorized licensed use limited to: SOUTHWEST JIAOTONG UNIVERSITY. Downloaded on April 01,2026 at 02:01:05 UTC from IEEE Xplore. Restrictions apply.

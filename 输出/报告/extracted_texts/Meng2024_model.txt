@@ -1,0 +1,762 @@
+FILE: A Degradation Model of Electrical Contact Performance for Copper Alloy Contacts with Tin Coatings Under Power Current-Carrying Fretting Conditions.pdf
+LABEL: Meng2024_model
+=== TOTAL PAGES: 18 ===
+
+
+### FIRST 3 PAGES (Intro/Abstract)
+
+
+--- Page 1 ---
+
+Article
+A Degradation Model of Electrical Contact Performance for
+Copper Alloy Contacts with Tin Coatings Under Power
+Current-Carrying Fretting Conditions
+YuanMeng1 ,WanbinRen1 andChaoZhang1,2,*
+1 SchoolofElectricalEngineeringandAutomation,HarbinInstituteofTechnology,Harbin150001,China;
+20b906019@stu.hit.edu.cn(Y.M.);renwanbin@hit.edu.cn(W.R.)
+2 SchoolofInstrumentationScienceandEngineering,HarbinInstituteofTechnology,Harbin150001,China
+* Correspondence:zhangchao100@hit.edu.cn
+Abstract:ThefrettingdegradationofcoatingmaterialsiscomplicatedwhentheJouleheatingeffectof
+theloadcurrentisnon-negligible.Inthiswork,thefrettingdegradationbehavioroftin-coatedcopper
+alloycontactswasexaminedacrossthecurrentrangefrom5Ato30Aandthefrettingamplituderange
+from200µmto400µm.Theuniformdegradationprocessandassociatedmechanisms,includingthe
+wear-dominatedstage,softening-dominatedstage,andoxidation-dominatedstagewererecognized
+and interpreted explicitly. An innovative fusion model for the degradation of electrical contact
+performance,data-drivenandbasedonphysicsmechanism,wasproposed.Thecontactvoltagewas
+selectedasthecharacterizationvariableandpre-processedbythethreshold-crossingfiltermethod
+andtheLevenberg–Marquardtalgorithm.Theoptimaldegradationmodel,consideringthecoupled
+effectsofcurrentandfrettingamplitude,waspresentedwiththeuseofthesupportvectorregression
+method.Finally,thepredictionaccuracyofthemodelwasvalidatedbyexperimentresults.
+Keywords:tincoating;fretting;loadcurrent;degradationmodel;supportvectorregression
+Citation:Meng,Y.;Ren,W.;Zhang,C. 1. Introduction
+ADegradationModelofElectrical
+Tin-coatedcopperalloycontactshavegainedpopularityinelectricalinterconnection
+ContactPerformanceforCopper
+applicationsfortheiruniqueadvantagesofhighelectricalconductivity,formabilityand
+AlloyContactswithTinCoatings
+cost[1,2]. Inparticular,tinasacoating,belongingtonon-noblemetals,couldefficiently
+UnderPowerCurrent-Carrying
+prevent the base materials from oxidation and chemical corrosion in the atmosphere
+FrettingConditions.Coatings2024,14,
+with lower cost. The development of electrical engineering and automation requires
+1587. https://doi.org/10.3390/
+the participation of a large number of electrical and electronic components, including
+coatings14121587
+connectors,electromechanicalrelaysandsoon. However,frettingbehavioroccurringat
+AcademicEditor:RaulArrabal
+theinterfaceoftwocontactingcomponentsseverelylimitsthedurabilityofthesurface
+Received:19November2024 coatingandfurthermoreleadstothegradualincrementofcontactresistanceandbreak-off
+Revised:14December2024 phenomenaoftheelectricalcircuit[3–7]. Fielddatahavedemonstratedthatmorethan70%
+Accepted:16December2024 ofintermittentelectricalfailureproblemsarerelatedtofrettingbehaviors.
+Published:18December2024 Withtheincreasinguseofelectricalconnectors,thereliabilityandremaininguseful
+lifetimeissuesintheelectricalcontactperformanceofsystemshavebroughtwiderattention
+from academia and industry. Contact resistance is considered as the preferred choice
+forcharacterizingthedegradationprocessofelectricalcontactperformanceforcoating
+Copyright: © 2024 by the authors.
+materialsandhasbeenselectedastheindicatorofelectricalconnectorandevensystem
+Licensee MDPI, Basel, Switzerland.
+reliability [8–10]. So, the prediction method of the remaining life for coating materials
+Thisarticleisanopenaccessarticle
+basedonthecontactresistancevariationsisconsideredasthebestcandidateinsystem
+distributed under the terms and
+safetyevaluation. Moreover,theestimationofthestateofthehealthofconnectorscould
+conditionsoftheCreativeCommons
+assistintakingpreventativemeasuresthroughearlyreplacementofthedegradedcontact
+Attribution(CCBY)license (https://
+componentwithintheconnectors.
+creativecommons.org/licenses/by/
+4.0/).
+Coatings2024,14,1587.https://doi.org/10.3390/coatings14121587 https://www.mdpi.com/journal/coatings
+
+--- Page 2 ---
+
+Coatings2024,14,1587 2of18
+Generally,theprognosticmodelingmethodsinconnectorshavebeenclassifiedinto
+the physical model-based method, the data-driven prognostic method, and the fusion
+prognosticmethod[11]. Thephysicalmodel-baseddegradationmodeloffersacoherent
+theoreticalexplanationandreliablepredictionofthedegradationprocess. Archard[12]
+systematicallylinkedwearvolumetonormalforce,slidingdistance,andmaterialhardness,
+anddevelopedamathematicalmodeltodescribethephysicalwearprocess. Subsequently,
+the Archard wear law was extensively used in the tribological behavior modeling and
+fretting lifetime prediction of coatings [13]. Fouvry et al. [14] studied the relationship
+between coatings removal and the friction energy dissipated through the interface and
+proposedafrictionenergydensityapproachtopredictelectricalenduranceunderfretting
+conditions. Jietal.[15]analyzedthephysicalmechanismsofoxidegenerationandpeeling-
+off in tin-coated contacts and constructed a theoretical model to estimate the contact
+resistanceduringfretting. Itisextremelydifficulttoestablishaphysics-basedmodelfor
+complexdegradationprocesses,asitrequiresstrongtheoreticalsupport.
+Meanwhile,thedata-drivenmodelingmethodhasgainedattentionfromresearchers
+for its ability to function without requiring a deep understanding of complex failure
+mechanisms[16–18]. Wangetal.[19]conductedastatisticalanalysisoftheexperimental
+dataanddescribedthedegradationpathoftheelectricalconnectorwithaninverseGaussian
+degradationmodel. Furthermore,deeplearningandartificialintelligence(AI)areoften
+adopted for degradation modeling, which uses experimental data to train models to
+predictdegradationtrajectories[20,21]. However,data-drivenmodelingmethodsdemand
+alargeamountofexperimentaldataandarepronetooverfitting,whichcouldresultin
+predictionuncertainty.
+Thefusionmodelingmethodbenefitsfromtheadvantagesofbothphysics-basedand
+data-drivenmodelingmethodswhileovercomingsomeoftheirlimitations. TheWiener
+modeliscommonlyemployedtopredictthenon-monotonicdegradationprocessofcoating
+wear volume, with Bayesian parameter estimation [22] or maximum likelihood estima-
+tion[23]beingutilizedtocalculatethemodelparametersfromexperimentaldata. Fouvry
+etal.[24–27]modifiedtheArchardwearlawandfrictionenergydensityapproachthrough
+statisticalanalysis. Sunetal.[28]determinedthedegradationmodelforcontactresistance
+basedonthephysicalmechanismofincreasingoxidefilmthicknessandcalculatedthe
+modelparametersbyparticlefiltering. Additionally,techniqueslikeKalmanfiltering[29]
+andregressionanalysis[30]havealsobeensuccessfullyappliedindegradationmodeling
+tocalculatemodelparameters.
+Hitherto,mostoftheavailablemodelsmentionedaboveweredevelopedtocharacter-
+izethedegradationprocessesofrelativelysimplephysicalmechanisms,suchasfretting
+wear[12–14,24–27]andsubsequentoxidation[15,28]. Itisnotedthatthefrettingdegra-
+dationmechanismoftin-coatedcopperalloycontactswouldbecomemorecomplicated
+oncethecarryingcurrentproducesasubstantialthermaleffect. Thedegradation,which
+occursundercurrent-carryingfrettingconditions,isacoupledmechanical,electrical,and
+thermalphenomenon.Thus,manyeffortshavebeendevotedtoinvestigatethedegradation
+phenomenonundercurrent-carryingfrettingconditions[31–34]. However,thesestudies
+arerestrictedtothemechanisticanalysisunderspecificcurrent-carryingconditionsand
+thereiscurrentlyalackofsystematicstudiesontheeffectsofcurrentlevel,frettingintensity,
+and other factors on degradation tendencies. In the previous works by the present au-
+thors,themultiplefrettingfailuremechanismsoftin-coatedcopperalloycontactmaterials,
+including mechanical wear, softening, oxidation, melt erosion, and boiling at different
+currentloadsrangingfrom0.1to12.5Awereclearlyrevealed[35,36]. However,tothebest
+ofourknowledge,adegradationmodelofelectricalcontactperformancefortincoating
+underpowercurrent-carryingfrettingconditionsremainsabsent. Suchsituationsmakethe
+reliableevaluationofpowerconnectorsunderfrettingconditionschallenging.
+The objective of this study is to develop a degradation model of electrical contact
+performancefortin-coatedcopperalloycontactmaterialsunderpowercurrent-carrying
+frettingconditionsbyusingthefusionprognosticsapproach. Thispaperisorganizedas
+
+--- Page 3 ---
+
+Coatings 2024, 14, x FOR PEER REVIEW 3 of 19
+Coatings2024,14,1587 3of18
+The objective of this study is to develop a degradation model of electrical contact
+performance for tin-coated copper alloy contact materials under power current-carrying
+fretting conditions by using the fusion prognostics approach. This paper is organized as
+follows. First,inSection2,thedesignedsimulationtestinstrumentandassociatedexperi-
+follows. First, in Section 2, the designed simulation test instrument and associated exper-
+mentalconditionsaredescribed. Thephysicaldegradationmechanismsofthetin-coated
+imental conditions are described. The physical degradation mechanisms of the tin-coated
+copperalloycontactmaterialswithvariedloadcurrentandfrettingamplitudeconditions
+copper alloy contact materials with varied load current and fretting amplitude conditions
+areillustratedindividuallyinSection3. Forthesakeofconvenienceindeterminingthe
+are illustrated individually in Section 3. For the sake of convenience in determining the
+physicalstatusoftheelectricalcontactinterface,thecontactvoltagewasselectedasthe
+physical status of the electrical contact interface, the contact voltage was selected as the
+main characterization indicator. Then, in Section 4, the segmented degradation model
+main characterization indicator. Then, in Section 4, the segmented degradation model
+basedonphysicbaalsemde ocnh apnhiysmsicsaal nmdecdhaatnai-sdmrisv aenndm deatthao-ddriivsepnr meseetnhtoedd iasn pdrevseernitfieedd a.nIdn vaedrdifii-ed. In ad-
+tion,anovelsudpiptioornt, av encotvoerl rseugprpeosrsti ovnecmtore trhegordeswsiaosn dmeevtehloodp wedast odeovpetloimpeizde toth oeptuimnkizneo twhen unknown
+coefficientsinvcoolevffiedciiennttsh ienvdoelgvreadd iant itohne dmeogdraedl.atFioinna mllyo,dtehle. Fcionnalcllyu, stihoen coonfcthluesiroens eoafr tchhe irsesearch is
+presentedinSepctrieosnen5t.ed in Section 5.
+2. Experimenta2l. DExeptaeirlismental Details
+2.1. TestRig 2.1. Test Rig
+ThedesignedteTshter digesuigsendedi ntetsht ersige uesxepde irnim theenstes ewxpaesrdimesecnrtisb wedasi ndedsectraibiledin in[3 d6e],tawilh inic [h36], which
+contained a briceofnstuaimnemd aar ybrtihefe rseuomf.mFairgyu trheer1eopfr. eFsiegnutrse a1 spcrheesmenatst ica sskcheetcmhatoicf tshkeettcehs tofr itghe test rig
+usedtosimulatuestehde tofr seitmtinulgateen tvhier ofrnemttienngt ewnvitihrocnomnetrnot lwlaibthle cnonotrrmolalalbcloen ntoarcmtfaol rccoen,tfarcett tfionrgce, fretting
+amplitude,andafmrepttliitnugdfer, eaqnude fnrectty.inOgn fereeqnudenocfyt.h Oencel aewndc oofm thpeo cnlaewnt ciosmdpriovneenntb iys adnriveelenc btryi can electric
+slide table (RCsAlid2-eT tWabAle4 N(RAC,AI2A-TI,WSAh4iNzuAo,k IaA,IJ, aSphainzu),okwah, oJaspeamn)o, vwehmoesen tmdoivreemctieonnt disirseecttion is set
+aligningtoYdairliegcntiinogn .toT hYe doirtehcetiroenn. dThies ionthceorn etnadc tisw iint hcothnteacbtl awdiethc tohme pbloandeen cto,mwphoicnhenits, which is
+attachedtoafoarttcaecsheends otor a( FfAor7c0e3 s,eFnisboor s(,FCAh70a3n, gFzibhoosu, ,CChhaningaz)hcoaup, aCbhlienao)f cmapeaabsluer oinf gmteharseuer-ing three-
+dimensionally.dTimherenes-iodnimalleyn. sTihorneel-idniemarentsriaonns llianteioarn trsatangsleatcioonm sbtaingea tcioomnsbianraetiounsse darfeo ursethde for the ac-
+curate adjustment of normal force and contact position.
+accurateadjustmentofnormalforceandcontactposition.
+Hall current
+sensor Voltage
+measurement moduleCamera
+Temperature
+measurement point
+Claw
+Blade
+3-D force
+sensor
+axis 'Z' LTS
+Electric axis 'Y' LTS
+slide table axis 'X' LTS
+(a) (b)
+Figure 1. Schematic sketch of the fretting test rig. (a) Mechanical unit. (b) Measurement and control
+unit.
+During the fretting experiment, the power load current passes through the config-
+ured mechanical contact pairs all the time. The measurement and control unit is specially
+developed to acquire the contact current, contact voltage, normal force, friction force, and
+contact temperature signals simultaneously. As shown in Figure 1b, the carrying current
+is captured in real-time via a high-precision Hall sensor (100A-Y2, Xinghui, Zhuhai,
+China) with a measurement error of less than 0.5%. The voltage measurement module
+(Self-developed) incorporates a low-noise amplifier (Self-developed) and a low-pass filter
+(Self-developed) for handling the contact voltage signal effectively. The measurement ac-
+curacy of the contact voltage between the contact pair is within 1% after calibration. A K-
+type thermocouple (STTT-VK, ST, Beijing, China) is firmly glued onto the claw component
+s
+Tig
+m
+m
+e s
+n a
+C
+e a s u r e
+V
+e a s u re
+S y s
+tin g
+l s e ts
+D A Q
+u rre n t
+m e n t m
+o lta g e
+m e n t m
+te m c o n
+c a rd
+M o to riz e d C
+o d u le sta g e
+d riv e r
+T e m
+m o d u le o d u le
+m e am
+tro l m o d u le
+F e e d b a c k C o n tro l
+d a ta s ig n a l
+2.03
+T e s tin g
+1.47
+d a ta s e t
+a m e r a
+p e r a tu r e
+s u re m e n t
+o d u le
+20.47 304.41
+14.89 0.41
+Figure 1. Schematic sketch of the fretting test rig. (a) Mechanical unit. (b) Measurement and
+controlunit.
+Duringthefrettingexperiment,thepowerloadcurrentpassesthroughtheconfigured
+mechanical contact pairs all the time. The measurement and control unit is specially
+developed to acquire the contact current, contact voltage, normal force, friction force,
+and contact temperature signals simultaneously. As shown in Figure 1b, the carrying
+currentiscapturedinreal-timeviaahigh-precisionHallsensor(100A-Y2,Xinghui,Zhuhai,
+China) with a measurement error of less than 0.5%. The voltage measurement module
+(Self-developed)incorporatesalow-noiseamplifier(Self-developed)andalow-passfilter
+(Self-developed) for handling the contact voltage signal effectively. The measurement
+accuracyofthecontactvoltagebetweenthecontactpairiswithin1%aftercalibration. AK-
+typethermocouple(STTT-VK,ST,Beijing,China)isfirmlygluedontotheclawcomponent
+tomonitorthecontacttemperature. Ahigh-resolutioncamera(SUB1600C,MindVision,
+Shenzhen,China)ispositionedtofacilitatetheinsituobservationofthecontactpair. The
+signalsmentionedabovearecollectedusingadataacquisitioncard(PCI-1706,Advantech,
+Taipei,China)withasamplingrateof250kHz. Systemcontrolanddataacquisitionare
+
+--- Page 6 (mid 30%) ---
+
+300
+200
+100
+0
+1.994 1.995 1.996 1.997 1.998 1.999 2.000
+-100
+-200
+0.00 0.01 0.02 0.03 1.00 1.01 1.02 1.03
+Coatings 2024, 14, x FOR PEER REVIEW -300 5 of 19
+300
+2 δ 28.28
+d
+Displacement
+200 200 δ d Velocity
+100 )
+m
+μ ) s
+0 0
+(
+tn
+e m
+e
+0 0 2 δ
+d
+2 2+2 δ
+d
+4 0
+/m
+( y tic 0.00
+c o
+-100 a lp le
+V
+s
+iD
+-200 －δ
+-200 d
+－2 δ -28.28
+-300 d
+Figure 3. The excited displacement and velocity of the electric slide table.
+Table 1. Testing conditions.
+Parameters Value
+Load current (A) 5, 10, 15, 20, 25, and 30
+Fretting amplitude (μm) 200, 250, 300, 350, and 400
+Initial normal force (N) 3.5
+Acceleration amplitude (m/s2) 2
+Motion cycle (s) 4
+Sampling time (μs) 4
+Environment temperature (°C) 25
+Humidity (% RH) 65
+3. Results and Discussion
+3.1. Typical Degradation Process of Contact Voltage, Friction Coefficient, and Temperature
+Figure 4 shows the degradation trends of the contact voltage, friction coefficient, and
+temperature of tin-coated copper alloy contact pairs as a function of fretting cycles for
+different current and fretting amplitude combined conditions of 5 A and 300 μm, 15 A and
+Coatings2024,14,1587 300 μm, 30 A and 300 μm, 15 A and 200 μm, and 15 A and 400 μm, respectively. 6 E of a 1 c 8 h data
+point represents the average of raw measurements during each fretting cycle.
+(a) (b)
+)℃(
+erutarepmeT
+)Vm(
+egatloV
+tcatnoC
+1
+1
+2
+2
+1
+1
+2
+0
+8
+6
+4
+2
+4
+0
+6
+2
+8
+4
+0
+0
+0
+0
+0
+0
+00
+0
+0
+0
+0
+0
+0
+0
+C
+F
+T
+2 0
+o n
+ric
+e m
+0
+ta c t V o lta g e
+tio n C o e ffic ie n
+p e ra tu re
+S ta g e Ⅰ
+4 0 0 6 0 0C
+t
+y c
+8
+le
+0 0 1
+S
+0 0
+ta
+0
+g e Ⅱ
+S ta g
+1 2
+e
+0
+F
+Ⅲ
+0
+a ilu
+1
+re
+2 .4
+2 .0
+1 .6
+1 .2
+0 .8
+0 .4
+0 .0
+4 0 0
+tneiciffeoC
+noitcirF
+)℃(
+erutarepmeT
+)Vm(
+egatloV
+tcatnoC
+1
+1
+2
+2
+1
+1
+2
+0
+8
+6
+4
+2
+4
+0
+6
+2
+8
+4
+0
+0
+0
+0
+0
+0
+00
+0
+0
+0
+0
+0
+0
+0
+C o n ta c t V o lta g e
+F ric tio n C o e ffic ie
+T e m p e ra tu re
+S ta g e Ⅰ
+2 0 0 4 0 0
+n t
+S ta g
+6 0 0
+C y c le
+e
+S
+Ⅱ
+ta g e
+8 0 0
+Ⅲ
+F a ilu re
+1 0 0 0 1 2
+2 .4
+2 .0
+1 .6
+1 .2
+0 .8
+0 .4
+0 .0
+0 0
+tneiciffeoC
+noitcirF
+1
+1
+8
+6
+4
+2
+0
+2
+0
+0
+0
+0
+0
+0
+0
+Coatings 2024, 14, x 
+
+--- Page 10 (mid 50%) ---
+
+Coatings 2024, 14, x FOR PEER REVIEW 10 of 19
+coating, and then causes a rapid rise in both contact voltage and temperature in Stage III.
+Finally, the contact pair fails with an unstable electrical contact performance when the
+instantaneous contact temperature exceeds the melting point of the tin coating. In sum-
+mary, contact voltage is identified as an appropriate characterization variable for evaluat-
+ing electrical contact performance under current-carrying fretting conditions. And the
+physical degradation of contact voltage uniformly follows three distinct stages: the tin
+Coatings2024,14,1587 wear-dominated stage, the tin soften-dominated stage, and the tin oxidation-do1m0ionfa1t8ed
+stage.
+S
+O x
++
++
+E le c tric a
+Ⅲ ta g e
+L o a d
+y g e n
+l re s is tiv
+c u r re n t
+ity
++
+S
+C
+F re tt in g b e h a v io r
+Ⅰ ta g e -
+T in c o a tin g
+-
+C o n ta c t a re a
+C o n ta c t re sista n c e
++
++
+C o n ta c t v o l ta g e
++
++
+o n ta c t te m p e ra tu re T
+＞ T m e ltin g p o in t?
+m
+Y e s
+F a ilu re
+m
++
+S
+N
+ta g
+o
+T
+m
+Ⅱ e
+＞ s
+Y
+o
+e s
+fte n in g p o in t?
+Figure 8. Physical degradation mechanism of tin-coated copper alloy contact pair under current-
+Figure8. Physicaldegradationmechanismoftin-coatedcopperalloycontactpairundercurrent-
+carrying fretting condition.
+carryingfrettingcondition.
+4.4D. eDgeragdraadtiaotnioMn Modoedlienlging
+4.14..1T.h TehDe eDgreagdraatdiaotnioMn oMdeoldoefl Cofo CntoancttaVcto VltoalgteagBea Bseadseodn oLne vLeenvbeenrbge–rMg–aMrqauraqrudatrAdtl gAolrgiothrimthm
+ThTehdee dgeragdraadtiaotniomn emchecahnaisnmissmpsr epsreensetendteadb aobvoevien dinicdaitceatteh athtatht ethceo ncotancttacvto vltoalgtaegies aisn an
+apappropproriparteiaptea rpaamreatmeretfeorr cfhora rcahctaerraicztienrgiztihnegd tehger addeagtiroandoatfieolne cotrfi cealleccotrnictaacl tcpoenrtfaocrtm panercfeor-
+formtiann-cceo afoterd ticno-cpopaetredal clooyppcoenr taalclotym caotnetraiaclts muantdeeriraplso uwnedrecru prroewnet-rc caurrryreinngt-cfraertrtyininggc fornedttii-ng
+tiocno
+
+--- Page 13 (mid 70%) ---
+
+Coatings2024,14,1587 13of18
+reductioninthefittingaccuracyduringtheoxidation-dominatedstage. Ifweassumethat
+σvariesapproximatelyproportionaltothefrettingcycleN,thatis
+σ = k N (6)
+σ
+wherek istheproportionalcoefficient,whosedetailedvaluesarelistedinTableA2.
+σ
+Meanwhile,iftheprobabilitydistributionoffrettingcyclesNfollowsanormaldis-
+tributionwithN (derivedfromEquations(2)–(4))asthemeanandσ (calculatedfrom
+p p
+Equation(6))asthestandarddeviation,thenforanyspecifiedcontactvoltage,itcouldbe
+givenby
+1 (N−N )2
+f(N) = √ exp(− 100mV ) (7)
+2πσ 2σ2
+And the cumulative distribution function F(N) of the failure probability and the
+reliabilityfunctionR(N)ofthetin-coatedcopperalloycontactpaircouldbeexpressedas
+(cid:90) N 1 (cid:90) N (N−N )2 N−N
+F(N) = f(N)dN = √ exp(− 100mV )dN = Φ( 100mV) (8)
+−∞ 2πσ −∞ 2σ2 σ
+N−N
+R(N) =1−F(N) =1−Φ( 100mV) (9)
+σ
+inwhichΦdenotesthecumulativedistributionfunctionofthestandardnormaldistribution.
+BasedonEquation(8),the80%confidenceintervalforthepredictionresultscouldbefurther
+calculatedasN∈[N −1.28σ ,N +1.28σ ].
+p p p p
+4.2. DegradationModelConsideringtheCoupledEffectsofCurrentandFrettingAmplitude
+Inordertobuildthecompletedegradationmodelofcontactvoltageconsideringthe
+coupledeffectsofcarryingloadcurrentandfrettingamplitude,aSupportVectorRegression
+(SVR)methodbasedongridsearchisproposedinthissection. TheSVRmethodiswidely
+usedforpredictingparametersinhigh-dimensionalfeaturespacesandsmallsamplesize
+problems. Thespecificstepsaredescribedasfollowingsixsteps:
+(a) InputthevaryingconditionsandthecorrespondingmodelparametersfromTableA2
+asthetrainingdata.
+(b) Normalizedata.
+(c) Performgridsearchand5-foldcross-validationonallcombinationconditionswithin
+thethree-dimensionalspacedefinedbythekernelfunctionandtwohyperparameters.
+Theavailablekernelfunctionsforselectionincludethelinear,thepolynomial,andthe
+radialbasiskernelfunctions(RBF).Andthetwohyperparametersareusedtocontrol
+thetrainingerrorandthepredictionerror.
+(d) Calculatethemeansquarederrorandselecttheoptimalcombin
+
+### LAST 3 PAGES (Discussion/Conclusion)
+
+
+--- Page 16 ---
+
+Coatings2024,14,1587 16of18
+AuthorContributions:Conceptualization,W.R.andY.M.;methodology,Y.M.;software,Y.M.and
+C.Z.;validation,Y.M.andC.Z.;formalanalysis,W.R.andC.Z.;investigation,Y.M.;resources,W.R.;
+datacuration,Y.M.;writing—originaldraftpreparation,Y.M.;writing—reviewandediting,W.R.;
+visualization,C.Z.;supervision,W.R.;projectadministration,C.Z.;fundingacquisition,W.R.All
+authorshavereadandagreedtothepublishedversionofthemanuscript.
+Funding: TheauthorsexpresstheirgratitudeforthekindsupportprovidedbytheNationalNat-
+uralScienceFoundationofChina(ContractNumber52377140and52407166),KeyResearchand
+DevelopmentprogramprojectofNingboCity(2023Z094),PostdoctoralScienceFoundationofChina
+(ContractNumber2023M730849)andPostdoctoralScienceFoundationofHeilongjiang(Contract
+NumberLBH-Z22189).
+InstitutionalReviewBoardStatement:Notapplicable.
+InformedConsentStatement:Notapplicable.
+Data Availability Statement: The datasets used and/or analyzed during the current study are
+availablefromthecorrespondingauthoruponreasonablerequest.
+ConflictsofInterest:Theauthorsdeclarenoconflictsofinterest.
+AppendixA
+TableA1. Processeddataundertheconditionsofcurrentrangingfrom5Ato30Aandfretting
+amplituderangingfrom200µmto400µm.
+5Aand300µm 10Aand300µm 15Aand300µm 20Aand300µm 25Aand300µm
+Uc(mV) Cycle σ Cycle σ Cycle σ Cycle σ Cycle σ
+5 335.33 62.94 —— —— —— —— —— —— —— ——
+10 588.67 155.84 234.60 71.94 49.89 15.51 —— —— —— ——
+15 687.00 176.41 381.80 130.33 232.00 60.22 115.80 13.45 —— ——
+20 740.33 173.91 497.60 173.52 310.00 79.94 251.60 55.12 147.40 53.04
+25 791.33 173.58 581.60 226.81 357.33 94.10 322.00 61.70 242.60 114.65
+30 830.00 185.38 620.20 235.67 409.33 127.70 369.80 72.55 315.60 143.79
+35 864.00 199.17 684.20 211.76 443.44 132.57 406.00 74.17 361.00 164.60
+40 899.33 205.87 710.20 226.11 470.78 142.71 450.40 68.83 397.00 175.93
+45 927.75 204.00 724.40 233.55 500.22 147.56 481.00 78.65 423.40 187.95
+50 956.00 228.87 758.60 231.92 526.89 149.76 500.00 89.70 452.80 204.44
+55 992.50 242.01 772.60 234.20 552.22 154.14 527.80 102.02 475.60 221.62
+60 1030.00 249.18 793.60 230.21 594.33 164.09 551.20 96.78 495.20 221.26
+65 1070.25 216.80 835.60 214.99 622.67 176.80 578.00 109.82 529.20 217.50
+70 1115.67 234.65 864.00 216.45 656.33 168.87 610.80 122.96 569.00 222.03
+75 1164.00 228.87 919.50 234.19 709.67 186.41 662.00 147.57 605.40 238.95
+80 1196.50 208.38 964.50 188.34 740.78 201.32 719.20 201.98 616.60 241.43
+85 1221.50 219.99 999.25 219.30 770.44 191.40 752.60 219.27 643.80 259.25
+90 1232.75 225.05 1010.75 211.07 790.00 191.83 764.60 213.34 657.00 251.54
+95 1234.75 222.34 1019.75 204.52 800.56 188.34 770.00 213.29 657.80 250.76
+100 1237.75 224.26 1023.50 224.86 813.78 197.08 778.80 212.98 660.40 248.28
+30Aand300µm 15Aand200µm 15Aand250µm 15Aand350µm 15Aand400µm
+Uc(mV) Cycle σ Cycle σ Cycle σ Cycle σ Cycle σ
+5 —— —— —— —— —— —— —— —— —— ——
+10 —— —— 92.50 3.72 104.75 25.32 87.20 21.24 25.33 9.48
+15 —— —— 797.00 208.91 352.00 112.31 230.60 31.36 195.00 52.63
+20 44.00 7.82 1278.25 353.31 467.00 187.94 284.60 36.72 334.67 109.13
+25 144.60 17.51 1532.75 417.44 534.00 190.73 317.00 40.78 424.00 106.09
+30 209.00 48.57 1663.50 444.87 592.25 192.95 342.00 43.95 478.33 125.53
+35 252.60 68.80 1745.50 465.86 634.00 196.94 378.60 58.09 508.00 120.54
+40 288.80 78.56 1795.75 473.32 682.25 205.17 413.60 66.49 534.67 109.22
+45 318.20 87.83 1838.75 480.12 709.75 208.59 436.20 69.15 550.00 108.59
+50 349.20 102.23 1874.25 487.43 726.25 215.47 460.40 74.99 569.33 106.30
+55 382.00 123.72 1944.00 494.54 764.25 201.42 488.00 89.87 588.67 100.18
+60 420.20 133.10 2001.00 509.35 794.75 197.09 519.00 88.60 608.00 107.81
+65 456.80 161.05 2082.50 521.48 962.25 191.09 553.00 85.73 631.33 121.30
+70 495.80 183.50 2138.50 520.14 1046.50 253.90 597.40 103.07 659.33 141.65
+75 530.80 185.67 2209.00 521.16 1121.00 318.78 642.40 140.98 686.33 153.76
+80 564.60 209.11 2331.00 561.50 1184.75 304.54 671.40 152.03 697.33 157.70
+85 573.60 214.37 2403.25 578.33 1258.25 283.76 684.00 157.41 697.67 157.98
+90 589.00 226.85 2587.75 648.86 1287.25 294.94 689.00 155.45 702.67 156.56
+95 599.60 237.42 2632.25 644.55 1300.50 308.45 697.60 151.51 703.67 157.01
+100 603.20 241.58 2667.50 654.15 1316.50 309.66 699.00 151.74 704.00 157.29
+
+--- Page 17 ---
+
+Coatings2024,14,1587 17of18
+TableA2.Modelparameterscalculatedforthecombinationsofcurrentrangingfrom5Ato30Aand
+frettingamplituderangingfrom200µmto400µm.
+5Aand300µm 10Aand300µm 15Aand300µm 20Aand300µm 25Aand300µm
+A1 0.42474 2.64146 2.26005 3.07944 3.81658
+B1 0.00500 0.00366 0.00569 0.00515 0.00502
+C1 2.46277 3.71963 6.96544 9.17703 11.81203
+A2 52.80663 34.58883 59.91668 55.57935 64.82063
+B2 616.59758 593.03751 178.44899 225.39250 114.11079
+C2 258.02616 124.62783 300.50292 261.88600 326.42660
+A3 6.66216 7.75326 17.25970 9.05224 6.28440
+B3 1239.62501 1028.01982 845.51386 785.88479 661.84623
+C3 104.29731 111.62254 159.87916 118.13538 102.25083
+kσ 0.24408 0.36801 0.26371 0.23481 0.40859
+30Aand300µm 15Aand200µm 15Aand250µm 15Aand350µm 15Aand400µm
+A1 4.52267 0.60671 4.28896 2.45438 1.95619
+B1 0.00604 0.00215 0.00250 0.00646 0.00515
+C1 14.10424 9.71045 4.85973 5.66467 8.27086
+A2 113.89099 54.59782 29.38419 39.05131 53.41127
+B2 −394.99957 1317.24200 670.21730 256.77320 370.59340
+C2 703.25948 296.44660 110.47500 157.52920 232.39330
+A3 12.47878 13.45950 10.63947 9.46488 6.11403
+B3 614.96786 2771.16300 1581.74800 703.66950 704.36880
+C3 130.19653 161.78190 137.26320 113.68390 93.53919
+kσ 0.35652 0.25117 0.25498 0.24353 0.27189
+References
+1. Park,Y.W.;Narayanan,T.S.N.S.;Lee,K.Y.Effectoftemperatureonthefrettingcorrosionoftinplatedcopperalloycontacts.Wear
+2007,262,320–330.[CrossRef]
+2. Fu,R.;Choe,S.Y.;Jackson,R.L.;Flowers,G.T.;Bozack,M.J.;Zhong,L.;Kim,D.Vibration-Inducedchangesinthecontactresistance
+ofhighpowerelectricalconnectorsforhybridvehicles.IEEETrans.Compon.Packag.Manuf.Technol.2012,2,185–193.[CrossRef]
+3. Huang,B.;Li,X.;Zeng,Z.;Chen,N.Mechanicalbehaviorandfatiguelifeestimationonfrettingwearformicro-rectangular
+electricalconnector.Microelectron.Reliab.2016,66,106–112.[CrossRef]
+4. Kloch,K.T.;Kozak,P.;Mlyniec,A.Areviewandperspectivesonpredictingtheperformanceanddurabilityofelectricalcontacts
+inautomotiveapplications.Eng.Fail.Anal.2021,121,105143.[CrossRef]
+5. Flowers,G.T.;Xie,F.;Bozack,M.J.;Hai,X.;Rickett,B.I.;Malucci,R.D.AStudyofthephysicalcharacteristicsofvibration-induced
+frettingcorrosion.IEEETrans.Compon.Packag.Technol.2006,29,318–325.[CrossRef]
+6. Wang,X.;Ping,X.;Zeng,X.;Wang,R.;Zhao,Q.;Ying,S.;Hu,T.FrettingfatigueexperimentandsimulationofWC-12Cocoating
+takingintoaccounttheweareffects.Surf.Coat.Technol.2022,441,128555.[CrossRef]
+7. He,W.;Feng,Y.;Wu,S.;Wu,K.;Ye,J.;Wang,W.Numericalsimulationontheeffectofcurrentintensityonelectricalcontact
+performanceofelectricalconnectorssubjecttomicro-slipwear.Wear2024,542–543,205270.[CrossRef]
+8. Hannel,S.;Fouvry,S.;Kapsa,P.;Vincent,L.Thefrettingslidingtransitionasacriterionforelectricalcontactperformance.Wear
+2001,249,761–770.[CrossRef]
+9. Park,Y.W.;Narayanan,T.S.N.S.;Lee,K.Y.Effectoffrettingamplitudeandfrequencyonthefrettingcorrosionbehaviouroftin
+platedcontacts.Surf.Coat.Technol.2006,201,2181–2192.[CrossRef]
+10. Park,Y.W.;Bapu,G.N.K.R.;Lee,K.Y.Studiesoftincoatedbrasscontactsinfrettingconditionsunderdifferentnormalloadsand
+frequencies.Surf.Coat.Technol.2007,201,7939–7951.[CrossRef]
+11. Pecht,M.;Jaai,R.Aprognosticsandhealthmanagementroadmapforinformationandelectronics-richsystems.Microelectron.
+Reliab.2010,50,317–323.[CrossRef]
+12. Archard,J.F.Contactandrubbingofflatsurfaces.J.Appl.Phys.1953,24,981–988.[CrossRef]
+13. Ling,S.;Xu,L.;Li,D.;Zhai,G.Frettingwearreliabilityassessmentmethodologyofgold-platedelectricalconnectorsconsidering
+manufactureparametersdistribution.Microelectron.Reliab.2020,114,113787.[CrossRef]
+14. Fouvry,S.;Liskiewicz,T.;Kapsa,P.;Hannel,S.;Sauger,E.Anenergydescriptionofwearmechanismsanditsapplicationsto
+oscillatingslidingcontacts.Wear2003,255,287–298.[CrossRef]
+15. Ji,X.;Wu,Y.;Lu,B.;Pascucci,V.C.Frettingcorrosiondegradationofnon-noblemetalcoatedcontactsurfaces:Atheoreticalmodel.
+Tribol.Int.2016,97,31–37.[CrossRef]
+16. Wu,J.;Wu,C.;Cao,S.;Or,S.;Deng,C.;Shao,X.Degradationdata-driventime-to-failureprognosticsapproachforrollingelement
+bearingsinelectricalmachines.IEEETrans.Ind.Electron.2019,66,529–539.[CrossRef]
+17. Wu,Q.;Ding,K.;Huang,B.Approachforfaultprognosisusingrecurrentneuralnetwork.J.Intell.Manuf.2018,31,1621–1633.
+[CrossRef]
+
+--- Page 18 ---
+
+Coatings2024,14,1587 18of18
+18. Yang,X.; Fang,Z.; Yang,Y.; Mba,D.; Li,X.Anovelmulti-informationfusiongreymodelanditsapplicationinweartrend
+predictionofwindturbines.Appl.Math.Model.2019,71,543–557.[CrossRef]
+19. Wang,H.;Zhao,Y.;Ma,X.;Yang,L.Equivalenceanalysisofaccelerateddegradationmechanismbasedonstochasticdegradation
+models.Qual.Reliab.Eng.Int.2017,33,2281–2294.[CrossRef]
+20. Zhu,J.;Chen,N.;Peng,W.Estimationofbearingremainingusefullifebasedonmultiscaleconvolutionalneuralnetwork.IEEE
+Trans.Ind.Electron.2019,66,3208–3216.[CrossRef]
+21. Li,W.;Shao,D.;Liu,S.StudyonPCA-RBFNeuralNetworkPredictionMethodofStorageLifeforHermeticallySealedRelay.In
+Proceedingsofthe5thInternationalConferenceonReliabilityofElectricalProductsandElectricalContacts,Wenzhou,China,16
+November2014.
+22. Li,T.;Pei,H.;Pang,Z.;Si,X.;Zheng,J.Asequentialbayesianupdatedwienerprocessmodelforremainingusefullifeprediction.
+IEEEAccess2020,8,5471–5480.[CrossRef]
+23. Zhang,Z.;Si,X.;Hu,C.;Lei,Y.Degradationdataanalysisandremainingusefullifeestimation:Areviewonwiener-process-based
+methods.Eur.J.Oper.Res.2018,271,775–796.[CrossRef]
+24. Fouvry,S.;Jedrzejczyk,P.;Perrinet,O.;Alquier,O.;Chalandon,P.Introductionofa“ModifiedArchardWearLaw”toPredict
+theElectricalContactEnduranceofThinPlatedSilverCoatingsSubjectedtoFrettingWear. InProceedingsofthe58thHolm
+ConferenceonElectricalContacts,Portland,OR,USA,23–26September2012.
+25. Dréano,A.;Fouvry,S.;Guillonneau,G.Atribo-oxidationabrasivewearmodeltoquantifythewearrateofacobalt-basedalloy
+subjectedtofrettinginlow-to-mediumtemperatureconditions.Tribol.Int.2018,125,128–140.[CrossRef]
+26. Laporte,J.;Perrinet,O.;Fouvry,S.Predictionoftheelectricalcontactresistanceenduranceofsilver-platedcoatingssubjectto
+frettingwear,usingafrictionenergydensityapproach.Wear2015,330,170–181.[CrossRef]
+27. Pompanon,F.;Fouvry,S.;Alquier,O.InfluenceoftherelativehumidityandH2S-SO2pollutedaironthefrettingwearbehavior
+ofsilver-platedelectricalcontacts.Wear2022,508,204455.[CrossRef]
+28. Sun, B.; Li, Y.; Wang, Z.; Ren, Y.; Feng, Q.; Yang, D.; Lu, M.; Chen, X.Remainingusefullifepredictionofaviationcircular
+electricalconnectorsusingvibration-inducedphysicalmodelandparticlefilteringmethod.Microelectron.Reliab.2019,92,114–122.
+[CrossRef]
+29. Lim,C.K.R.;Mba,D.SwitchingKalmanfilterforfailureprognostic.Mech.Syst.SignalProc.2015,52–53,426–435.[CrossRef]
+30. Feng,Q.;Zhao,K.;Sun,B.;Zhu,C.ElectricalConnectorUltimateVibrationLoadQuantizationandApplicationTechnology.In
+Proceedingsofthe4thIEEEInternationalConferenceonPrognosticsandSystemHealthManagement(PHM),Milan,Italy,8–11
+September2013.
+31. Park,Y.W.;Bapu,G.N.K.R.;Lee,K.Y.Theinfluenceofcurrentloadonfrettingofelectricalcontacts.Tribol.Int.2009,42,682–689.
+[CrossRef]
+32. Carvou,E.;BenJemaa,N.Statisticalstudyofvoltagefluctuationsinpowerconnectorsduringfrettingvibration. IEEETrans.
+Compon.Packag.Technol.2009,32,268–272.[CrossRef]
+33. Wang,P.;Zhang,G.;Lu,Z.;Yue,W.;Zhu,L.EffectofelectriccurrentsontribologicalbehaviorsofTi/MoS compositefilmsliding
+2
+againstaluminum.Surf.Topogr.Metrol.Prop.2019,7,025014.[CrossRef]
+34. Carvou,E.;ElAbdi,R.;Razafiarivelo,J.;Benjemaa,N.;Zindine,E.M.Thermo-mechanicalstudyofapowerconnector.Measurement
+2012,45,889–896.[CrossRef]
+35. Meng,Y.;Fang,H.;Zhang,C.;He,Y.;Ren,W.InvestigationonMeltErosionPhenomenonofHeavy-DutyConnectorsunder
+FrettingConditions.InProceedingsofthe68thHolmConferenceonElectricalContacts,Seattle,WA,USA,4–11October2023.
+36. Meng, Y.; Ren, W.; Han, Y.; Zhang, C.Effectsofcurrentloadonwearandmelterosionofelectricalcontactsunderfretting
+condition.Tribol.Int.2024,194,109511.[CrossRef]
+37. Ren,W.;Wang,P.;Song,J.;Zhai,G.Effectsofcurrentloadonwearandfrettingcorrosionofgold-platedelectricalcontacts.Tribol.
+Int.2014,70,75–82.[CrossRef]
+38. Slade,P.G.ElectricalContacts:PrinciplesandApplications,2nded.;CRCPress:NewYork,NY,USA,2014;pp.57–69.
+39. Braunovic,M.;Konchits,V.V.;Myshkin,N.K.ElectricalContacts:Fundamentals,ApplicationsandTechnology;CRCPress:BocaRaton,
+FL,USA,2006;pp.59–64.
+40. Rubio,J.D.StabilityanalysisofthemodifiedLevenberg-Marquardtalgorithmfortheartificialneuralnetworktraining.IEEE
+Trans.NeuralNetw.Learn.Syst.2021,32,3510–3524.[CrossRef]
+Disclaimer/Publisher’sNote: Thestatements, opinionsanddatacontainedinallpublicationsaresolelythoseoftheindividual
+author(s)andcontributor(s)andnotofMDPIand/ortheeditor(s).MDPIand/ortheeditor(s)disclaimresponsibilityforanyinjuryto
+peopleorpropertyresultingfromanyideas,methods,instructionsorproductsreferredtointhecontent.

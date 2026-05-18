@@ -1,0 +1,206 @@
+FILE: Wave_Propagation_and_High_Frequency_Signal_Transmission_across_Contact_Interfaces.pdf
+PAGES: 8
+
+--- Page 1 ---
+8.1
+Wave Propagation and High Frequency Signal Transmission across
+Contact Interfaces
+RobertD. Malucci
+RD Malucci Consulting
+Naperville, Illinois
+AugustoP. Panella
+MolexIncorporated
+Lisle, Illinois
+Abstract
+Theresistanceandcapacitance oftypicalmulti-point contact interfaces havebeen usedto assess the impactonhigh
+frequencysignal integrity. Previous workhasreportedthatthe impedance ofdegraded contactinterfaces canaffecthigh
+frequencysignals.
+Previous workhasalsorelatedhowa contact interface can betreatedasa circuit element consisting ofacontact
+resistance inparallelwith an effective contact capacitance. Itwas also statedthatfurtherrefinementofthistechnique
+wouldhelp quantifyhigh frequencyeffects fromthemulti-pointcontactimpedance. Thispaper further extends the
+response ofthe contact interfacetohigher frequencies. Specifically, thepaper includesresearch intotherelationship of
+wavepropagationrelativeto contact interface physics.
+Bothtransmission lineparameters andfield effects areusedto studythe impactofcontactgeometryanddegradation on
+wavepropagation. These effects are quantified andreportedinthis paper. Moreover, time domain dataintegrity
+analysis is usedto further qualifytheresults.
+Itis believedthatthis studyhelpsprovide abasis for furtherworkrelatingthe significance ofcontactdegradationto
+effectivetransfer ofhigh-speedpacket data.
+Thetools usedtoperformthe analysis includebothhigh
+Introduction
+frequencystructure simulators in conjunctionwithhigh
+frequency steadystate andconvolution simulation. The
+Traditional contactinterface analysis has focused on DC high frequencystructure simulation isbased on finite
+principles. Further workhas been donetorelatebasic
+elementanalysis andtheapplication ofMaxwell's
+electrical parameters (L, R, andC)tothehigh frequency
+equations. [7][8]
+AC performance ofelectrical contacts as shown inFigure
+1. [1][2][3][4]
+Discussion
+ContactInterface Inthepastwhen signal frequencies were low, one could
+Bulk BLilk
+modelthemulti-spotcontact interface, as amulti-path
+rbuk Lb,k ~~~~~aCsP,ite rbuk electrical circuit comprised ofparallelresistive elements
+[5]. Each elementis assumedtobethe constriction
+resistance ofan individual asperitycontact spot. In
+addition, one couldincorporatetheeffects ofthe electrical
+interaction between asperities duetothe current flowing
+in eachparallel pathas discussedbyGreenwood [6]. All
+Figure1:TypicalContactInterfaceModel
+ofthese considerations assume lowfrequency(orDC)
+Thenextstep inunderstandinghigh frequencyeffects ofa behavior asthe signal current flowsthroughthe contact.
+contact interface requires theaddition ofreturnpath However, asthe signal frequencies increase, the flowof
+structure andtherelatedapplication ofTransverse energychanges fromDC conditionsthroughthe
+Electro-Magnetic (TEM) principles [3][9]. In essence, a conductor to complexwavepropagationthroughthe
+rigorous studyusing fieldpropagation is usedinplace of dielectric.
+basic electricalparameters.
+Inthelatter case, asthesignal frequencies increase, the
+Thisreportanalyzestherelationship between contact electromagneticfieldspenetrate less ofthe conductor and
+asperities andhigh frequencyresponseusingtypical effectivelypropagateprimarilyinthedielectricbetween
+electrical finite elementtechniques. theconductors and inathin surface layer ofthe
+conductor. Thisphenomenonis commonlyreferredtoas
+199
+1-4244-0581-5/06/$20.000 2006IEEE
+Authorized licensed use limited to: SOUTHWEST JIAOTONG UNIVERSITY. Downloaded on March 30,2026 at 07:30:59 UTC from IEEE Xplore. Restrictions apply.
+--- Page 2 ---
+the skin effect. Thishasthe effect ofincreasingthe series AsperityHeights= 4nm, 40nm, 400nm
+resistance, as less ofthe conductor is beingutilized in
+Asperitydiameter = 1.1 um
+carryingthe signal current. In addition, asthe signal
+approaches andpropagates across themulti-spotinterface, Inner diameter ofcoaxial outerconductor 3.31mm
+less ofthe interface isutilizedandthustheDC analysis
+Outer diameterofcoaxial inner conductor 0.91mm
+no longerapplies in estimatingthemulti-spot contribution
+tothe overallresistance. Thiswas discussedbyone ofthe The size ofthe conductor was chosen to facilitate later
+authors inan earlier paper [4] whereitwas foundthatthe prototyping.
+effective contactresistance increased duetothe skin
+depthbyaffectingboth thebulkresistance andthemulti- Test Vehicle DCAnalysis
+spot contribution. Moreover, contact capacitance andits
+affects on contact impedance were also discussed inthat Fromthe DCperspective, theresistance ofa severely
+paper interms ofits impacton signalpropagation. Inthe degraded contactinterfacethathas a singleremaining
+case ofcontact capacitance, itwas proposedthat contact asperitycanbe estimatedbyassumingacylindrical shape
+degradation affects the level ofeffective capacitance. with asizetypical ofmicro-contact spots; consequently,
+the following formula canbeused [4][1]:
+Consequently, signalpropagation is expectedto depend
+on signal frequencyandcontact degradation. Asthese Rtotal= Rcylinder + Rcs-ticton
+results depended on specific assumptionsregarding skin
+effects andcontact capacitance, itwasrecommendedthat Where:
+further analysis be conductedtovalidatethese earlier
+results. Thepresentpaperprovides a studywhere field
+modeling isusedto developwavepropagation across cylinde:r A p fe h a and R onstriction -- d
+various contactinterface configurations (from cleanto
+degraded conditions). These simulations provide a Area=cross-sectional areaoftheasperity
+number ofresultsrelatedto signalpropagation. This h= asperityheight
+includes theimpact onperformance characteristics such d=asperitydiameter
+as insertion loss, returnloss, time domain signals and p = asperityresistivity
+current distribution inthe conductors. Theseresults were
+Forthethree asperityheights inthis paper, we findthe
+obtainedforvarious interface conditions andareprovided
+following asperityresistancevalues:
+inthe following sections.
+Single 4nm asperity 15.75mQ
+Several authors [2][4][11] have appliedtheuse of
+Single 40nm asperity 16.4mQ
+schematic levelrepresentations to generallyrepresentthe
+Single 400nm asperity 23 mQ
+performance ofconnectors andcontacts. This approach
+has limitstousefulness inAC systems andis onlygood Effectively, fora single asperity, this places amaximum
+foralimitedset ofassumptionsrelatedtothefrequency of23 mQ ofresistancein serieswithacontrolled
+range ofstudy. impedancetransmission line of50 ohms. Thisresistance
+is over2000times lessthan (or only0.040O of)the system
+For instance, when appliedto frequencies wherethe
+impedance. Althoughhighbythe standards ofcontact
+structures aregeometrically significantrelative to
+physics, this is lowifrelatedtothestandards ofsignal
+wavelength, themodelsneedtomake some implied
+propagation.
+assumptiontothereference planeandmode of
+propagation. IntheAC example, signalpropagation is
+not solelyinaconductor. Instead, asmentioned earlier, at Test Vehicle Configurations
+higher frequencies, almost allofthe energyispropagated
+Interface Structures
+as awavemodethroughthedielectric. Further, itis
+impossible to definethis TEMmodepropagation in
+All interfaceswere setup as an electricallyserial contact
+transmission lineswithoutthereference plane. [8]
+in a coaxialenvironment. Thecoaxialenvironmentwas
+usedto satisfyTEMmodepropagation requirementsfor
+Description oftest vehicle high frequencysignals. [8]
+Thetest samples andspecific asperitycharacteristics are
+brieflydescribedbelow.
+"Flat Contact" diameter = 0.91mm
+"Spherical Contact" diameter = 0.040mm
+200
+Authorized licensed use limited to: SOUTHWEST JIAOTONG UNIVERSITY. Downloaded on March 30,2026 at 07:30:59 UTC from IEEE Xplore. Restrictions apply.
+--- Page 8 (last) ---
+As shown in Figure 1lb, the spherical interface does show the Forty-Sixth IEEEHolm Conference onElectrical
+increasinglygreater differences forthe4nm, 40nmand Contacts, 2002, p.212
+400nmthick dielectric interface at 1GB/s.
+5. Holm, "Electric Contacts", Springer-Verlag, NewYork
+1267, p52
+Conclusions
+6. GreenwoodJ.A. "Constriction Resistance andtheReal
+Athigh frequencies, the difference between aperfect AreaofContact" Proceedings ofthe3rdInternational
+interface andafullydegradedinterfacemaybenegligible Research Symposium onElectrical ContactPhenomena,
+interms ofwavepropagation. As shown above, signal June 1966.
+distortion depends onfrequencyandlevel ofdegradation
+7. AnsoftHFSS vl0.1 OnlineHelp
+(i.e. filmthickness). Forexample, signalswith frequency
+contentgreaterthan 500MHz canbe successfully 8. Shen, LiangChiandKong, JinAu"Applied
+propagatedthrough afullydegradedinterfacewith40nm Electromagnetism; SecondEdition", PWS Engineering,
+ofoxide film orless. 1987, Boston, MIA.
+Similarly, as longas aminimalDC conductionpath is 9. Bogatin, Eric, "SignalIntegrity- Simplified", Prentice
+maintained, as small as a single asperity, AC signals (as HallModem Semiconductor Design Series, 2004
+foundin datapackets) can be easilypassed. Although it
+10. "S-Parameter Techniques forFaster, Moreaccurate
+maybepossibleto furtherrefinethemodelingprocess to
+NetworkDesign", UP TestandMeasurementApplication
+include further details in granularityofasperitycountand
+Note95-1; 1997
+distribution, theresearchpresented does bracketmaxima
+andminimainterface examples. Further, withinthe 11. Timsit, Ronal S.; "High SpeedElectronic Connectors:
+maximummagnitude ofrealizable limits, the difference is AReviewofContactProperties"; IEICETransactions on
+relativelyinsignificant inmostpracticalcaseswhere film Electronics; August2005
+thickness stays below40nm. This conclusionapplies for
+eitherthehigh frequencyorhigh datarate cases (i.e. GHz. Biographies
+or Gb/s).
+RobertD. MaluccireceivedhisPh.D. andBA. degrees
+Further Work in Physics fromthe State UniversityofNewYork at
+Buffalo.
+Itis always importantto confirm analyticalmodels with
+Hehasheldanumber ofpositions involvingtechnical
+empiricalresults. Consequentlythenext step isto
+management andappliedresearch inthe Commercial and
+develop confirmation data. Inthis study, the geometries
+Aerospace fields. Careerengagements includeDirectorof
+usedwere selectedto facilitatethe confirmation work.
+the ReliabilityGroup atMolexIncorporated, Technical
+Further studies couldincludeusingthe same interface Manager on SDIprojects atFordAerospace, Applied
+conditions fortraditional connector geometrieswithouta ResearchManager atITTCannon andResearch Scientist
+TEMmode ofpropagation. atAMPIncorporated.
+Hehasworked inthe fieldofelectrical contacts for over
+References
+25 years onproblems involving contactphysics, product
+designs, reliability, materialsproperties andfailure
+1. Malucci, R.D. "High Frequency Considerations for
+Multi-Point Contact Interfaces" Proceedings oftheForty-
+analysis andhaspublishednumerous papersinthese
+Fifth IEEE Holm Conference onElectrical Contacts,
+subjects. Hehasrecentlytaken earlyretirementfrom
+2001, p. Molex andcurrentlyhas starteda consultingbusiness in
+the fieldofelectrical contacts.
+2. Dervos, C.T. andMichaelides, J.M. "TheEffect of
+ContactCapacitance on Current-Voltage Characteristics Augusto P. Panellareceivedhis BS degree inElectronics
+ofStationaryMetalContacts", IEEETransactions, fromDeVryUniversity.
+CPMT, PartA, Vol. 21, NO.4, December 1998, P530 He is aTechnologist andEngineering Managerforthe
+3. Lavers, J.D. andTimsit, R.S. "Effect ofSignal
+CorporateAdvancedDevelopmentgroup ofMolex
+Frequencyon Constriction Resistance" Proceedings ofthe Incorporated. His work for over 18 years is inthe fields
+Forty-Seventh IEEEHolm Conference onElectrical ofsignal integrity, power integrity, dataintegrity, system
+levelmodeling, channelmodeling, andFEA. Hehas
+Contacts, 2001
+written andpresentedmultiplepapers onthese subjects.
+4. Malucci, R.D. "The Impact ofContact Resistance on Hehas 17patents.
+High SpeedDigital SignalTransmission"; Proceedings of
+206
+Authorized licensed use limited to: SOUTHWEST JIAOTONG UNIVERSITY. Downloaded on March 30,2026 at 07:30:59 UTC from IEEE Xplore. Restrictions apply.

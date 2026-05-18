@@ -1,0 +1,378 @@
+FILE: Effect_of_pulse_plating_parameters_on_electrical_contact_behavior_of_nickel_coatings.pdf
+PAGES: 6
+CHARS: 24898
+
+IEEE TRANSACTIONS ON COMPONENTS, PACKAGING, AND MANUFACTURING TECHNOLOGY-PART A, VOL. 17, NO. 2, JUNE 1994 303
+Effect Of Pulse Plating Parameters On Electrical
+Contact Behavior Of Nickel Coatings
+S. Benhenda, N. Ben jemaa Associate Member, IEEE, and M. Bourir
+Abstract-Pulse and dc plated nickel coatings onto copper II. EXPERIMENTADLE TAILS
+substrates were investigated in view of their use as under-
+layer in Au/NiilCu or as external protective coatings. Deposition
+parameters were varied in order to determine their influence
+A. Coatings Preparation
+on the microstructure--and consequently on the electrical con-
+tact propertie-f the electrodeposited Ni films. XRD analy- Nickel was deposited from an additives-free Watts bath
+sis, roughness and hardness measurements, as well as SEM (bath composition in Table I). A 1-L open Pyrex glass beaker
+studies were performed on these samples. Preferred orientation was used for the cell. The nickel was deposited onto copper
+and microstructure changes were observed as current density
+substrates (1 x 1.5 = 1.5 cm2 in size). Three samples were
+and pulse plating frequency were increased. Smooth and dense
+coatings were obtained for high pause-to-pulse ratio, 25-75 Hz loaded in each run. Two had a spherical shaped contact in
+pulse-plating frequencies, and low current density. The contact the middle of the sample. The pure Cu exhibited large grains
+resistances R, of the as-deposited samples in approach and insert with size between 3 and 10 pm. The substrates were degreased
+mode were measured versus load F, in the range 0.1-10 N. with liquid detergent and washed with deionized water. They
+It was found that initial contact resistance follows the power
+were subsequently cleaned in an acetone ultrasonic bath and
+law R, = KF,-", where n is hardness and coating topography
+dependent. Moreover, aging samples in daily cyclic atmosphere then immersed in diluted HCl solution (10%) for 1 min, and
+shows an increase in contact resistance during the test, but ohmic finally rinsed in deionized water. All these cleaning operations
+behavior prevails as verified by current-voltage characteristics. were done immediately before deposition. The peak current
+Finally, mechanical behavior investigated by fretting study shows
+density in the various experiments was varied between 1 and
+that pulse reverse condition improves contact resistance stability.
+14 A/dm2. Deposits were produced with rectangular pulsed
+Index Terms-Nickel coatings, pulse plating, contact resistance, cathodic current with frequencies ranging from 10 to 500
+fretting corrosion. Hz. The pause-to-pulse ratio (Toff/To=n a) of this current
+wave was varied from 1 to 5. Nickel deposits were also
+I. INTRODUCTION produced under dc conditions at 35OC. The plating time
+E for each experiment was determined from the Faraday 's
+LECTRODEPOSITED nickel is mainly used in the elec-
+law on the assumption of 100% current efficiency to get a
+tronics industry for various contact and connector ap-
+nominal thickness of 5 pm. The growth morphology was
+plications as a diffusion barrier sublayer between copper N
+examined by scanning electron microscopy and roughness
+alloy substrate and gold [l], [2]. Pulsating current deposition
+tester (Mitutoyo Surftest 201).
+with proper parameter settings can affect properties such as
+smoothness, porosity, and defect density [3]. Corrosion process
+could be different for nickel films prepared with different
+B. Contact Resistance Measurements
+parameters and affect contact resistance stability. In this paper,
+The contact resistance measurement apparatus used has been
+the relationship between structure and contact resistance will
+developed in the laboratory and has been described previously
+be discussed as a consequence of deposition parameters. First,
+the samples obtained under various deposition parameters are [4]. This fully automated equipment was designed to measure
+the contact resistance under controlled loading of 0.1-10 N
+tested. So, contact resistances both in approach mode (relay
+applications) and in the insert mode (connector applications) (F,). This was carried out between a flat sample and either
+a shaped one or a Au-plated reference probe. They are both
+are evaluated. Second, the samples are exposed to a cyclic
+hemispherical with a diameter of 1.5 mm. Also, it was possible
+variation atmosphere where contact resistance is continuously
+to simulate the connector insertion while contact resistance,
+measured. Also, current-voltage characteristics were carried
+insert force, and contact force were being measured (n.b.:
+out to allow nonlinear conduction disclosure. Finally, mechan-
+Care was taken to avoid breakdown of coatings and corrosion
+ical stability is investigated by fretting corrosion test.
+film by progressive touch in dry electrical conditions). The
+resistance measurements reported here were obtained at a
+source current of 100 mA with a programmed compliance
+Manuscript received June 1993; revised January 16, 1994.
+S. Benhenda and N. Ben jemaa are with the Universitk de Rennes I, Dpt. voltage in the range of 4 mV to 500 mV. Furthermore, for
+de Physique Atomique et MoMculaire, 35042, Rennes cedex, France. a corroded sample, the current-voltage characteristics were
+M. Bourir is with the Centre Universitaire de Mostaganem, Dpt. de
+carried out, firstly in forward (current flow 100 nA-100 mA,
+Physique, BP 227 Mostaganem, Algkrie.
+IEEE Log Number 9401772. from probe to sample) and then in the reverse direction
+0162-8828/94$04.00 0 1994 IEEE
+Authorized licensed use limited to: SOUTHWEST JIAOTONG UNIVERSITY. Downloaded on March 31,2026 at 08:27:30 UTC from IEEE Xplore. Restrictions apply.
+304 IEEE TRANSACTIONS ON COMPO"TS, PACKAGING, AND MANUFACTURING TECHNOLOGY-PART A, VOL. 17, NO. 2, JUNE 1994
+TABLE I
+DEPOSITIOCNO NDITIONS
+Bath
+NiS04.6HzO 240 pfl ,.-.0 .4 -
+NiClz .6Hz 0 45 g/l 5
+H3B03 in deionized water 30 g/l v
+P A H g itation a m d e j c u h st a e n d i c t a o l 4.0 with NiC03 and HzS04 ( z I) 3.3 -
+Temperature 2OoC, 3OoC, 4ooC, 50°C, 60°C CI
+Current 0
+0.2 - i
+Peak current density 1 to 14 Ndm2
+Pause-to-pulse ratio
+1 to 5
+a = (ToffITon)
+Frequency DC, 10 to 500 Hz 01
+10 20 30 40 50 60 70
+Electrodes TEMPERATUR, ("C)
+Cathode omc cu Fig. I. Roughness of Ni coatings versus deposition temperature (a =1, 33
+Anode Ni Hz, j, = 2 "2).
+under 0.5-N loading. The I-V plots allowed contact resistance
+determination and nonlinear conduction disclosure.
+C. Corrosion Test
+Environmental stability was evaluated by exposing the
+Ni-coated Cu samples to the influence of humidity and tem-
+perature during a daily cycle in ambient atmosphere. Samples
+were introduced in the climatic chamber while simulation
+insertion under a loading force of 2 N. The environmental
+exposure test was as follows: 4 h at 25°C and 50% RH,
+followed by 10 h at 55°C and 95% RH, followed by 2 h
+at -40°C and 3 h at 155°C; total exposure was for nine days.
+0 200 400 600
+Finally, fretting corrosion tests were carried out at ambient
+PULSE PLATlNG FREQUENCY (Hz)
+temperature.
+Fig. 2. Normalized intensity of the Ni( 111 ) XRD reflexion relative to the
+(200) reflexion versus pulse plating frequency ( j, = 2 Ndm', t =3OoC, a
+111. RESULTSA ND DISCUSSION = 1).
+A. X-ray Diffraction Analysis, SEM Observations and transform in flake-like structure. At a = 5, the surface
+and Roughness Measurement topography becomes smooth with small crystallite size and a
+Effect of temperature, pause-to-pulse ratio (a), frequency dense structure; this result is in agreement with the literature
+and current density on the surface topography of the Ni [3], [5]. The corresponding surfaces topography are shown in
+deposits were examined. SEM micrographs and roughness Fig. 4.
+measurements of Ni films deposited under the conditions of Ni films deposited under certain conditions (a = 1, j, = 2
+a =1, j, = 2 A/dm2, pulse frequency 33 Hz, at 20°C and A/dm2, 30°C ) and different pulse frequencies were observed
+60°C show uniformly distributed crystallite size roughness. by XRD and SEM. Fig. 2 shows the effect of the pulse plating
+For 30°C and 4OoC, both deposits have the same topography. frequency on the orientation and topography of the Ni coatings.
+However, when the temperature is increased from 20°C to The normalized intensity of the Ni(ll1) reflexion relative
+5OoC, the crystallite size becomes smaller and domains with to the (200) reflexion in the XRD pattern has been plotted
+sharp edges develop, especially at 50"C, and give a mixed versus pulse plating frequency. As the frequency increases,
+topography with nonuniform roughness. At 60"C, a regular the (111) orientation is replaced by the (200) orientation.
+surface topography is obtained with symmetrical crystallites, Also, the topography changes from a cauliflower-like structure
+probably due to enhanced diffusion rate of the species on the at 10 Hz to a smooth and dense structure as the freqency
+cathode surface. Fig. 1 shows a typical roughness plot versus increases. At frequencies larger than 100 Hz large nodules
+temperature. develop. Observation of the roughness distribution shows that
+SEM observations of Ni deposits at 3OoC, j, = 2 A/dm2, at pulse frequencies between 25 Hz and 75 Hz, the topography
+pulse frequency of 33 Hz, and different pause-to-pulse ratios is uniform with low roughness (0.2 pm).
+(a = 1-5) show that all the deposits exhibit a uniform SEM observations of Ni films deposited under conditions
+topography. For a = 1-2, the crystallites are of spherical shape. (a = 1, pulse frequency of 50 Hz, and 30°C) at different
+As a increases to 3 and 4, the crystallites become smaller average current densities show that at j, = 1 A/dm2 we have
+Authorized licensed use limited to: SOUTHWEST JIAOTONG UNIVERSITY. Downloaded on March 31,2026 at 08:27:30 UTC from IEEE Xplore. Restrictions apply.
+BENHENDA et al.: ELECTRICAL CONTACT BEHAVIOR OF NICKEL COATINGS 305
+r 1000
+o.8
+AC
+E
+v 100
+U
+2
+K?
+(R
+e:
+t; 10
+3
+0
+03
+02
+0 2 4 6 8 1 0 CONTACT FORCE (N)
+CURRENT DENSITY (A/dm^2)
+Fig. 4. Contact resistance of Ni coatings deposited at different a
+F (Z ig O . O ) 3 . r efl N ex o i r o m n a v li e z r e s d u s i n c t u e r n r s e i n ty t d o e f n t s h it e y N (t i( = ll1 3 ) O X o R C D ). reflexion relative to the ( a p n a d u s ( e c - ) t o c - o p r u r l e s s e p r o a n t d io t s o ) v s e u r r s f u a s c e p t r o o p g o r g e r s a s p iv h e y lo o a b d ta i d n u e r d i n w g it a h p p th ro e ac in h d . i ( c a a ) t , e d ( b a ),
+values at (3OoC, 33 Hz).
+flake-like morphology with sharp edges and dense structure.
+which shows also the corresponding surface topography.
+As the current density is increased to 3 A/dm2 and 5 A/dm2,
+Contact resistance varies as R, = KF,-", where the exponent
+a cauliflower-like structure and domains consisting of large
+n is close to 1 when a = 3-5. However, for a = 1-2, the
+nodules develop. At j, = 7 A/dm2, the deposits present
+contact resistance varies under two modes with, respectively,
+uniform topography with some voids.
+two exponents values: n = and n = f. The transition
+Fig. 3 shows the effect of the current density on the
+between these two modes occurs between 0.8 N and 1.5 N.
+orientation and topography of the Ni coatings obtained under
+This different behavior could be explained as follows: For the
+dc conditions and at 30°C. The normalized intensity of the
+coatings (a = 3-5), the contact resistance varies in a manner
+Ni( 111 ) reflexion relative to the (200) reflexion in the XRD
+so that the contact area between the probe and the flat surface
+pattern has been plotted versus current density. Preferred
+increases under loading. As the load increases, no further
+orientation changes from (111) to (200) as the current den-
+contacts points are created; this is due to the uniformity of
+sity increases. (1 11) orientation is characterized by uniform
+the surface topography either if the surface is a fine-grained
+topography with symmetrical crystallites and voided structure.
+structure (a = 5, (c) view) or of uniform roughness (a = 3,
+As the current density is increased, the densification of the
+(b) view). When the surface topography consists of nodules of
+film increases and domains with large nodules appear (last
+irregular size (a = 2, (a) view), contact resistance decreases
+SEM picture corresponding to j = 9A/dm2). Roughness
+as contact area increases. But in this case, when the load
+measurement shows a smaller roughness and crystallites size
+reaches a criritical value, the number of the contacts points
+distribution for pulsed currents deposits.
+is enhanced and contact resistance is characterized by a more
+To summarize, Ni coatings with uniform topography, low
+sharply decreasing law.
+roughness and dense structure could be obtained under the
+Contact resistance in insert mode: In order to simulate
+following conditions: low temperature (3OoC), medium pulse
+frequencies (25-75 Hz), low average current density Ga = connector operation, the sample is slid under the probe (4 mm
+track length). The average resistance during this movement is
+2A/dm2), and high pause-to-pulse ratio (a = 5).
+given in Fig. 5 for uncoated copper and nickel-coated copper
+samples over five loads (0.5, 1, 2, 4, and 8 N). In this case,
+B. Initial Contact Resistance
+all contact resistance values decrease because of the cleaning
+The aim of this measurement was to evaluate constriction effect of the contact area. The contact resistance is given by
+resistance both in the approach phase and in the insert mode, R, = K,F,-", where n is between 0.5 and 1. It seems that
+and also to compare contact resistance of the different nickel n exponent value is related to the hardness of the Ni film.
+coatings obtained under various parameters. In this case, the As an example, Fig. 6 shows Vickers indent under 10 g load
+contact resistance was measured on samples in their initial of two nickel samples prepared, respectively, at Q = 2 (Ni2),
+state. which gives the highest contact resistance and at T = 60°C
+Contact resistance in approach versus load: The contact (Ni60), which gives the lowest contact resistance. Evidently
+resistance of a fiat sample has been evaluated by means of a the former sample presents a higher hardness, which induces
+reference probe during contact approach while continuously a lower contact area between the probe and the sample. On
+increasing the force from 0.1 N to 10 N at a slow rate of the other hand, insert force measured while the sample is
+0.2 Ns-' to avoid mechanical effect. Ni-coated Cu samples slid under load is shown in Fig. 7. Ni2 exhibits the lowest
+obtained under different deposition parameters were studied. In insert force, according to its higher hardness. A typical plot
+the approach mode, typical results of contact resistance versus for R, of Ni film deposited at a pulse frequency of 50 Hz
+load F, for different pause-to-pulse ratios are given in Fig. 4, is shown in Fig. 5.
+Authorized licensed use limited to: SOUTHWEST JIAOTONG UNIVERSITY. Downloaded on March 31,2026 at 08:27:30 UTC from IEEE Xplore. Restrictions apply.
+I
+I
+306 IEEE TRANSACTIONS ON COMPONENTS, PACKAGING, AND MANUFACTUIUNG TECHNOLOGY-PART A, VOL. 17, NO. 2, JUNE 1994
+10 .
+Ni(a=l, 60°C. 33Hz)
+,.-. v Ni(n=2. 30°C 33Hz)
+C 0 Ni(a=l, 30°C. 50Hz)
+v E 0 C"
+wUs
+8 1
+w
+e 1
+4 .
+z
+Ni(o=Z. 30'C. 33Hz)
+U o: N i(a=l. 30'C. 50Hz)
+.=I:: 60.C. 33Hr)
+01 1 I I
+01 1 10 01 1 10
+CONTACT FORCE (N) CONTACT FORCE (N)
+Fig. 5. Contact resistance versus force in insert mode for various Ni coatings Fig. 7. Insert force versus contact force for various Ni coatings and copper
+and copper substrate. substrate.
+0, and C1 signals in the bright part surrounding the effective
+contact area. The fact that macroscopical degradation occurs
+around the contact area leads one to assume that a galvanic
+corrosion process takes place betwen the porous nickel coating
+and copper substrate in an atmosphere where the electrolytic
+path could be maintained by capillarity between the two
+samples, outside the effective contact area (central part). It
+has been shown by Simon and Perrin [7] that chlorine, even
+added as small quantity (0.01 ppm) to a pollutant mixture of
+gas, increases considerably the corrosion kinetics. In our case
+chlorine could come from the samples preparation process and
+from the water vapour of the climatic chamber, and this could
+promote the formation of copper oxide, especially in the case
+Fig. 6. Vickers indents: (a) Ni at 60°C ; (b) Ni at Q = 2.
+of porous coating.
+Current-voltage plots showed ohmic behavior of the contact
+C. Contact Resistance afer Accelerated Aging resistance for all the contaminated Ni-coated Cu samples.
+High reliability contacts require a stable surface chem- Also, an increase of the contact resistance was observed except
+istry. In order to test the reliability of Ni coatings, we have for the sample prepared at pulse frequency of 75 Hz. The
+performed aging in a humid and temperature daily cyclic results are reported in Fig. 9, and the difference between the
+contact resistances could be explained by the formation of
+atmosphere. The temperature and humidity levels were varied
+thin oxide on the samples surface. When contact resistance
+respectively between -40°C and 155OC and between 50%
+measurement is run, oxide breaks partially and allows a
+and 95%.
+decrease in contact resistance value; however, this difference is
+Evaluation of the electrical contact behavior, which could
+more pronounced for the sample prepared under dc conditions,
+be different in a wide range of current and voltage, has
+and this behavior should be related to the surface topography.
+been carried out on current-voltage plots. Climatic chamber
+The (I-V) plot for an Sn coating contaminated in the same
+tests were carried on some samples prepared in dc and pulse
+conditions has been reported to give a relative comparison
+plating conditions. The visual aspect of the Ni films didn't
+and to show that electrical breakdown occurs at 100 mV for
+change after nine days of aging. However, we observed an
+Sn coating.
+increase for the contact resistance of the samples prepared
+under dc conditions, while relative stability was observed on
+those prepared under pulse plating conditions, especially at Iv. "ITING CORROSION
+pulse frequency of 75 Hz. SEM observation of the pulse plated The procedure involved loading a spherical contact shape at
+sample shows no sensible degradation of the contact surface 2 N against a flat surface, both surfaces in contact being of the
+area and X-rays lines scan analysis shows no change in Ni, Cu, same nature. The lower sample was sliding in an oscillatory
+0 and C1 signals (Fig. 8(a)). On the contrary, SEM observation manner. The cycles were run at 4 Hz; total amplitude of motion
+of the contact area of the dc sample shows a high degree of was 40 pm per cycle, and contact resistance measurements
+degradation of the surface (Fig. 8(b)). The corroded area shows were averaged over 100 cycles. Fig, 10 shows the typical
+a central dark domain surrounded by a bright one. X-ray lines relative fretting behavior of Ni-coated Cu substrates. The
+scan analysis (Fig. 8(b)) shows no signals variation in the results show that for all Ni coatings, prepared either under
+central part but a decrease of Ni signal and an increase in Cu, dc or simple pulse plating conditions, contact resistance was
+Authorized licensed use limited to: SOUTHWEST JIAOTONG UNIVERSITY. Downloaded on March 31,2026 at 08:27:30 UTC from IEEE Xplore. Restrictions apply.
+BENHENDA er al.: ELECTRICAL CONTACT BEHAVIOR OF NICKEL COATINGS 307
+I I I
+reverne
+102 1 o3 1 o4 1 o5
+FRETTING CYCLE
+Fig. 10. Contact resistance versus fretting cycle number.
+shown that the preferred orientation is current density and
+pulse plating frequency dependant. (11 1) orientation was re-
+lated to rough and voided structure. Constriction resistance
+behavior was related to surface topography of the Ni deposit
+as well as to its hardness.The pause-to-pulse ratio (a) is an im-
+portant parameter that determine the growth morphology of the
+coating deposited under pulsed current. For higher a,s mooth
+(b)
+and dense films are obtained, leading to contact resistance
+Fig. 8. SEM image of the aged contact area and the corresponding X-ray
+lowering. Nonporous and uniform coatings could be obtained
+lines scan analysis. (a) Ni pulsed (75 Hz). (b) Ni DC (1A).
+by using low current density (- 2 A/dm2) and medium pulse
+plating frequencies (25-75 Hz). When these conditions are
+fulfilled, corrosion effect in humid and temperature atmosphere
+is reduced. In this case, the pulse plated Ni coating properties
+are superior than those of Ni deposited under dc plating. Also,
+even at low temperatures of 20°C and 30°C shiny coatings are
+obtained. Finally, appropriate pulse reverse plating conditions
+delayed fretting corrosion.
+ACKNOWLEDGMENT
+The authors thank B.C.R. company (Algeria) and D. Travers
+of the University of Rennes for their technical cooperation, and
+Dr G. Holmbom of IMC (Linkijping University, Sweden) for
+0001 helpful discussions.
+01 10 100 1000
+CONTACT VOLTAGE (mV)
+Fig. 9. Current-voltage characteristics for corroded samples under daily REFERENCES
+cyclic atmosphere (exposure: nine days).
+[I] M. Antler, “Gold-plated contacts: Effect of substrate roughness on
+reliability,” Plating, vol. 56, no. 10, p. 1139, 1969.
+enhanced such that after a few hundreds cycles the contacts [2] S. Benhenda, J. M. Guglielmacci, M. Gillet, and T. Pech, “Diffusion
+were no longer reliable. We made some investigations on Ni behaviour of AdNi bilayers deposited by electron beam evaporation
+and sputtering onto massive copper substrates,” Appf. Surface Sei., vol.
+coatings deposited under pulse reverse conditions. It appeared
+28, p. 215, 1987.
+that appropriate pulse reverse conditions lead to a better [3] K.I. Popov, M. D. Maksimovic, B. M. Ocokoljic, and B. J. Lazarevic,
+fretting behavior and withstand fretting over a few thousands “Fundamental aspects of pulsating current metal electrodeposition, I:
+The effect of the pulsating current on the surface roughness and the
+cycles. This is probably related to change in the internal stress porosity of metal deposits,” Surface Technol., vol. 11, p. 99, 1980.
+in the Ni films. [4] N. Ben jemaa, J. L. Queffelec, and D. Travers, “Apparatus and methods
+for electrical contact study of cleaned and corroded materials,” Meas.
+Influence of the pulse reverse plating conditions on the
+Sci. Technol., no. 1, up. 282-286, 1990.
+mechanical properties of the Ni coatings is underway. T.-P. Sun, C. C. Wan,-id Y. M. Shy, “Plating with pulsed and periodic-
+reverse current,” Met. Finish., vol. 77, no. 33, 1979.
+J. L. Queffelec, N. Ben jemaa, and D. Travers, “Materials and contact
+V. CONCLUSION shape studies for automobile connectors development,” IEEE Trans.,
+Comp., Hybrids., ManuJ: Technol,, vol. 14, no. 1, pp. 90-94, Mar. 1990.
+In this work, we have prepared Ni films by dc and pulse
+D. Simon and C. Pemn, “Corrosion du nickel due a la pollution
+plating without additives in the electrolytic bath. It has been atmosph6rique;’ J. Chim. Phys., vol. 89, p. 1993, 1992.
+Authorized licensed use limited to: SOUTHWEST JIAOTONG UNIVERSITY. Downloaded on March 31,2026 at 08:27:30 UTC from IEEE Xplore. Restrictions apply.
+308 IEEE TRANSACTIONS ON COMPONENTS, PACKAGING, AND MANUFACTURING TECHNOLOGY-PART A, VOL. 17, NO. 2, JUNE 1994
+S. Benhenda received the Doctorat &-sciences de- N. Ben jemaa (A'91) received the Doctorat Bs-
+gree in physics from the University of Marseille, sciences degree in physics from the University of
+France, in 1987. Rennes, France, in 1985.
+Between 1978 and 1991 he worked as Maitre He has 15 years of research experience covering
+de Confkrences in the Physics Department of the a wide range of problems associated with electrical
+University of Mostaganem, Algeria. His research contact. This research has been mainly concemed
+activities involve thin films growth and character- with low electrical current levels and has covered
+ization (PVD and electroplating), in collaboration the following areas: the initiation and duration of the
+with the University of Linkoping, Sweden. Since arc between opening contacts in air or in contami-
+1991 he has been working as a Visiting Scientist nated atmospheres and subsequent erosion, current
+at the University of Rennes, France, where he has flow, and contact resistance. The above experiences
+been involved in the study of electrical contact phenomena. and results have been used in relay for French telecommunications. He is
+currently an Assistant Professor of Physics at Rennes University, where he
+is conducting research on arcing phenomena and conjointly developing new
+contacts for automobile application.
+M. Bourir's photo and biography are not available.
+Authorized licensed use limited to: SOUTHWEST JIAOTONG UNIVERSITY. Downloaded on March 31,2026 at 08:27:30 UTC from IEEE Xplore. Restrictions apply.

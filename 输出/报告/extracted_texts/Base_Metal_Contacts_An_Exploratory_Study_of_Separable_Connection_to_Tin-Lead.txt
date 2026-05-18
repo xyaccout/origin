@@ -1,0 +1,598 @@
+FILE: Base_Metal_Contacts_An_Exploratory_Study_of_Separable_Connection_to_Tin-Lead.pdf
+PAGES: 10
+CHARS: 47860
+
+IEEE TRANSACTIONS ON PARTS, HYBRIDS, AND PACI(AGING, VOL. PHP-11, NO. 1, MARCH 1975 35
+extrapolation of the transient creep results to several years j31 G. R. Gohn and A. Fox, “New methods for determining stress
+relaxation,” Materials Research and Standards, 1, (12) 957
+service predicts only a few percent relaxation in applied stress.
+(1961).
+The effect of test temperature showed that Paliney 7 has a j41 M. J. Manjoine, “Measuring stress relaxation by a compliance
+greater temperature dependence than Neyoro G for both method,” Journal of Materials, 6 (2). 253, (1971).
+microyield strength and creep resistance. j51 T. V. Nordstrom and Ft. W. Rohde, “Mechanical properties and
+stress relaxation of beryllium copper 25,” Sandia Laboratories
+The test technique is not an ideal method for obtaining SC-D R-72 047 1, August 1972.
+information on spring properties of an alloy. The transient [61 W. Bonfield, “Micro plasticity in Cu 1.9 wt Pet Be precipitation-
+creep experiments were satisfactory, but the mic*oyield ex- hardening alloy,” Trans. A/ME, 239,99, (1967).
+j71 N. Brown, “Observations of Micro Plasticity,” Microplasticity
+periments were experimentally difficult and not something edited by C. J. McMahon, Jr., p. 45, Interscience, (1968).
+that would be done on a routine basis. Because of sample @I “Strain gage installations with M-bond 610 adhesives,” Insrfuc-
+rion Bulletin B-130-3, (1973) Micro Measurements, Romulus,
+restrictions necessitated by the need to test representative
+Mich.
+material, small sheet samples were the only possible sample f91 C. C. Perry and H. R. Lisnes, The Strain Gage Primer, 2nd
+configuration. The alignment of these small samples is very Edition, p. 67, McGraw-Hill, (1962).
+difficult so the test is not really practical for routine testing. [IO1 J. Man, M. Holzmann, and B. Vlach, “Microstrain region and
+transition to macrostrain in 99.9% polycrystalline copper,” Phys.
+Star. Sol., 19, 543 ( 1967)
+ACKNOWLEDGMENT [III G. Vellaikal, “Some observations of microyielding in copper
+polycrystals,” Acra Metallurgica, 17, 1145 (1969).
+The assistance of W. Koone in assembling the test equip- [I21 A. Lawley and J. D. Meakin, “Thermally activated process in the
+ment and performing the experiments is gratefullv acknowl- microplastic region,” Microplasticity, Edited by C. J. McMahon,
+Jr., p. 75, Interscience (1968).
+edged. J. C. Swearengen and R. H. Erickson provided many
+[I31 C. W. Marshall and R. E. Maringer, “Stress relaxation as a source
+useful comments during preparation of the manuscr’pt. of dimensional instability.” Journal of Materials, 6, 374, (1971).
+[I41 J. Weertman and J. R. Weertman, “Mechanical properties II,”
+Physical Metallurgy, Edited by R. W. Cahn, p. 799, North-
+REFERENCES
+Holland (1965).
+[I 1 H. C. Angus, “Materials for lightduty electrical contacts,” Meral- [I51 0. H. Wyatt, “Transient creep in pure metals,” Proc. Phys. Sot.,
+lurgical Reviews, 141, 13, (1970). London BG6, 459 (1953).
+[21 P. R. Thornton, “Spring characteristics of non-ferrous metals,” [I61 P. R. Thornton and P. B. Hirsch, “The effect of stacking fault
+presented at 4th Annual Spring Meeting of AIME, Abstract #‘33, energy on low temperature creep in pure metals,” Philosophical
+May 1972, Boston, Massachusetts. Mag., 3,73% (1958).
+Base Metal Contacts: An Exploratory Study of
+Separable Connectiorn to Tin-Lead
+MORTON ANTLER, WILLIAM F. GRADDICK, AND HARLAND G. TOMPKINS
+Abstract-A study was made of solder plated butt con- Cl2 can grow to large thickness, limited only by time and
+tacts to determine the feasibility of designing separable concentration of the reactant. Corrosion of tin-lead was
+connectors for high reliability low energy circuits without promoted by a synthetic dust and by salt spray.
+gold or other precious metals. The chemical reactivity of The penetrability of tin-lead depends on contact pres-
+tin-lead and the penetrability of films that formed on it sure, and, owing to creep, on temperature and time. Ex-
+were determined. It is little degraded by sulfur vapor, 02, cept at light loads with certain geometries, 0.025 mm
+SOg, H$S, CO, and NH3. However, films frorr NO;! and (0.001 inch) tin-lead is penetrated nearly to the copper
+substrate. Reconnection to such spots may be less reliable
+Manuscript received July 1, 1974; revised December 5, 1974. than to fresh areas, particularly if the contacts are aged
+The original version of this paper was presented at the 1974 Holm
+between separation and remating.
+Electrical Contact Seminar, Chicago, III., October 1974.
+M. Antler and H. G. Tompkins are with Bell Laboratories, Columbus, The ability of films on tin-lead to be broken is depend-
+Ohio 43213. ent on contact geometry, load, and wipe. The most effec-
+W. F. Graddick was with Bell Laboratories, Columbus, Ohio 43213.
+He is now on leave at Kent State University, Kent, Ohio. tive geometries are cones and short (2.5 mm) wedges
+Authorized licensed use limited to: SOUTHWEST JIAOTONG UNIVERSITY. Downloaded on March 27,2026 at 12:47:45 UTC from IEEE Xplore. Restrictions apply.
+36 IEEE TRANSACTIONS ON PARTS, HYBRIDS, ANI) PACKAGING, MARCH 1975
+having an acute included angle (600), followed by cones surfaces are clean or acquire fillns from exposure to the
+and wedges with an obltuse angle (1200), followed by environment, (b) can be engaged numerous times, even
+hemispheres of increasing radius (0.38 to 1.5 mm). The after extended exposure while urlmated (the contacts must
+cones and wec’ges hacl rounded tips of 0.05 mm radius. not become degraded in a way ,which makes reconnection
+The order of merit mlay be different with thickly plated difficult), (c) is not destroyed while mated by the chemical
+contacts (much in excess of 0.025 mm); but thick coatings or thermal environment. In exploring tin-lead coated butt
+are undesirable on contacts because of their deformability. contacts the approach taken lvas to determine design
+When good contact is obtained, however, as in the parameters, their limitations, ant’ to identify areas where
+mating of clean surfaces, the ranking of probe geometries additional study, beyond the scope of this work, is
+in maintaining good contact in aggressive atmospheres is desirable.
+different, with rhe 1.5 mm radius hemisphere being best.
+It may be possible to design reliable butt connectors 2. RESULTS AND IIISCUSSION
+with tin-lead coated contacts for critical applications.
+2.1 Materials and Contact Shapes
+However, additional studies need to be undertaken. These
+include: development elf field experience in varied environ- Both solid and plated tin-lead were used. The solid
+ments, study of long term behavior of mated contacts such metal was used for studies of its reactivity to various gases
+as cold welding at elevated temperature, and rematability and for some of the indent&m studies. Plated tin-lead
+of contacts thal: have been aged in corrosive environments was used for the remainder of th: work.
+between initial use and subsequent matings. Contact properties were determined with probes having
+various shapes which were matec to flat target specimens.
+I. INTlRODUCTlON
+The targets were copper foil bcnded to an epbxy-dacron
+The objective, of thi:s study was to determine the feasi- substrate used in flexible printl!d circuits. The foil was
+bility of designing separalble connectors with butting tin- electroplated with copper to a to:aI thickness of 0.076 mm
+lead coated contacts. !juch connectors would have to be (0.003 inch), and then with 0.325 mm (0.001 inch) of
+reliable, long lived, suitable for low energy circuits, and 60..40 tin-lead alloy from a fluobl)rate bath [5].
+able to function in variaous environments. Probes were machined 3 mm diameter beryllium copper
+Nearly all connectors, with these characteristics have gold rocls, 2.5 cm long, having the model geometries of Fig. 1.
+contacts that are mated by wiping motion; However, the The hemispheres were in two raclii, 0.38 mm and 1.5 mm,
+high cost of gold has stknulated the search for alternate and the cones and wedges had ilicluded angles of 60’ and
+materials, and tin or tin-lead coatings have long been con- 120° with radii at their tips of slightly less than 0.05 mm.
+sidered attractive [l I, [21, [31. Unfortunately, connector
+contacts whose designs have been developed for gold are
+generally unsatisfactory when made of base metals. Insulat- Hemisphere yzJ 0
+ing films may develop in polluted atmospheres which can
+cause failure, arld the expledient of increasing contact load tip radius 0.38mm 1.5mm
+to promote film breakup often gives unacceptably high
+wear and friction. If the constraint of connector designs
+with wiping contacts is removed an alternate means of con-
+nection, involving butting, seems attractive because the
+problem of mechanical wear might be eliminated. insulating
+tip radius < 0.05mlr C 0.05mm
+films on deformable substrates can be relatively easily
+broken on. mating to establish metallic contact.
+There are a number of soft metals which might be con- Wedge
+sidered for butting separable contacts. They include tin,
+cadmium, zinc, lead, indium, gallium, and a number of
+their alloys. But the tendency to develop whiskers [4] (tin), tip radius < 0.05mtt
+to corrode excessively except in benign environments (zinc,
+cadmium), to be expensive (gallium) or exceptionally soft
+and easily damaged (indium) makes these metals unattrac-
+tive. The major reason for choosing tin-lead contact plat-
+ings in this study originates in the recognition of its Wedge
+widespread use in electronic circuits. It would be valuable
+to be able by means of a separable contact to join directly tip radius
+to the solder coated condsucting paths of rigid and flexible
+printed circuits and othler surfaces to which tin-lead can be
+readily applied. New possibilities for electronic packaging
+could be opened. Fig. 1. Geometries of model contact; made from 3 mm diameter
+An ideal cornection (a) can9 be used when the contact beryllium copper rod, (a)-(f).
+Authorized licensed use limited to: SOUTHWEST JIAOTONG UNIVERSITY. Downloaded on March 27,2026 at 12:47:45 UTC from IEEE Xplore. Restrictions apply.
+ANTLER etal.: BASE METAL CONTACTS 37
+Probes were unplated or plated with about 0.025 mm or
+0.13 mm of 6040 tin-lead from a fluoborate bath.
+Other geometries of interest, but not included in this
+study, are cylinders, pyramids, and truncated coies. There
+have been few studies of the effect of geometry on the
+contact behavior of base metals. However, King [6] con-
+cluded that 120’ wedge contacts mated to flat members
+were desirable, but he worked with unplated hard materials
+and his results may not be applicable to the soft metals of
+the present investigation.
+2.2 Penetration and Cold Welding: Clean Surfaces
+Numerous indentations were made with plated and un- Fig. 3. Cross section of plated probe in contact with target. Tin-lead
+plating on both members, 0.025 mm thick: 120’ cone, 3009.. 18
+plated probes at room temperature and 50°C at loads from
+hours contact at 5O’C.
+100 to 12009 with contact maintained from seconds to
+several days before separation. Targets with 0.025 mm tin-
+lead plating and, in a few cases, 0.7 mm solid tin-lead increase in the load bearing area. The creep strength and
+were used. hardness of tin-lead decrease with increasing temperature [7j
+The depth of penetration of the target was found to and the rate of penetration of a contact into a solder coated
+vary with load, contact geometry, temperature, and time of target likewise can be expected to increase significantly above
+contact. Tin-lead is displaced from both members to form room temperature.
+a mound around the penetrating body. Typical irdentations There is a tendency for a thin layer to persist at the
+are shown in Figs. 2 and 3. Penetration can (a) be slight, with interface (Figs. 3 and 4). This layer has not been identified, but
+the tin-lead target acting as an infinitely thick body, (b) be it may be Cu6Sn5 and CusSn which spontaneously form and
+nearly to the copper substrate, with the latter cooperating thicken rapidly at elevated temperature in similar systems. For
+with the coating to support the probe, or (c) extend deeply example, about 1 and 2 micrometer thick layers develop in 10
+into the substrate. The rate of penetration is initially rapid and days at 70°C and 1 OO’C, respectively, at the junction between
+diminishes as the hard substrate is approached because of an 60-40 tin-lead, and copper [8]. The contact effects of such
+layers are unknown, but it is likely that their mechanical
+SnPb
+I
+‘ ‘, .:r ‘r‘i’.
+Fig. 4. Cross section of plated probe after removal from target. Same
+conditions as Fig. 3. Note persistence of thin layer on tip.
+In some cases when penetration continued nearly to the
+copper substrate, on unmating the copper was found to have
+Fig. 2. Cross sections of indentations into 0.025 mm thick tin-lead been exposed. This is illustrated in Fig. 5, an indentation in
+plating on copper clad epoxy dacron foil. Brief contact between
+the target with a 120’ cone at 3009 with aging for 18 hours at
+probes and targets. Room temperature. (a) hemisphere, 0.38 mm
+radius, 6009. (b) 60° cone, 300 9. (c) 60° cone, 1200 g. 50°C. The part was exposed after separation to SO2 at high
+Authorized licensed use limited to: SOUTHWEST JIAOTONG UNIVERSITY. Downloaded on March 27,2026 at 12:47:45 UTC from IEEE Xplore. Restrictions apply.
+38 IEEE TRANSACTIONS ON PARTS, HYBRIDS, AN 1 PACKAGING, MARCH 1975
+relative humidity which1 caused corrosion products to form at are obviously undesirable for separable connectors. However,
+breaks in the tin-lead layer. it has been claimed that the adherion tendency is dependent
+on the type of tin alloy plating on the probe [91. This may be
+a fruitful area for further stud</; many tin alloy plating
+processes are available (see, for exalnple, Evans. [IO] ).
+2.3 Film Growth
+The reactivity of nonnoble cant set metals with the environ-
+ment largely determines their utility. The exploration of film
+penetration (Section 2.4) and the stabi1it.y of mated contacts
+in various atmospheres (Section 2.5) was undertaken to deter-
+mine the effects of films on ti l-lead contacts. Connector
+de:sign must cope with any films that can form in service.
+Environmental restrictions that need to be placed on base
+metal contacts should be established. Accordingly, experi-
+ments were made to expand the lilnited [I I] prior knowledge
+Fig. 5. Probe hole in tin-lead plated target after exposure to SO* at of the effect of environment on tin.lead.
+85% relative hunidity. Same conditions as Fig. 3.
+2.3.1 Direct-A study of direc: film growth was made to
+determine the effect of gaseous corlponents of the atmosphere
+There is a tendency for tin-lead coatings to cold weld. This on tin-lead [12]. The samples we’e solid tin-lead coupons to
+is evident from Fig. 6, the hole in a target after the contact in elilminate galvanic corrosion. Gase: studied were sulfur vapor,
+Fig. 3 was removed. The layer shows ductile tensile tears. The SCr2, H2S. N02, NH3, Cl2, CO, anal 02.
+coefficient of adhesion (ratio of separation force to normal Most of the work was done at ow concentrations, 0.1-100
+load) was determined in two cases, with a tin-lead plated 1.5 ppm, to approximate actual atmorpheric conditions. Prior to
+mm radius hemisphere and a 60’ cone (representing extremes this study, however, an exploration was done at high concen-
+of probe geometry) mated to 0.025 mm tin-lead coated targets trations to determine which g;lses affected tin-lead ap-
+for 14 days at 3009 and 50°C. The values, 0.08 and 0.27, were preciably, and film growth was no.ed by using cathodic reduc-
+consistent with the depths of penetration. Sticking contacts tion [13].
+High gas concentrations: No film growth was observed for
+concentrations of 100% CO or 103% NH3 (wet) for times of
+several days.
+The oxygen in air causes a limhing film of tin oxide and/or
+lead oxide to form. Under normal I oom conditions, this film is
+of the order of 30-6OA. At high relative humidity (100%) or
+ternperature (168OC) films up to 3OOA are obtained. These
+results agree with earlier work [14: , [I51 which indicates that
+the oxide formed is limiting.
+Sulfur-containing gases used we<e sulfur vapor at 50°C and
+approximately 100% relative hunridity, IO-100% SO2 both
+wet and dry, and wet 80-100% H;S. Results were erratic, but
+in no case did a film thicker than about 2OOOA form (thick-
+ness calculated by assuming SnS Nith density, 5.08 g/ems).
+Exposures varied from 16 to 76 Ilours, and longer times did
+no’t generally give thicker films. These films are, therefore,
+limiting.
+Chlorine and oxides of nitrogen formed films in excess of
+lO,,OOOA (calculated by assuming SnCl2 with density, 3.39
+g/c:ms), which appear to be nonliriiting. Concentrations from
+20 to 100% were used, both wet and dry.
+Low gas concentrations: For tr e low concentration, exact
+study, weight gain in various gaseous environments was mea-
+sured continuously with a Cahn microbalance as the corrosive
+gas was passed over the specimerl. The samples were 50-50
+solid tin-lead coupons having an area of about 9 cm2. The
+M material initially was one mm thi:k, and was rolled to 0.18
+0.01 mm b) mm, then annealed at 125’C in lracuo for 30 minutes. The
+coupons were ultrasonically degrea!,ed in trichloroethylene and
+Fig. 6. Pro ‘0b e hole in tin-lead Iplatad target. Sama condit ions as Fig. 3.
+(a) en tire lole. (b) cente’r of hole showing evidence of cold welding. rinsed in acetone prior to annealing.
+Authorized licensed use limited to: SOUTHWEST JIAOTONG UNIVERSITY. Downloaded on March 27,2026 at 12:47:45 UTC from IEEE Xplore. Restrictions apply.
+ANTLER eta/.: BASE METAL CONTACTS 39
+The corrosive atmosphere was obtained by flowing dry air this liquid film, we cannot directly relate the weight gain to
+over a permeation tube [ 161 which releases the corrosive gas “film growth,” as in the case of NO2, unless we are able to
+(e.g., Cl2) at a constant rate. The permeation tubes consisted determine the reaction mechanism and the stoichiometry. On
+of liquid CI2, N02, H2S, or SO;! in FEP Teflon tubes. These the other hand, weight gain does indicate conditions which
+gases permeate Teflon at a rate which is dependent only on the cause an effect. Accordingly, weight gain vs. time curves were
+size of the tube and temperature. Moist air was added after the obtained for various concentrations at a constant relative
+carrier gas had passed over the permeation tube in order to humidity. The slopes of these curves at 80% relative humidity
+give the desired relative humidity, as measured with an hy- are plotted in Fig. 9. The concentrations of Cl2 are much
+grometer having an accuracy of + 3%. Permeation rates were lower than the concentrations of N02.
+determined by weight loss of the tube. The flow rate of the gas
+-
+over the sample was 100 cms/min, and a typical permeation
+“E 40
+rate was 3 X 10-6 g/min of CI2. This corresponds to approx- ‘+
+i\ I \
+a3 I
+imately 10 ppm of gas. Concentration was controlled by & 30
+.c
+varying the temperature of the permeation tube.
+ii
+2.3.1 .I. Results for Nitrogen Dioxide-The reaction prod-
+.p
+uct was Pb(N03)2 and an amorphous tin nitrate [17]. The 3
+3 10
+film was undoubtedly porous, but was adherent, even when
+thick. The weight gain vs. time curves were linear indicating M d
+f 20 0 c/
+that a nonprotective film was being formed. 0 2 4 6 8 10
+Weight increase was linear with ppm NO2 concentrations at Concentration of Cl, (ppm)
+32% relative humidity, as shown in Fig. 7. Curves were ob- Fig. 9. Rate of weight gain of 50-50 tin-lead vs. concentration of Cl2
+tained using various relative humidities and a constant concen- at 80% relative humidity.
+tration (42 ppm), as shown in Fig. 8. High rates of film growth
+were obtained for intermediate relative humidities, and low The effects of relative humidity are shown in Fig. 10. Rate
+rates of film growth for low and for high relative humidities. of weight gain vs. relative humidity is plotted for two concen-
+The mechanism probably involves simultaneous chemisorption trations. It is not clear why the curve for 5.5 ppm Cl;! levels
+of NO;! and H20 with each species competing for adsorption off while the curve for 10 ppm Cl2 continues to increase. It is,
+sites. however, obvious that films will not grow at low relative
+humidities, and that intermediate and high relative humidity
+enhances film growth.
+1Oppm Cl,
+I 1
+.g/. 30
+.s
+B
+p 20
+.$
+3
+3 10 5.5ppm Cl?
+D
+Fig. 7. Rate of weight change of 50-50 tin-lead vs. concentration of 2
+NO2. Exposure at 32% relative humiditv. 0 u
+0 20 40 60 80 100
+Relative humidii (X)
+Fig. 10. Rate of weight gain of 50-50 tin-lead vs. relative humidity.
+Chlorine exposure.
+2.3.1.3 Results for Hydrogen Sulfide and Sulfur Dioxide-
+For concentrations of about 40 ppm and relative humidities
+from 40 to 90% no measurable film growth occurred for either
+SO2 or H2S.
+2.3.2 Galvanic-There are several ways dissimilar metal
+ttsl.tive humidt (Xl
+couples can occur with tin-lead coated contacts. For example,
+Fig. 8. Rate of weight gain on exposure to 42 ppm N32 of 50-50
+the plating can be porous; or else, it can be damaged by mating
+tin-lead vs. relative humidity.
+and unmating to expose substrate material; or there can be
+2.3.1.2 Results for Chlorine-Tin-lead was exposed to Cl2 unplated copper at the edges of tin-lead coated conductors on
+from 0.2 to 10 ppm and relative humidities of 25 ‘:o 90%. All printed wiring boards to which the contact is intended to butt.
+weight gain vs. time curves were iinear. The reaction products Accordingly, it is of interest to determine the extent of gal-
+by X-ray diffraction were SnCl2 and PbCl2. The films were vanic corrosion due to gaseous pollutants, dust particles, and a
+visibly nonuniform, and seemed to grow from nucleation sites. simulated marine environment.
+For the larger weight gains, a liquid film formed. Because of 2.3.2.1 Gaseous Corrodants-Targets having copper at cut
+Authorized licensed use limited to: SOUTHWEST JIAOTONG UNIVERSITY. Downloaded on March 27,2026 at 12:47:45 UTC from IEEE Xplore. Restrictions apply.
+40 IEEE TRANSACTIONS ON PARTS, HYBRIDS, ANC PACKAGING, MARCH 1975
+edges were exposed to, insdividually, SOP, 07, and NO2 at
+high relative humidities. With Cl2 and NO:z, corrosion of the
+tin-lead plate was similar tlo corrosion in the absence of the
+copper couple. In contrast,, SO2 caused considerable galvanic
+corrosion. Exposure wa:s in 10% SO2 at 85% relative humid-
+ity [18]. Copious corrosion material which contained tin or
+lead formed at the copper edge and then advanced across the
+contact surface.
+Some tin-leacl platings were porous, and mounds of white
+corrosion material formed at the pore sites. Fig. 5 illustrates
+such material in ,I probe holla. This exposure is widely used in a
+24 hour test for determining the porosity in gold plate on
+various metals, and is also useful for determining the porosity
+in tin-lead platecl copper and copper alloys,, However, a better
+test [I91 involves 0.03~9.05% SO2 at 95% relative humid-
+ity [20] because high concentrations of SO2 can lead to
+excessive attack of the tin-lead coating whicll makes it difficult
+to distinguish pore sites.
+2.32.2 Corrosion Due to Dust Particles-It is well known
+that dust can corrode metals, particularly at high relative
+humidity. To determine the susceptibility of tin-lead to cor-
+rode, a synthetic dust [‘21] (Table I), whic:h roughly approx- I--- l
+10mm
+imates in elemental composition an average based on published
+measurements, was scattered on target material which had Fig. 11. Tin-lead coated copper contaminated by a synthetic dust
+been scratched IO expos;e basis copper. It was then aged four .and aged for 4 days at 100% relative humidity. Tin-lead is corroded,
+days at room temperature at 100% relative humidity. lout bare copper (exposed by scratchts and indentations made in the
+surface prior to ekposure) is uncorrOc ccl.
+TABLE I The copper in contact with the du:;t was apparentiy protected
+Synthetic Dust for Contact Evaluation by the tin-lead. There was no eniancement of tin-lead cor-
+---- rosion by the exposed copper, e):cept where the latter was
+-C- orutituent -C- rrams
+considerably more than 0.2 mm wide.
+KNC’3 1.. 55 These experiments point to the desirability of humidity
+KC1 2.12
+KF 1.. 26 control, or, better, a combination of humidity control and
+NH4Cl 3.80
+filtration of the air in the envirohrlent when tin-lead contacts
+NH4N03 5. 68
+Mg(N03)2. 6H20 2.26 are used.
+M@@4.7H20 32. 6 2.3.2.3 Corrosion Due to Salt Spray-Tin-lead contacts may
+CaO. A1203.2230~ 17.. 7
+cam4 2.89 be degraded by marine environme.lts, from earlier field stud-
+TiO:! .28
+ies [22]. Tin develops black spots of an oxide in sodium
+v205 ,015
+MnC’2 . 82 chloride solution [231.
+Fe203 7. 30
+It was desirable to verify the corrosion susce@ibility of
+CUS04. 5H20 1. 33
+zno 1. 07 tinlead to a saline environment and to determine the galvanic
+HgClz . 115
+efhects of tin-lead to copper couplers. Specimens of 0.025 mm
+PbC12 2.29
+PbSQ4 1. 26 thick tin-lead coated copper were held for two weeks in a
+humidity chamber at 90% relativ.? humidity and 50°C and
+Panicle size: constituents pass 325 mesl I
+SCl‘f!1?rl. were sprayed daily with 5% NaCl solution. Several samples
+__~_--
+were scribed before aging to expose substrate copper. After
+The soluble constituents of the dust, mainly sulfates, chlo- test, patches of a uniform unidentified gray film covered the
+rides, and nitrates, deliquesced in a few hours. Insoluble con- surface. There was also a thin film on the exposed copper, and
+stituents remained on the surface within the-liquid-covered the tin-lead area immediately surrounding the scratches was
+area. After exposure the specimen was rinsed in water. Fig. 11 covered with a thicker light gray to ivory colored solid.
+shows the results.
+2.4. Resistance of Film Covered Targets: Effect of Contact
+The surface was covered with a gray mottled corrosion film
+Geometry
+at the site of dust contamination. Some of the insoluble dust
+constituents were not rlemoved by the water rinse, but were The contact resistance of a conductor covered with an
+cemented to the surface by the corrosion products. However, insulating film dependson thickness of the film, its mechanical
+the small areas of bare copper, which consisted of pin pricks in properties and that of the conducor, the bulk resistivities of
+the plated surface or at scratch lines 10 mm long and 0.2-0.3 the contact materials, surface roughness, load, on whether the
+mm or larger in width, surrounded by tin-lead, were bright. contacts are moved relative to each other while mated, and on
+Authorized licensed use limited to: SOUTHWEST JIAOTONG UNIVERSITY. Downloaded on March 27,2026 at 12:47:45 UTC from IEEE Xplore. Restrictions apply.
+ANTLE Ret al.: BASE METAL CONTACTS 41
+the shape and size of the probe. To obtain low resistance, films over” behavior was not observed; that is, the resistance on
+on both surfaces that are thicker than a few angstroms (at removing load was always less than the resistance on loading.
+which electron tunneling can take place) must be broken so Many probingi (Generally between 10 and 30) were made
+that significant metal-to-metal contact occurs. for each system ahd th8 results analyzed statistically. This was
+Measurements of dry circuit contact resistance were made done by first defining a satisfactory contact resistance, 10 mR,
+with a 3 mm diameter smooth hemispherically-ended gold and then determining the percent 6f probings at discrete loads
+probe, without wipe, on tin-lead targets after exposure to $02, on loading when the contact resistance was this value or less.
+CI2, NO;! and salt spray, as described above. When the films The reiults were plotted & percent of good contacts versus
+were relatively thin, about IOOO-2000& contact resistances load. Thus, compai-ison of probes having different geometries
+below 10 ma were obtained at 2009 0; less. Ready penetra- was simple; coniacfs .were either better, worse, or equivalent to
+tion of the films occurs, compared to the case of films on each other. The relative ranking of the contact geometries was
+harder surfaces, a result consistent with earlier field observa- the same for criteria of a good contact other than 10 ma.
+tions [221. ln this investigatibn, probing againit the same corroded
+Much more work needs to be done to examine film break- target was done in several ways:
+down characteristics with tin-lead. This is particularly im-
+a. With clean unplated probes normal to the target,
+portant with contacts which are expected to join ‘:o the same
+b. With clean tih-lead plated probes normal to the target.
+place on the target after initial mating and separation; as
+c. With unplated wedge-shaped probes at an angle to the
+pointed out above, film penetration may be mere difficult
+target.
+with those formed after unmating, particularly where initial
+penetration is deep. Such surfaces are less readily cleformed in In addition, ixperiments made with a clean target included
+subsequent matings than the surfaces of unused contacts and repeat probings (Nith a clean tip on ,the same spot and repeat
+targets. probings with a tip that was corroded prior to mating.
+The objective of studies with probes having diffefent 2.4.1 Cleah Probes and Corroded Targets: Normal Load-
+geometries (Fig. 1) was to determine their relative film p&e- ing-A fresh area of the corroded target was used for each
+trating abilities. Targets were exposed to Cl;! to develop a probing which was done with both unplated and tin-lead
+thick film, greater than lO,OOO& Such films are unlikely to plated probes. There wb negligible tendency for material from
+occur in actual service except under extreme conditioris. How- the target to-transfer to the unplated probes. linplated probes
+ever, it allowed the penetrating capabilities of the contacts to were not blunted by repeated use because of cushioning by the
+be readily discriminated. tin-lead.
+Both unplated and tin-lead plated beryllium copper probes Fig. 12 with unplited probes is a plot of the percent of
+were used. The former were cleaned by brief immersion in good contacts versus load for the six probe beometries. The
+nitric acid immediately before contact. Tin-lead coated probes heavier the load the better the contact. Some of the curves
+were new, used as received. Results were the same with un- cross each other. The data for loads to 5009 are more relevant
+plated and thinly (0.025 mm) tin-lead plated probes. Thick than the data at hidher Iodds. This is because, as already
+(0.13 mm) tin-lead plated contacts performed differently, as shown, clean tin-lead coated surfaces have a tendency to cold
+described below. Probing was with a beam device [241 fitted weld, and practical designs would iavor lower loads to min-
+with a chuck on one end in which the probes were mounted. imize difficulties on separation.
+Loading was accomplished with mercury which was siphoned
+into and out of a container positioned over the contact. Load
+was measured with dynamometer fitted with wire strain gages
+coupled to a carrier preamplifier.
+Contact resistance was determined with a circuit having a
+dc open circuit voltage of 0.020 and current limitation df
+O.lA. Current and voltage leads were secured with alligator
+ciips to the probe and to a wire soldered to the target. The two
+clip-specimen contact resistances plus bulk resistance totaled
+about 2 mS2 and were in series with the conta,ct resistance
+being measured. Voltage drop and normal load were recorded
+on an.. XY plotter.
+Loading and unloading were done quickly, about 30 sec-
+onds being required for range, O-1500 and then Iback to zero
+grams. It was noted, however, that when a film ‘was partially 1.5 mm radius
+broken on loading so that an intermediate level of cdntact
+resistance (such as 30 mR) was achieved and load held con-
+Load (9r.m.J
+stant, its value continued to fall for several minutes. This
+indicates that tin-lead was being extruded through the cracks Fig. 12. Percent oi good contacts obtained on mating unplated
+probes to a heavily corroded tin-lead plated target. A new contact
+in the film to increase the numbers and sizes of metallic
+and a fresh area of ihe target was used for each probing. Mating is
+junctions between the touching surfaces. In this study “cross- made normal to the target. Criterion of good contact: 10 m a.
+Authorized licensed use limited to: SOUTHWEST JIAOTONG UNIVERSITY. Downloaded on March 27,2026 at 12:47:45 UTC from IEEE Xplore. Restrictions apply.
+42 IEEE TRANSAC:TIONS ON PARTS, HYBRIDS, AND PACKAGING, MARCH 1975
+At loads to 5OOg, the order of merit of the probes is: (best) geometries, even undercut the targc t plating. When the target
+60’ cone; 60’ wedge; 120’ cone; 120’ wedge; 0.38 mm is inclined, this is exaggerated to ar extent which depends on
+radius hemisphers; (worst) 1.5 mm radius hemisphere. the amount of tilt.
+Experiments were repeated with probes having either 0.025 To illustrate these effects, experiments were conducted
+mm or 0.13 mm of tin-lead. with wedge probes. There are two ways to produce misalign-
+New probes bvere used for each measurement. There was ment: tilt so that line contact is still maintained, and tilt so
+distortion of the tin-lead coatings, especially those that were that only a corner of the wedge touches the target. These
+thick. With wedges in line contact the coatings became types of misalignment are pictured in Fig. 14. The figure also
+blunted, and in the case of the cones the 0.13 mm tin-lead was shows the curve of percent of satisfactory contacts vs. load
+stripped back exposing the zsubstrate (Fig. 13). In the latter with 20’ tilt compared with that of an untilted target (the
+case, contact resistances were nearly like those obtained with latter aligned to within * 5’ of the rormal).
+unplated probes. With thick:ly plated wedglzs blunting dimin- It is obvious from Fig. 14 tha: tilting the target or the
+ished the ability ,Df the pirobe to penetrate films on the target. contact markedly enhances the anility to penetrate films.
+Probes having thin tin-lead1 plate performed like unplated Results with the two types of tilt arc similar.
+probes.
+100
+80
+100 300 500 700 900 1100 1300 11 ‘0
+Load (grams)
+Fig. 74. Percent of good contacts obtained on mating 120’ wedges
+to corroded tin-lead target described in Fig. 12. Target was tilted
+Fig. 13. 60’ cone plated with 0.13 mm tin-lead after a single probing 20°, and the probes were used in ori,:ntations as shown in insert.
+at 1500 g to tin-load plated target. Plating on probe is stripped back. Criterion of good contact: 10 m a.
+ihe ranking of probe effectiveness is not surprising. Con-
+2.5 Contact Resistance of Clean Targets
+tacts having the smallest included angle are best able to cut
+and displace tin-lead. Large included angles provide a shoulder 2..5.1 Clean Probe-Clean 0.025 mm tin-lead plated 60’
+surrounding the tip which restricts penetration of the soft cones and 60’ wedges were repeatc.dly mated at 15009 to a
+tin-lead coating. The cones are better than wedges having the clean 0.025 mm tin-lead plated targe’:. The specimens were not
+same angle because they exert greater pressure at the same moved or touched between probing;. Ten impressions within
+load. The 0.38 mm and 1.5 mm radii hemispheres rank next, 20 rninutes for each geometry were made (the adhesion of
+in that order, because their rellatively gently curved tips are less cont,act and target was much greater with the cone than the
+able to penetrate films than the tips of the cones and wedges wedge).
+having the 0.05 mrn radius. The contact resistance-load characteristic curves were iden-
+The results also point to the difficulties (of having a thick tical for all probings with the same c->ntact. Thus, there are no
+soft plating over a hard substrate for the penetrating contact. significant resistance effects due to cold working of the sur-
+It is desirable th:lt the tin-lead plating should be as thin as faces or geometry changes of the specimen due to deformation
+possible. This thickness is not known, but the value required of their platings. This suggests tha,: the ability to obtain a
+for deposits with low or zero porosity is suggested as a lower satisfactory contact is not altered >n repeat matings made
+limit to preclude corrosion at pores which might occur at some within a short time span. If howevtlr, considerable time had
+service conditions. elapsed between matings, particular1 4 if the environment was
+2.4.2 Clean Unplated-Wedge Shaped Probes Mated at an corrosive to tin-lead, the results might not have been as favor-
+Angle to Corroded Targets--Probes can contact a flat target able.
+either normal or inclined to its surface. The forces which act 2.5.2 Dirty Probe-Probings were made with a corroded
+on the films on the target will differ in these cases. A contact O.O2!j mm plated tin-lead 60’ cone and a clean plated target.
+which mates a delormable contact can sink in or, for severe The tip was intentionally damaged pr’or to contact to simulate
+Authorized licensed use limited to: SOUTHWEST JIAOTONG UNIVERSITY. Downloaded on March 27,2026 at 12:47:45 UTC from IEEE Xplore. Restrictions apply.
+ANTLER eta/.: BASE METAL CONTACTS 43
+careless handling. The contact was then exposed to 10% SO2 be successful in some applications. The limitations of this type
+at 85% relative humidity to develop corrosion products at the of contact are its susceptibility to corrode in certain atmo-
+beryllium copper tip. spheres, to creep, and to cold weld. Films which may be
+The contact resistance of this contact system was high and present on the contact can be easily broken, if not too thick,
+variable. As expected, thick films on a probe are detrimental, because of the deformability of tin-lead. The geometry of the
+just as are films on the target. Although repeat use of the contact, its size, and the load determine this process. On the
+probe tended to clean its surface and give successively lower other hand,within the parameters of this investigation, there are
+contact resistances, the influence of the film persisted. different rankings of geometries in the separate functions of
+This work suggests that attention should be paid to design- making good contact to corroded surfaces and maintaining
+ing connector bodies for contacts of the type being considered good contact in aggressive atmospheres once it has been satis-
+in this study so as to minimize the possibility of accidental factorily established.
+damage, and that care must be used in handling such contacts There is no contact geometry which uniquely assures a
+in service. reliable tin-lead butt connection, just as there is none for gold
+plated wiping contacts. Rather, a multiplicity of factors co-
+2.6 Aged-Mated Studies
+operate to determine its success. It is clear, however, that
+Contact resistance must remain stable when the mated those characteristics of the contact which enhance its ability
+connector is subjected to a corrosive environment if the con- to tolerate initially dirty surfaces, such as loads and geometries
+nector is to be broadly useful. Factors that determine how which severely disrupt the plating, tend to destroy sep-
+long a contact will survive such stresses include its intrinsic arability, and should be avoided if the contact is intended to
+chemical stability, the physical properties of any corrosion be reused. Clearly, the tin-lead separable butt contact is most
+products which form, and the degree to which corrodants can likely to be reliable in mild atmospheres (low in level of
+penetrate the interstices between the mated asperities [25]. Of atmospheric pollutants) which can permit lower loads and
+great importance also is the degree to which the connector milder geometries to be used. Different classes of service could
+body and the contact structure themselves shield tie interface be established which take into account the severity of the
+from the environment. Also, there should be no relative atmosphere, temperature, the number of matings required, the
+motion between the contacts caused by vibration, shock, or intended connector lifetime, and whether there will be exten-
+differential thermal expansion of the contact members during sive exposure of the surfaces before initial mating and between
+temperature fluctuations. Such movements enhance film forma- matings. Particular design variables would be preferred to
+tion [26] which leads to an increase in contact resistance [25]. others for service at certain conditions.
+Aged mated experiments were made by joining unplated or Additional studies could profitably be undertaken to better
+plated beryllium copper probes to tin-lead plated targets with define the ‘limitations of the tin-lead butt contact. These
+lucite fixtures shaped like a three-legged stool, the legs of include studies of contact behavior in real-as opposed to
+which were the experimental probes fitted into holes in the synthetic-environments. Marine atmospheres, those high in
+fixture. Loading was by placing weights on the lucite platform. relative humidity, those containing CI2, and those high in NO2
+The probes and contacts were wired for resistance measure- (especially at intermediate humidity levels) appear to be the
+ments during exposure to a SO;! atmosphere at high relative most aggressive. The possible importance of minimizing
+humidity [ 181 . porosity in the tin-lead coating, as is well known for gold
+Two types of galvanic corrosion were obtained: rapid cor- plated contacts on nickel, copper, or their alloys, deserves
+rosion at the contact accentuated by the dissimilar metal further study. The thermal limitations of this contact are
+combination of unplated beryllium copper versus tin-lead, and unknown, but it might not be able to be used for extended
+spreading films which originated at the unplated copper edges periods much above room temperature because of the
+of the contact in experiments where both probe and target tendency of tin-lead to creep and to cold weld. The con-
+were tin-lead plated. The time to failure, evidenced by a rapid sequences of intermetallic compound formation at the inter-
+rise in contact resistance from stable values, was several fold face between the coating and the substrate needs to be ex-
+longer for the 1.5 mm diameter hemispheres compared to the plored. There may also be a low temperature limit for these
+0.38 mm diameter hemispheres and the 120’ weclges at loads contacts. In addition, because of its soft and corrodible finish,
+of IOO-1509. Failure occurred in much less time with unplated this contact should be in a connector structure designed to
+than with tin-lead plated probes. minimize the possibility of its physical damage, and one which
+The superior results with the 1.5 mm diameter hemispheres also restricts exposure of the mated contact to the environ-
+may be due to the likelihood that they have a larger area of ment. Finally, in common with all base metal contacts, the
+contact than the other geometries in this load range; or else materials of construction and the design of the connector
+the gentle curvature of the contact provides a grea-:er degree of should not permit significant displacement of the mating sur-
+shielding of the contact from the environment than the other faces due to differential thermal expansion of the contact
+geometries. members or to external vibrations.
+3. CRITIQUE ACKNOWLEDGMENT
+Butt connections with tin-lead coated contacts can Grateful acknowledgment is given to A. J. Orso, T. M.
+probably be designed for tin-lead coated targets which would Paskowski, and N. H. Winquist for assistance in the
+Authorized licensed use limited to: SOUTHWEST JIAOTONG UNIVERSITY. Downloaded on March 27,2026 at 12:47:45 UTC from IEEE Xplore. Restrictions apply.
+44 IEEE TRANSACTIONS ON PARTS, HYBRIDS, ANC PACKAGING, MARCH 1975
+experimental phases of the study and to C. L. Winings for Surfaces,” Trans. Electrochem. Sot ,76, 303-328 (1939).
+helpful discussions. [I41 J. R. Anderson and U. B. Tare, “Reaction of Oxygen with
+Evaporated Films of Lead,” J. i’hys. Chem., 68, 1482-1489
+(1964).
+FIEFE!RENCES
+[I51 S. C. Britton and K. 13right. “Exan-ination of Oxide Films on Tin
+111 R. G. Baker, “Studies of S#tatic Low Voltage Contacts at the Bell and Tin Plate.“Meta/lorgia, 56, 16::-168 (1957).
+Telephone L;lboratories,” Proc. Second Inter-national Symposium 1161 A. E. O’Keefe and G. C. Ortman, “Primary Standards for Trace
+on Electric Contact Phenomena, Graz, Austria, May 4-6. 1964, Gas Analysis,“Anal. Chem., 38, 761-763 (1966).
+pp. 545-574. [I71 H. G. Tompkins, “The Effect of Alloy Composition on the
+I21 G. H. Walker, “Tin is No Sin,” Circuits Manufacturing, Aug., Interaction of NO2 with Tin-Lead Alloys,” Surface Science, .39,
+1973, pp. 48-52. 143-148 (1973).
+I31 A. J. Hylancl and W. S. DeWolf, “Nonnoble Plating System,” [I81 “Standard Methods of Test for Forosity in Gold Coatings on
+Proc. Sixth Annual Connector Symposium, Cherry Hill, N.J., Metal Substrates,” ASTM B58373, Annual ASTM Standards,
+1973, pp. 59-30. Part 8,,Nov., 1973.
+t41 S. M. Arnold, “Reprersing the Growth of Tin Whiskers,” Plating, [I91 R. W. Rollings, “Design of a Reliable Separable Power Connector
+53,96-99 (1966). with Base Metal Contacts for Telephone Equipment Applica-
+[51 1974 Metal Finishing Guidebook and Directory, Metals and tions,” this issue, pp. 45-52.
+Plastics Publkations, Inc., Hackensack, N.J., pp. 334-339. [201 S. C. Britton and M. Clarke, “Porosity Testing of Tin and Tin
+[61 J. King, “High Pressure IElectrical Contacts,” Proc. Electronic Alloy Coatings with Sulphur D oxide,” 3rd Congr& de /a
+Components Conference, VVashington, D.C., May 10, 1968, pp. Fed&ration Europhene de la Con.osion, Brussels, June, 1963,
+454-458. Section 2.
+[71 H. H. Manko, Solders and Soldering, McG~raw-Hill, New York, [211 M. Antler and J. Gilbert, “The Effects of Air Pollution on
+N.Y., 1964, p, 71. Electric Contacts,” J. Air Pollution Control Assoc., 13. 405-415.
+PI D. A. Unswo?h and C. A. MacKay, “A Preliminary Report on 450 11963).
+Growth of Cclmpound Layers on Various Metal Bases Plated with [221 B. E. Blake, “Summary Report of PSTM Section G Contact Field
+Tin and Tin Alloys,” Krans. inst. Met. Fin., 51, 85-90 (1973). Tests,” Proc. Second International Symposium on Electric Con-
+PI M. D. Lazar, S. M. Garte,. and R. P. Diehl, “A Low Cost High tact Phenomena, Graz, Austria, Ma) 4-6, 1964, pp. 531-544.
+Reliability Seoarable Connector Contact Concept,” presented at [231 E.S. Hedges, Ed., Tin.and Its Alloy:., Arnold, London, 1960, p. 8.
+IEEE Intercon ‘73, New York, N.Y., March 30, 1973. [241 F. H. Reid and W. Goldie, Eds., Gold Plating Technology,
+[lOI C. J. Evans, “Developments in Tin-Lead Plating,” Tin and /is Chapter 26 by M. Antler, “Contact Resistance,” Electrochemical
+Uses, 92, 8-11 (1972). Publications, Ltd., Ayr, Scotland, 1!174, pp. 334-344.
+ill1 H. Leidheiser, Jr., The Corrosion of Copper, Tin, and Their [251 R. F. Snowball, J. B. P. Williamson, and R. C. Hack, “The Ingress
+Alloys, Wiley, New York, N.Y., 1971, pp. 261-273. of Reactants Between Contacting Surfaces,” Proc. Third Inter-
+[I21 This section summarizes work described in H.. G. Tompkins, “The national Research Symposium on ,T/ectric Contact Phenomena,
+Interaction of Some Atmospheric Gases with a Tin-Lead Alloy,” Univ. of Maine, Orono, Maine, June 1966, pp. 377-383.
+J. Elechtrochem. Sot., 12Q!. 651-654 (1973). [261 U. R. Evans, The Corrosion and Ovidation of Metals: Scientific
+[I31 W. E. Campbell and U. B. Thomas, “Tarnish Studies: The E lec- Principles and Practical Applicationa. St. Martin’s Press, Inc., New
+trolytic Reduction Method for the Analysis. of Films on Metal York, 1960; see section on “Wear ard Frettage,” pp. 736-751.
+Authorized licensed use limited to: SOUTHWEST JIAOTONG UNIVERSITY. Downloaded on March 27,2026 at 12:47:45 UTC from IEEE Xplore. Restrictions apply.

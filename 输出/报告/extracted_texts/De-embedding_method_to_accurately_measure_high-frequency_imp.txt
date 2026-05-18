@@ -1,0 +1,33 @@
+FILE: De-embedding_method_to_accurately_measure_high-frequency_impedance_of_an_O-shape_spring_contact.pdf
+PAGES: 4
+
+De-Embedding Method to AccuratelyMeasure High-
+Frequency Impedance of an O-Shape Spring Contact
+Qiaolei Huang #1, Jing Li #2, Joe Zhou *3, Wilson Wu *4, Yihong Qi ^5, Jun Fan #6
+# The EMC Laboratory, Missouri University of Science and Technology, Rolla, MO 65409, USA
+1 qh5x4@mst.edu ; 2 jlkc9@mst.edu; 6 jfan@mst.edu ;
+* Shenzhen Sunway Communication Co., Ltd.
+3 joe.zhou@sz-sunway.com; 4wilson.wu@sz-sunway.com
+^DBJ Technologies
+5yihong.qi@dbjtech.com
+Abstract—In this paper, a de-embedding method is proposed smaller impedance to the electrical system due to the dual-path
+to measure the impedance of an innovative O-shape spring design than the conventional designs.
+contact, for frequency up to 30 GHz. To allow the de-embedding An accurate impedance measurement of the O-Clip needs to
+method to be applied in practical situations, both conductor loss
+be performed at high frequencies. Currently, very small
+and the discontinuity associated with the junction are taken into
+surface mount capacitance can be measured by specific RF
+account. Results obtained from the de-embedding method are
+impedance analyzer at frequencies from 1 MHz to 1.8 GHz
+validated using full wave simulation. In the simulation model, the
+[2]. However, for the 3mm by 1mm by 1mm O-Clip
+O-shape spring contact is cut into two pieces based on the current
+flow paths, providing a straightforward way to understand why a connector, the impedance cannot be measured all the way up
+resonance exists in the impedance profile of the connector. to 30 GHz, since at such high frequencies; the current
+Lastly, the advantages and drawbacks of this method are distribution within the O-Clip significantly affects the
+discussed. impedance of the O-Clip. With different setups, different
+impedances will be measured due to different current
+Keywords—Impedance;O-Clip; High frequency;
+distributions. Since O-Clips are mostly used as board-to-board
+connections, there are two current paths from the peak point to
+I. INTRODUCTION the groun

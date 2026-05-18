@@ -1,0 +1,585 @@
+FILE: Normal force and displacement amplitude influences on silver-plated.pdf
+LABEL: Pompanon2019
+=== TOTAL PAGES: 10 ===
+
+
+### FIRST 3 PAGES (Intro/Abstract)
+
+
+--- Page 1 ---
+
+Wear 426–427 (2019) 652–661
+ContentslistsavailableatScienceDirect
+Wear
+journal homepage: www.elsevier.com/locate/wear
+Normal force and displacement amplitude influences on silver-plated
+T
+electrical contacts subjected to fretting wear: A basic friction energy –
+contact compliance formulation
+F. Pompanona, J. Laportea, S. Fouvrya,⁎ , O. Alquierb
+aLTDS,CNRSUMR5513,EcoleCentraledeLyon,36avGuydeCollongue,69134EcullyCedex,France
+bPSAGroupe,Vélizy-Villacoublay,France
+ARTICLE INFO ABSTRACT
+Keywords: Duringthelastdecades,theuseofconnectorsinelectricaldevicesforautomotivehassignificantlyincreased.
+Frettingwear Thisraiseinthenumberofelectricalandelectronicdevicesonboardhasledtoagrowingnumberofbreak-
+Electricalcontactresistance downs.Indeed,thisconnectorsneedtokeepalowandstableelectricalcontactresistance(ECR)butdueto
+Silvercoating enginevibrations,frettingweardamageoccur.Characterizedbysmalloscillatorymotions,frettinginduceswear
+Normalforce
+andoxidedebrislayer(thirdbody)decayingtheelectricalcontactresistance.Theaimofthisworkistostudythe
+Frictionenergy
+effectsoftwomainfactors,whicharethenormalcontactforceandthedisplacementamplitude.Inthisstudy,a
+silver-platedcontact(2µmofthickness)wasinvestigatedapplyingvariousloadingparameters:2N<P<6N
+and±3µm<δ*< ±20µm.Results show that the ECRendurance decreases when the displacement am-
+plitudeincreasesregardlessofthenormalforce.However,anon-monotonicevolutionisfoundregardingnormal
+forceeffect.Indeed,foragivendisplacementamplitude,ariseofthenormalforcetendstoincreasethecontact
+pressurebutatthe sametimeinduces areductionoftheeffectiveslidingamplitude duealargertangential
+accommodation.Hence,bycouplingafrictionenergydensityapproachwithabasiccompliancedescription,the
+synergiceffectofthenormalforceandthedisplacementamplitudeisdescribedandtheECRendurancepre-
+dicted.
+1. Introduction thresholddisplacementamplitude(δt *),agrossslipconditionoperates,
+activating a wear process and the formation of low-conduction oxide
+In automotive applications, the use of connectors in electrical de- debriswhichincreasetheECRandleadtofiniteelectricalenduranceNc
+vices has significantly increased the last decades. These connectors (i.e.Nc=numberoffrettingcyclesneededtoreacharisingoftheECR
+must provide low and stable electrical contact resistance (ECR). aboveΔRth=4mΩ).Henceitwasshownamonotonicdecreaseofthe
+However, due to their working environment (car engine), they are electricalendurance,Nc,withtheincreaseofthefrettingdisplacement
+subjected to vibrations which induce fretting micro-displacements in amplitude(δ*).Howeverbelowthethresholddisplacementamplitude
+theelectricalcontact. (δt *),whenthepartialslipconditionisstabilized,aninfiniteendurance
+SincethefirststudiesrealizedbyAntler[1,2],thedecayofelectrical is achieved. Such evolution was formalized using a power law de-
+contact induced by fretting has been extensively investigated [3–12]. scriptionbyFouvryetal.[17]sothat:
+Thebestsolutiontoreducedamageistoapplynoblecoatingssuchas Nc
+Nc= 1
+goldandsilverlayers. ( * t )n (1)
+Various investigations, led by Kassman-Rudolphi and Jacobson
+[13,14],Hanneletal.[15]andLaporteetal.[16]underlinethecritical
+withNc1=Nc(whenδ*-δt=1µm)andnthepositivevalueoftheln
+influence of sliding regimes on electrical connector performances, as (Nc)-ln(δ*-δt)decreasingslope.
+illustratedinFig.1.Hence,aslongaspartialslipfrettingconditionsare Notethatthisverysimpleformulationcanbeappliedwhateverthe
+maintained,aninnermetal/metalstickzoneoperates,promotingstable studiedmaterial(Fig.2).Theperformanceofthecoatingiscalibrated
+and low ECR and infinite electrical endurance. In contrast, above a byspecificNc1,δtandnvariables.
+⁎Correspondingauthor.
+E-mailaddress:siegfried.fouvry@ec-lyon.fr(S.Fouvry).
+https://doi.org/10.1016/j.wear.2018.12.010
+Received17October2018;Receivedinrevisedform29November2018;Accepted5December2018
+0043-1648/ © 2018 Published by Elsevier B.V.
+
+--- Page 2 ---
+
+Simultaneously,numerousinvestigationswereperformedtocorre-
+latethesurfacedegradationwiththeECRevolution[12,16,17].Itwas
+concluded that for noble coatings, the ECR decay is induced by the
+progressive elimination of the top silver or gold coating. It was de-
+monstratedthattheECRfailure(Nc)isreachedwhentheatomiccon-
+centrationofnoblesilverorgoldelementremaininginthedebrislayer
+withintheinterfacebecomeslowerthan5%(Fig.3):
+Nc when [Ag] < [Ag] 5 At%
+th
+where Nc is the ECR endurance related to the electrical failure when
+ΔR> ΔRth=4mΩ.
+Iftheeffectofthecontactdisplacementandthesurfacedegradation
+mechanismarenowwelldescribed,theinfluence ofthenormalforce
+loadregardingECRenduranceis,incontrast,lessclear.
+Numerous investigations confirm that the wear rate is indirectly
+controlledbythefrictionworkdissipatedintheinterface.Thefriction
+workisproportionaltotheslidingamplitude( s *)andthenormalload
+(P).Henceassuming s * constant,anincreaseofthenormalforcepro-
+motesanincreaseofthefrictionworkandthereforeareductionofthe
+ECRendurance[16].
+However it must be considered that in the actual situation of an
+industrial connector, it is not the sliding amplitude which is imposed
+butthedisplacementamplitude(δ*)(Fig.1).Takingintoconsideration
+Fig.1.Illustrationoftheinfluenceoftheslidingregimeontheperformanceof this aspect, an increase of the normal force and therefore of the tan-
+electricalconnectors:identificationoffiniteandinfinitebehaviors. gentialamplitudepromotesarisingofthetangentialdeformationofthe
+testassembly.Henceforagivendisplacementamplitude,thisinducesa
+proportionalreductionoftheeffectiveslidingamplitudeoperatingin-
+sidethefrettedinterface.Thisreductionofthecontactslidingdecreases
+the sliding contribution regarding the friction work dissipated in the
+interface.Forsomeconditions,thiscanbalancethedirecteffectofthe
+normalforcesothatthefrictionenergydecreasesandconsequentlythe
+ECRenduranceincreases.
+Theaimofthispaperistoclarifytheinfluenceofthenormalforce
+takingintoaccountthedisplacementaccommodation.Forthispurpose,
+an experimental investigation was first carried out on silver plated
+(2µm)crossed-cylindersforvariousloadingparameters(P–δ*).Then,
+by coupling a friction energy density approach, introduced in a pre-
+vious work [16], with a displacement accommodation description
+based on the contact compliance, the synergic effects of the normal
+force and the displacement amplitude have been formalized and the
+ECRendurancepredicted.
+Fig.2.Comparisonofendurancebetweenexperiments(exp.)andtheoretical
+predictionsprovidedbythepowerlaw(th.)(Eq.(1))forvariousmaterials[17].
+100
+90
+80
+70
+60
+50
+40
+30
+20
+10
+0
+0 100 200 300 400
+)%.tA(
+no(cid:2)artnecnoC
+F.Pompanonetal. Wear 426–427 (2019) 652–661
+Ag
+O
+Ni
+Cu
+Zn
+Distance (μm)
+Fig.3.SEMobservationandEDXanalysesofafrettingscar(bottomspecimen)attheelectricalfailure(Ag/Ag,f=30Hz,P=3N,T=25°C,RH=10%,δ0=9µm).
+653
+
+--- Page 3 ---
+
+0.007
+0.006
+0.005
+0.004
+0.003
+0.002
+0.001
+Fig.4.Sampleconfigurationandelectricalresistancemeasurementsystem. 0
+1.E+02 1.E+03 1.E+04 1.E+05
+2. Experimentaldetails
+2.1. Materials
+Thesamplesusedinthepresentstudywerecrossed-cylinderswitha
+homogenous Ag/Ag contact (i.e. similar upper and lower cylinders)
+(Fig. 4). The interface structure (Fig. 5) consisted in a 37wt% zinc
+(CuZn37) brass alloy substrate onto which a 2 µm electrolytic nickel
+interlayerwasdepositedinordertolimitthecopperdiffusion.Onthis
+standardstructure,2µmofpuresilverwasdepositedusingadedicated
+electrolyticprocess.
+2.2. Contactconfigurationandelectricalresistancemeasurement
+Thesamplesystemusedinthisstudyconsistedoftwo90°crossed-
+cylinders with a 2.35mm cylinder radius (Fig. 4). According to the
+Hertzian theory, this contact configuration is equivalent to a sphere/
+planecontactwithR=2.35mm.Duringthetest,theelectricalcontact
+resistancewasmeasuredusinga4-wiremethod.Acurrentsourceap-
+pliedI=5mAwith10Vvoltagecompliancewhileaμvoltmetersystem
+measured the contact voltage at a resolution of 0.01μV. This system
+makesitpossibletomeasuretheelectricalresistancefrom10−6to103
+Ω.
+Aspreviouslymentioned,undergrossslipcondition,frettingwear
+2.3. Experimentalsetup
+damage reduces the ECR endurance. To quantify this aspect, the
+number of fretting cycles needed to reach the ΔRth =4 mΩ ECR
+Fig. 7 shows a diagram of the machine used for this study. The
+threshold inducing electrical failure is defined as Nc ECR endurance
+frettingdisplacement(δ)wasappliedtotheupper specimenusingan
+(Fig.6).
+electromagnetic shaker and measured using a high-resolution laser
+Fig.6representtheECRevolutionofthestudiedsilverinterface.It
+extensometer(withanaccuracyof0.1µm).Theupperspecimenholder
+isinterestingtounderlinetheverticalrisingoftheECRaboveNc.Thus,
+wasfixedtotheshakerusingflexurestripstoguaranteetheapplication
+itcanbenotedthatanincreaseofΔRth,abovethegiventhresholdof4
+of the normal force. The lower sample was fixed on the bottom spe-
+mΩ,wouldnotinfluencetheNcendurancevalue.
+cimen holder above which a piezoelectric load sensor allows the tan-
+Silver gential force recording during the test (with a measuring error< ±
+semi-noble 3%).Adeadmasswasplacedontheupperholdertoassurethenormal
+Fretting scars
+CuZn37 load.
+(substrate) A dedicated software, programmed on a LabView platform, was
+developedtoprovideallnecessaryrecordingandmonitoring.Thetest
+Ni 2µm parameterswhicharerecordedandcontrolledduringeachtestare:the
+pure Ag e=2µm fretting displacement amplitude (δ*) [from±0.5 to±40 µm], the
+tangentialamplitude(Q*)[from0to±10N],thefrequency(f)[from1
+to50Hz],thenormalforce(P)[from1to6N],therelativehumidity
+pure Ag e=2µm (RH)[from1%to99%],andthetemperature(T)[from5to150°C].
+Ni 2µm In the present investigation, the temperature was controlled and
+fixed at 25°C and the relative humidity maintained at 10%. Fretting
+CuZn37
+testswereperformedata30Hzfrequency.
+(substrate)
+(a) (b) 2.4. Frettingloopanalysis
+Fig.5.(a)Sample(b)Interfaceconfigurationofthesamples. Aspreviouslymentioned,akeyaspecttoinvestigatefrettingwearis
+)Ω(R,ecnatsiseRtcatnoClacirtcelE
+F.Pompanonetal. Wear 426–427 (2019) 652–661
+ΔR =0.004 Ω
+th
+Nc
+(electrical
+Rmin
+endurance)
+Fre(cid:3)ng cycle, N
+Fig. 6.Criterion used to identify electricalendurance Nc (Ag/Ag,f=30Hz,
+P=3N,T=25°C,RH=10%,δ0=9µm).
+chamber(temperatureand humidity)
+electromagnetic
+shaker (cid:2)lexible
+strips weight
+displacementsensor
+samples (cid:2)lexible tangentialforce
+strips sensor
+Fig.7.Diagramoftheexperimentalset-upusedinthestudy.
+654
+
+--- Page 4 (mid 30%) ---
+
+displacement 5 1.2
+tangential amplitude δ* (μm) force Q(Ν)
+2 1 4
+tangentialforce 0.8
+amplitude Q* 3
+0.6
+-15 system stiffness displa1c5ement 2
+1/C (N/μm)
+δ(µm) 0.4
+T
+1
+0.2
+d E i d s ( s J i ) p = a 4 t . e δ d * s e .Q ne * rgy -2 f s r l e id tt in in g g a a m p p er li t t u u r d e e δ 0 δ* ( s μ ( m μm ) ≈ ) fretting 0 0 20000 40000 60000 8000010000 0 0
+Fig. 8.Analysis of the fretting cycle (gross slip condition) and definition of
+characteristic fretting parameters: δ*- displacement amplitude [µm], δ*s –
+slidingamplitude[µm],δ0–frettingcycleaperture[µm],Qtangentialforce
+[N].
+E E
+A= d = d
+theplottingoftheso-called“frettingloop”relatedtotheevolutionof E t 4× *×Q* (5)
+thetangentialforceversustheapplieddisplacement(Fig.8). with Et the corresponding friction energy obtained for a contact dis-
+The analysis of the fretting loop allows the determination of the playinganinfinitestiffness.
+tangential force amplitude (Q*) and displacement amplitude (δ*). Forasphere/planecontactitwasshownthattheP.S/G.Stransition
+H di o ffi w c e u v l e t. r, In th d e ee e d st , im th a e ti d o i n sp o la f c t e h m e e re n a t l a d m is p p l l i a tu ce d m e e ( n δ* t ) in is t m he ea co su n r t e a d ct o i u s t v s e id ry e i c s on re ta la c t t e i d sr to un a ni t n h g re u s n h d o e ld rg v r a o l s u s e s A lip t ) = . 0.2 (i.e. when A>At =0.2 the
+theinterfaceandincludestheslidingamplitude( s *)butalsotheglobal ToexperimentallyestablishedtheP.S/G.Savariabledisplacement
+tangentialaccommodation( T *)(i.e.apparatusandcontact).Thislater amplitude method (VDA) introduced by Voisin et al. [19] is applied.
+canbeassumedelasticwhichimplies:
+Thismethodconsistsinincreasingprogressivelythedisplacementam-
+*= s *+ T *= s *+C T ×Q* (2) plitudeandplottingtheevolutionofµ=Q*/PandtheenergyratioA.
+whereC
+T
+istheglobalelasticcompliance(apparatus&contact)andQ* Hen
+F
+c
+i
+e
+g.
+th
+9
+e
+d
+tr
+is
+a
+p
+n
+l
+s
+a
+i
+y
+ti
+s
+o
+a
+n
+n
+am
+ex
+p
+a
+l
+m
+itu
+p
+d
+le
+e
+o
+δ
+f
+t *
+t
+c
+h
+a
+e
+n
+m
+b
+e
+e
+t
+e
+h
+s
+o
+
+--- Page 6 (mid 50%) ---
+
+700
+600
+500
+400
+300
+200
+100
+0
+2 3 4 5 6
+iso- friction energy can be observed (Fig. 13b) with an opposite evo-
+lution.Thehigherthefrictionenergydissipated,thelowertheNcen-
+durance confirming that the ECR endurance depends directly on the
+frictionenergy.
+4. Modeling
+4.1. Evolutionofthefrictionenergy,Ed
+Theevolutionofthefrettingloopwiththenormalforceingrossslip
+conditionisillustratedinFig.14.
+Thefirstkeyaspectisthereductionoftheslidingamplitudewhen
+the normal force increases. Assuming a constant displacement ampli-
+tude, δ*, when a low normal force and thus a low tangential force is
+applied(Eq.(3)),thetangentialaccommodation, T *,israthersmalland
+mostoftheapplieddisplacementisconvertedintosliding(Fig.14.1).
+Whenthenormalforceaswellasthetangentialforceincreases,the
+tangential accommodation (i.e. contact, specimen and apparatus ac-
+commodation)isproportionallyincreasedandconsequentlytheeffec-
+tiveslidingamplitudeisreduced:
+s *= * T *= * C T ×Q* (20)
+Simultaneously with the reduction of the sliding amplitude, the
+increaseofthenormalforceleadstoanincreaseofthetangentialforce
+(Q* = µ.P) (the fretting loop becomes “taller”). As previously men-
+tioned, the ECR endurance depends directly on the wear rate and
+consequentlyonthefrictionenergy(i.e.areaofthefrettingloop).
+)seclyc(
+cN
+,ecnarudne
+RCE
+pxe
+X 1000
+2500
+δ*= ±9 μm
+250
+δ*= ±12μm
+δ*= ±18μm δ*= ±15μm
+25
+2 3 4 5 6
+Normal force, P (N)
+(a)
+)seclyc(
+cN
+,ecnarudne
+RCE
+pxe
+X 1000
+δ*= ±9 μm
+δ*= ±12μm
+δ*= ±15μm
+δ*= ±18μm
+Normal force, P (N)
+(b)
+Fig.11.EvolutionofNcversusPforvariousdisplacementamplitudes(Ag/Ag,f=30Hz,T=25°C,RH=10%):(a)linearscale;(b)logarithmicscale.
+7
+6
+5
+4
+3
+2
+1
+0
+0 2 4 6 8 10 12 14 16 18 20 22
+)N(P
+F.Pompanonetal. Wear 426–427 (2019) 652–661
+δ* (μm)
+Fig.12.Mappingoftheexperimentaltestsperformed.
+Fig.13.Experimentalmappingof:(a)theECRendurances,Nc(cycles);(b)the
+frictionenergy,Ed(J/cycle).
+657
+
+### LAST 3 PAGES (Discussion/Conclusion)
+
+
+--- Page 8 ---
+
+16
+14
+12
+10
+8
+6
+4
+2
+0
+0 2 4 6 8
+normalloadP.
+As in previous studies [16], a power law function can be used to
+describetheasymptoticrising:
+A=A 0 ×Pm (26)
+ForthestudiedinterfaceAg/AgthecoefficientsA=7.26.10−8m2
+andm=0.256werefound.
+Hence, the friction energy density can be approximated coupling
+Eqs.(22),(23)and(26):
+4× (P× * C × × P2)
+= e T
+A 0 ×Pm (27)
+4×
+= e × P1 m × ( * C × ×P)
+A 0 T (28)
+Finally, the predicted ECR endurance is extrapolated by coupling
+Eqs.(25)and(27):
+4× ×(P× * C × ×P2)
+Nc =Nc × e T
+th 0 A ×Pm
+0 (29)
+Notethattwofrictioncoefficientsareconsideredinthisformulation
+duetotheriseofQ*duringtheslidingplateau(Fig.8).Foraconstant
+friction condition (µ=µe), the previous expression is simplified ac-
+cordingly.
+5. Discussion
+Fig.18comparestheexperimentalECRenduranceswiththetheo-
+reticalonesextrapolatedfromEq.(29).
+Averygoodcorrelationisachievedwhichonceagainconfirmsthe
+relevance of the friction energy density approach to predict the ECR
+endurance.Aninterestingresultofthisanalysisistheintroductionofan
+explicitformulationoftheφvariableasafunctionoftheapplieddis-
+placementamplitudeandthenormalforcetakingintoaccounttheac-
+commodationthroughthecomplianceparameterCT.
+Thus,usingthisbasicformulationitispossibletoextrapolatetheφ
+–frettingmapquantifyingthedissipationasafunctionofthenormal
+load and the displacement amplitude (Fig. 19a) but also the corre-
+spondingpredictedECRendurancesNc(Fig.19b).
+A very good correlation is observed between the experimental
+(Fig.13)andthepredicted(Fig.19)Nc–Frettingmaps.
+SimilarpositiveslopsareobservedfortheNciso-endurancecurves
+close to the P.S/G.S transition (low displacement amplitudes,
+δ*<9µm)whichprogressivelytakea“Ushape”(9µm<δ*<16µm)
+and finally become asymptotic decreasing curves for the higher dis-
+placementamplitudesaboveδ*=16µm.
+)²m(
+A
+,cN
+ta
+aera
+tcatnoC
+X10-8
+10000
+1000
+100
+10
+A=7.26.10-8m²
+0
+et m=0.256
+1
+1 10 100 1000 10000
+Normal Force, P(N)
+Fig.17.MeancontactareaattheECRfailureversusthenormalforce(Ag/Ag,
+f=30Hz,T=25°C,RH=10%,±3µm<δ*<±20µm).
+)selcyc(
+cN
+pxe
+F.Pompanonetal. Wear 426–427 (2019) 652–661
+X 1000
+y = x
+R² = 0.86
+X 1000
+Nc (cylces)
+th
+Fig. 18.Comparison between the experimental and the predicted (Eq. (29))
+ECRendurances.
+Fig. 19.Theoretical mapping of: (a) the friction energy density, φth (J/m2/
+cycle)(Eq.(27));(b)theECRendurances,Ncth(cycles)(Eq.(29)).
+659
+
+--- Page 9 ---
+
+1000
+900
+800
+700
+600
+500
+400
+300
+200
+100
+0
+2 3 4 5 6
+Thus, for a given displacement amplitude δ* ≤ 9µm, the Nc en- endurancesexhibitasharpdecreasewiththeincreaseofthedisplace-
+durances increase versus the normal load. Then, for ment. However, the evolution of Nc versus the normal force is less
+9µm< δ*<16µm,theNcendurancesdisplaya“Ushape”evolution obviousanddependsonthedisplacementamplitudecondition.
+withaminimumofenduranceforP=4NandP=5N.Finallyforthe Thefrictionenergydissipatedduringthetestwasalsoextractedand
+higher displacement amplitudes, δ*>16µm, the Nc endurances dis- compiledtogeneratedesimilarEd=f(P,δ*)map.Thesetwofretting
+playanasymptoticdecreaseversusP.Thesethreedifferentbehaviors mapshighlightthedirectlinkbetweentheenduranceandthefriction
+arealsowellillustratedinFig.20whichplotstheevolutionoftheex- energy:thehigherthefrictiondissipation,thelowerNc.
+perimentalandtheoreticalNcendurancesversusthenormalforcefor It was shown that the non-monotonic evolution of Ed versus the
+various displacement amplitudes. Once again, the Nc fluctuations are normal force P is induced by the reduction of the effective sliding
+wellpredicted. amplitudeduetotheincreaseofthetangentialaccommodation.Usinga
+Despitethesimplicityoftheformulation(Eq.(29))andthelimited friction wear model, such evolution was formalized and the ECR en-
+numberofvariablesrequiredtocalibratethemodel(i.e.C,µ,A0,mand durance in gross slip domain was expressed using a very simple ex-
+β)arathergoodpredictionoftheNcendurancesisachieved. pressionsothat:
+Henceusingaverysimpleformalismderivedfromafrictionenergy If *< *:Nc
+densityanalysisoffrettingwear,wedemonstratethatitispossibleto t
+predicttheNcECRenduranceasafunctionofthenormalloadandthe If *> *: Nc=Nc × 4× e ×(P× * C T × ×P2)
+displacementamplitude.ThisapproachwhichwasestablishedforaAg/ t 0 A 0 ×Pm
+AginterfacecouldbeappliedforothernobleinterfacesuchasAu/Au
+Despite the simplicity of the model, a very good correlation was
+contacts. Further investigations are however required to evaluate if
+observedwiththeexperiments.
+suchapproach canbe appliedfornon-noblematerials likeSncoating
+New aspects regarding the plasticity effect and the presence of
+where the Nc endurance is mainly driven by the Sn debris oxidation
+debrislayermaybeconsideredinfuturedevelopments.However,this
+kinetic.
+researchworksuggeststhatabasicelastic-frictionenergyapproachis
+suitabletocalibratetheeffectofthenormalforceandthedisplacement
+6. Conclusion amplitude regarding the electrical performance of a silver plated in-
+terface.
+The synergistic effects of the normal force and the displacement
+amplitude regarding the ECR endurance evolution of a silver plated References
+contactwereinvestigated.Bothinfiniteendurancedomain(PartialSlip)
+andfiniteendurancedomain(GrossSlip)werecharacterized. [1] M.Antler,Electricaleffectsoffrettingmaterials:areview*,Wear106(1985)5–33.
+The P.S/G.Sboundary (δt *) was expressedtaking into accountthe [2] M.Antler,M.H.Drozdowicz,Frettingcorrosionofgold-platedconnectorcontacts,
+Mindlinformalismandtheelasticaccommodationofthetestapparatus. Wear74(1981)27–50.
+[3] R.D.Malucci,Characteristicsoffilmsdevelopedinfrettingexperimentsontin
+Forthestudiedtestconditions,mostofthedisplacementisinfact
+platedcontacts,in:Proceedings45thIEEEHOLM,1999,pp.175–185.
+accommodatedbythetestapparatushencealinearapproximationcan [4] B.H.Chudnovsky,Degradationofpowercontactsinindustrialatmosphere:silver
+beconsidered: corrosionandwhiskers,in:Proceedings48thIEEEHolm,2002,pp.140–150.
+[5] M.Braunovic,Effectofintermetallicphasesontheperformanceoftin-platedcopper
+*=C × ×P connectionsandconductors,in:Proceedings49thIEEEHOLM,2003,pp.124–131.
+t T [6] N.Benjemaa,J.Swingler,CorrelationbetweenWearandElectricalbehaviourof
+contactinterfacesduringFrettingvibration,in:Proceedingsofthe23rdICECConf.,
+withCTtheglobaltangentialcompliance. 2006,215–219.
+Regardingtheelectricalresponseinfiniteendurancedomain,fret- [7] S.Noël,D.Alamarguy,L.Baraton,P.Laurat,Influenceofcontactinterfacecom-
+ting tests were performed under gross slip condition for various dis- positionontheelectricalandtribologicalpropertiesofnickelelectrodepositsduring
+frettingtests,in:Proceedingsofthe26thICECConf.,2012.
+placements and forces in order to extract fretting endurance map. As [8] H.Essone-Obame,L.Cretinon,B.Cousin,N.BenJemaa,E.Carvou,R.El.Abdi,
+mentioned in previous works, for a given normal force, the Nc Investigationonfrictioncoefficientevolutionforthin-goldlayercontacts,in:
+)selcyc(cN
+X 1000
+2500
+250
+25
+2 3 4 5 6
+Normal force, P(N)
+(a)
+)selcyc(cN
+F.Pompanonetal. Wear 426–427 (2019) 652–661
+X 1000
+Normal force, P(N)
+(b)
+Fig.20.ComparisonbetweenexperimentalandpredictedNcth(Eq.(29))ECRendurancesversusnormalloadforvariousdisplacementamplitudeswith(a)alinear
+scale;(b)alogarithmicscale.
+660
+
+--- Page 10 ---
+
+F.Pompanonetal. Wear 426–427 (2019) 652–661
+Proceedingsofthe26thICECConf.,2012,pp.411–416. criterionforelectricalcontactperformance,Wear249(2001)761–770.
+[9] W.Ren,L.Cui,J.Chen,X.Ma,X.Zhang,FrettingbehaviorofAuplatedcopper [16] J.Laporte,O.Perrinet,S.Fouvry,Predictionoftheelectricalcontactresistance
+contactsinducedbyhighfrequencyvibration,in:Proceedingsofthe58thIEEE enduranceofsilver-platedcoatingssubjecttofrettingwear,usingafrictionenergy
+Holm,2012,pp.204–210. densityapproach,Wear330–331(2015)170–181.
+[10] Y.Zhou,B.Yao,S.Ge,C.Hong,J.Zhang,Failuremechanismofslidingelectrical [17] S.Fouvry,P.Jedrzejczyk,P.Chalandon,Introductionofanexponentialformulation
+contactswithvariousplatedmaterials,in:Proceedingsofthe27thICECConf., toquantifytheelectricalenduranceofmicro-contactsenduringfrettingwear:ap-
+2014,pp.108–113. plicationtoSn,AgandAucoatings,Wear271(2011)1524–1534.
+[11] H.J.Noh,J.W.Kim,S.M.Lee,H.Jang,Effectofgrainsizeontheelectricalfailureof [18] S.Fouvry,PhKapsa,L.Vincent,Quantificationoffrettingdamage,Wear200
+coppercontactsinfrettingmotion,Tribol.Int.111(2017)39–45. (1996)186–205.
+[12] F.Pompanon,S.Fouvry,O.Alquier,Influenceofhumidityontheenduranceof [19] J.M.Voisin,etal.,Analysisofatube-gridoscillatorycontact:methodologyforthe
+silver-platedelectricalcontactssubjectedtofrettingwear,Surf.Coat.Technol.354 selectionofsuperficialtreatments,Wear181–183(1995)826–832.
+(2018)246–256. [20] R.D.Mindlin,Complianceofelasticbodiesincontact,J.Appl.Mech.16(1949)
+[13] A.KassmannRudolphi,S.Jacobson,Grossplasticfrettingmechanicaldeterioration 259–268.
+ofsilvercoatedelectricalcontacts,Wear201(1996)244–254. [21] R.D.Mindlin,E.Deresiewicz,Elasticspheresincontactundervaryingoblique
+[14] Å.KassmanRudolphi,S.Jacobson,Grossplasticfretting—examinationofthegross forces,J.Appl.Mech.20(1953)327–344.
+weldregime,Wear201(1996)255–264. [22] H.Hertz,Uberdieberuhrungfesterelasticherkorper,J.ReineundAngew.Math.92
+[15] S.Hannel,S.Fouvry,P.Kapsa,L.Vincent,Thefrettingslidingtransitionasa (1882)156–171.
+661

@@ -1,0 +1,526 @@
+FILE: Survey_of_Contact_Fretting_in_Electrical_Connectors.pdf
+LABEL: Antler1985_survey
+=== TOTAL PAGES: 18 ===
+
+
+### FIRST 3 PAGES (Intro/Abstract)
+
+
+--- Page 1 ---
+
+87
+IEEE TRANSACTIONS ON COMPONENTS, HYBRIDS, AND MANUFACTURING TECHNOLOGY, VOL. CHMT-8, NO, 1, MARCH 1985
+Survey of Contact Fretting in Electrical Connectors
+MORTON ANTLER, SENIOR MEMBER, IEEE
+Abstract-Fretting in mated electronic connectors can lead to unac- or a probable [2], [lo], [ 1 l] cause of contact failure. Although
+ceptable increases of contact resistance. Although this phenomenon has degradation due ‘!o fretting has long been recognized in relays
+been known for many years, it was not until interest developed in and switches in the telephone industry [8], [12], it was not
+replacing gold by certain low-cost contact materials, such as tin-lead
+considered to be: significant in electronic connectors which
+solder plate, that the incidence of fretting problems rose dramatically.
+traditionally hav,e had gold contact finishes ‘that do not
+Over the past 10 years there has been considerable research on the origins
+of this contact resistance instability, on methods for its measurement, and generate significant films due to fretting. However, when the
+on finding ways to avoid the problem. This paper is a critical review of cost of gold began to escalate in 1972, attention began to be
+fretting based on published work by the author and by other investiga- directed to thinner gold coatings and to alternate materials
+tors. Included are a discussion of mechanisms of transfer, wear,
+[13], [14], some of which, like tin and tin-lead alloys, are
+oxidation, and frictional polymerization which apply to the fretting of
+particularly prone to fretting failures.
+contacts; the effect of operational parameters such as cycle rate and force
+on contact resistance change; a survey of materials whose fretting Many publications on contact fretting have appeared in
+behavior has been determined; and an analysis of the different roles recent years, particularly in the American literature. It is now
+which lubricants play in controlling fretting according to the contact timely to review our present understanding of the fretting of
+materials that are involved. Connector design, the particular conditions
+connector contaa:s. The objective of this paper is to consider
+of field use, expected connector lifetimes, and their reliability require-
+mechanisms of fretting degradations, to survey contact materi-
+ments determine whether contact materials will be satisfactory. Hardware
+tests which tend to cause fretting, such as shock and vibration, should be als behavior and the effect of operational parameters on
+employed before new contact materials and designs are incorporated in contact resistance, to consider the role of contact lubricants in
+connectors. the fretting problem, and to provide design guidelines for
+fretting control.
+I. INTRODUCTION
+T HE MAINTENANCE of stable low-contact resistance in II. TESTING METHODOLOGIES
+electrical connectors and other contact-containing The extent of fretting depends on the method used to induce
+components is essential in order to assure that the circuits of movement and on the apparatus employed; contact resistance
+which they are a part function properly. An understanding of changes which m,sy result depend on the current level and on
+processes which contribute to degradation is therefore neces- the procedure fcr measuring contact resistance. A recent
+sary to facilitate the correct selection of contact materials and example of variable results involved a laboratory determina-
+component designs, and to establish the conditions in which tion of contact resistance changes due to fretting palladium-
+they must be used so as to have reliable performance. One of palladium contacts [lo], [15], [16]. It is not surprising,
+these contact failure processes is fretting, or small amplitude therefore, that uncertainty exists concerning the prevalence of
+contact movement. Such micromotions may range from a few contact field problems due to fretting, including cases where
+to as much as 100 pm in electronic connectors [l] and are materials are used that have been found to be particularly
+caused by external vibrations [2] or changing temperature [3], prone to give unstable contact resistance in laboratory studies.
+for example,, due to differences in the coefficients of thermal There are no standard hardware test procedures for evaluating
+expansion of the elements to which mating contacts are fretting. It is useful to consider some of the experimental
+mounted. Electromagnetically induced vibrations are signifi- approaches by different investigators.
+cant in some types of high-power bus connections [4], [S] .
+A. Generation oj’ Movement
+Fretting causes metal transfer and wear. If the contact is
+made of a base metal, oxidation of the surface or of wear All connectors can be made to fret provided stresses are
+debris occurs, and the process is called fretting corrosion. applied that exceed the contact withdrawal (retention) force
+Other contact metals, such as palladium, will catalyze the [2]. Realistic hardware evaluation depends, however, on
+formation of insulating frictional polymers. The precursors to imposing only as much external force as is involved in the
+these polymers are adsorbed organic air pollutants from the application [4]. The origin of the force can be thermal,
+atmosphere. mechanical, or electromagnetic, as described above. Never-
+Field studies of electronic connectors, relays, switches, and theless, hardware studies are sometimes conducted by forcing
+power connections have identified fretting as a certain [5]-[9] displacements, as when a printed circuit board inserted in a
+connector is rocked [ 131, [17], [ 181. Laboratory hardware
+Manuscript received April 1984; revised October 23, 1984. This paper was testing has also been conducted by using severe external
+presented at tbe 30th Annual Helm Conference on Electrical Contacts, vibrations [2], [6] [ 191 and by thermal cycling [ 131.
+Chicago, IL, Sept. 17-21, 1984.
+Materials studies are usually made with equipment which
+The author is with AT&T Bell Laboratories, 6200 East Broad Street,
+Columbus, OH 43213. utilizes idealized contact geometries and where fretting is
+0148641 l/85/0300-0087 $1 .OO 0 1985 1E:EE
+Authorized licensed use limited to: SOUTHWEST JIAOTONG UNIVERSITY. Downloaded on April 08,2026 at 07:36:04 UTC from IEEE Xplore. Restrictions apply.
+
+--- Page 2 ---
+
+88
+~~E~T~NSA~TIONS~NCOMPC~NENTS,HYBRIDS,ANDMANUFACTUR~NGTECHNOLOGY,VOL.CHMT-~,NO.~,MARC~~ 1985
+caused either by thermal [3], [20]-[23] or mechanical means R ,4ider Specimen
+[31, [419P I, WI, H51, WI, 1241~P81.
+B. Determination of Contact Resistance Change
+The assessment of contact resistance change in the field
+involves analyzing connectors in equipment. If circuits mal-
+function, the cause can usually be traced to the failed
+component, such as a connector. The difficulty with field
+studies is that they do not involve acceleration of fretting
+icmmeter Screw
+which may take a long tinie to become evident.
+Laboratory procedures utilizing actual components or mod-
+eling apparatus have therefore become common. One method
+involves measuring static contact resistance initially and then Fig. 1. Fretting test apparatus.
+periodically during the course of the test [3], 161, [lo]. A
+disadvantage of this approach is that little data are obtained,
+Terminal
+for contact resistance is monitored only intermittently; also, in
+static tests contact resistance is determined at a fortuitous rest
+point within the zone of fretting. It has been shown [l] that Data Acquisition System
+Computer
+contact resistance may differ by orders of magnitude within
+the swept track.
+Another approach is to measure transients during simulated Stepping Motor Contact Resistance
+Circuit Circuit
+operation. Such excursions in contact resistance can be of
+varied duration. An event counter tabulates the transients for
+preset detection limits according to voltage drop and duration.
+Such apparatus has been designed [17], [18] with tens of nsec
+sensitivity. Static contact resistance changes due to fretting
+Fig. 2. Block diagram of fretting apparatus.
+were found [17], [18] to be much less than the changes
+observed during transient operation. Another method [19] for
+evaluating contact resistance variability during fretting obtains connector contact) is dead weight loaded at from 5 to 500 g
+the spectral content of the voltage drop using a high-speed against a flat or other suitable specimen that is mounted on a
+recorder when passing a dc current through the contacts. precision slide table. When dissimilar metals are mated, it
+makes no difference which is the rider because the contact
+III. MATERIALS STUDIES
+areas of both members are identical. The table is driven by a
+Determination of contact resistance changes during the dc stepping motor through a micrometer screw. The motor is
+fretting of a wide range of contact materials has been the interfaced to a computer which controls track length and other
+subject of many investigations. A coherent picture has test parameters. Resolution of the track is 1.6 pm. A block
+emerged which makes it possible to differentiate the behaviors diagram of the apparatus is shown in Fig. 2. Details of the
+of nonnoble and platinum group metals and alloys by relating operation of this apparatus have been given previously [28].
+contact resistance to the various types and amounts of All runs were with an uncontrolled environment. The labora-
+insulating films which can form. It ‘will be shown that metal tory air ranged from 20 to 25°C and 20 to 50 percent relative
+transfer and wear-through of thin-layered contact materials humidity.
+often changes the composition of the interface, which, in turn, Contact resistance determinations are made using a dc four-
+alters contact performance. Since many metals were systemat- wire dry circuit technique [29] with an open circuit voltage of
+ically investigated by the author and his associates, a review 20 mV and current limited to 100 mA. Current and voltage
+and analysis of these laboratory studies forms the basis of the leads are clamped to the rider and flat. The computer samples
+succeeding sections, supplemented by comments on important contact resistance at preprogrammed numbers of cycles. At
+results from other investigations. these times, the table is stopped at the beginning of a wear
+track and the computer takes four contact resistance measure-
+A. Apparatus
+ments and stores them. The table then moves one step and
+Fig. 1 illustrates a fretting apparatus which has proven to be another four determinations are made. This procedure con-
+versatile and convenient to use. The unique features of this tinues for the length of the track. Each set of measurements is
+equipment are its ability to fret small distances reproducibly averaged by the computer and printed on the terminal. A
+and to measure contact resistance along the wear track. typical plot of contact resistance against distance along the
+Contact resistance changes generally are not uniform from one track for a run with palladium contacts in which frictional
+end of the track to the other, and it is necessary to determine polymers had formed is given in Fig. 3. Maximum contact
+this variability in order to be able to correctly interpret the resistance. occurs at or near the ends of the track where
+results of fretting. A stationary rider (usually a hemispheri- insulating materials tend to accumulate. The maximuni values
+cally ended rod, rivet, short segment of a cylinder, or are used in the subsequent analysis.
+Authorized licensed use limited to: SOUTHWEST JIAOTONG UNIVERSITY. Downloaded on April 08,2026 at 07:36:04 UTC from IEEE Xplore. Restrictions apply.
+
+--- Page 3 ---
+
+89
+ANTLER: CONTACT FRETTING IN ELECTRICAL CONNECTORS
+!%lid Au Rider vs Cu
+001-l 5 , I 1 6
+0 10 20 30 40 30 60 70 80
+DistanceA long Track (pm)
+Fig. 5. Contact resistance versus fretting cycles for base and for solid gold
+Fig. 3. Variation of contact resistance along a track for increasing numbers riders against base metal flats: 50 g, 20-pm wipe.
+of fretting cycles. Solid palladium rider versus clad palladium flat fretted
+in air: 50 g, 80-pm wipe, 1 Hz.
+The materials s:udies which will be described are grouped
+according to their mix in a contact pair and whether film
+TABLE I
+formation occurred. Wear-out phenomena and the effect of
+CLASSIFICATION OF CONTACT RESISTANCE BEHAVIORS
+material hardness are considered later. Experiments were
+Type I Type II Type III conducted in air at 50 g normal load, 20 pm wipe, and from 4
+(bad) (intermediate) (good)
+to 8 Hz. Specimens were freshly degreased flats mated to
+Cycles to attain 1OmR <5000 >lOOO >105 smooth hemisphel-ically ended riders or crossed cylinders
+Contact resistance by lo5 cycles >1!2 <lR 40mR having a radius of curvature of 1.6 mm.
+C. Metals Having Little or No Film-Forming Tendency
+‘IO f-*0--
+10 Material and Thickness (pm) Z) Silver versus Silver: Silver is the most stable material in
+Rider vs. Flat
+cd0 0
+3 I Pd(5olid) Pd (7.5) p’ fretting, since it is low wearing, oxide free, and does not form
+E II Pd (Solid) 48Pd 32& 2OAu( 7.5) : frictional polymers [8]. It displays good (type III) behavior
+f 1 III Pd (Solid) Asb3dW . :
+when mated to itself. Unfortunately, silver is prone to tarnish
+:I
+8 I in atmospheres containing certain sulfur or chloiine com-
+s :
+z pounds, which limits its application in electronic connectors. It
+.- .l P
+t
+e d has, however, been used successfully as a finish on aluminum
+% bus bar contacts [5].
+I___
+E .Ol 2) Gold versus Gold: Gold approaches silver in its
+s
+stability. Although solid gold has been found to form a trace of
+polymer when fretl.ed in benzene vapor [8] or immersed in an
+001
+oil [l], this contaminant has no detectable effect on connector
+100 10’ 102 103 104 105 r
+contact resistance due to its small amount. Fretting gold versus
+Cycles
+gold contacts have ,good (type III) behavior [ 11. Polymers have
+Fig. 4. Contact resistance behaviors (typical) from fretting for lo5 cycles at
+also been detected on gold surfaces in continuous sliding at
+50 g with a 20-pm wipe: curve I (bad), rise to high value after little
+fretting; curve II (intermediate), delayed rise and maximum value below from 5 to 15 g, as in instrument slip rings [31]-[33].
+10; curve III (good), stable behavior; details of rider-flat combinations
+are given in the graph, and Table I defines these contact resistance D. Nonnoble Metals
+behaviors.
+I) Nickel versus Nickel and Copper versus Copper:
+Nonnoble metals form fretting corrosion products which may
+B. Contact ResistanceB ehavior
+have a significant effect on contact resistance after a few
+A useful categorization of contact resistance stability in cycles of operation, This is illustrated in Fig. 5 for nickel and
+comparing materials divides behaviois into three classes: copper contacts ms.ted to themselves [l]. Mechanical disrup-
+stable or “good” (type III), “unstable” (type I), and tion of superficial .mitial oxides, if present, occurs within 10
+“intermediate” (type II). These behaviors are defined in Table cycles with falling contact resistance, and then contact
+I according to the numbers of cycles required to attain 10 m!J resistance rises rapidly, attaining levels of 1 to 10 Q in only
+and the contact resistance after lo5 cycles. Fig. 4 illustrates lo3 cycles.
+representative behaviors for various materials from a recent 2) Electrodeposited Thick 60Sn40Pb Solder versus Sol-
+study [30] of frictional polymerization. der and Tin versu;?T in: Tin and solder are used in low-cost
+Authorized licensed use limited to: SOUTHWEST JIAOTONG UNIVERSITY. Downloaded on April 08,2026 at 07:36:04 UTC from IEEE Xplore. Restrictions apply.
+
+--- Page 6 (mid 30%) ---
+
+92 IEEE TRANSACTIONS ON COMPONENTS, HYBRIDS, AND MANUFACTURING TECHNOLOGY, VOL. CHMT-8, NO. 1, MARCH 1985
+TABLE II
+MATERIALS MATED TO SOLID PALLADIUM
+(50 g, 20-pm wipe, 8 Hz, 10’ cycles)
+Thickness (pm) and Behavior Type
+Metal Form’
+I (bad) II (intermediate) III (good)
+Gold and Gold Alloys
+AU ’ Solid >lOOO
+AU Clad 1.25 3.8, 7.5
+AU Clad 0.751Pd
+AU Clad 0.75160Pd 40Ag
+Au Electrodeposit, O.Z%Co 0.62 3.3
+Au Electrodeposit,soft/Ru 0.510.5
+99Au 1 Co Clad 2.5
+98Au 2Ni Clad 2.5
+90Au IONi Clad 1.8
+75Au 25Cu Clad 2.5
+70Au 30Ag Clad 1.25, 7.5
+69Au 25Ag 6P1 Clad 3.8
+55Au 39Ag 3Cd 3111. Clad 1.23
+40Au 36Pd 24Ag Clad 1.25 7.5
+Palladium and Palladium Alloys
+Pd Solid >I000
+Pd Clad 1.25, 3.8, 5.0, 7.5
+Pd Electrodeposit 2.5
+80Pd 20Au Clad 1.25, 7.5
+8OPd 20Ni Electrodeposit 2.5
+60Pd 40Au Clad 1.25, 7.5
+60Pd 40Ag Clad 1.25, 3.8, 7.5
+50Pd 50Ni Electrodeposit 2.5
+48Pd 32Ag 20Au Clad 1.25 3.8, 7.5
+Silver and Silver Alloys
+Ag Solid 1.5 >I000
+Ag Clad 1.5 7.5
+92Ag8Sn Clad 1.5. 7.5
+75Ag 25Pd Clad 1.5 7.5
+75Ag 23Pd 2Sn Clad 1.5 7.5
+75Ag 17Pd 8Sn C!ad 1.5 7.5
+60Ag 40Pd Clad 4.0
+Other Metals
+Rh Solid >lOOO
+RU Solid >lOOO
+RU Electrodeposit 1 .o
+Notes: ’ Electrodeposits on a Ni underplate, except where indicated by slash (I).
+Clad metals on Ni interliner, except where indicated by slash (I).
+2.15,000 cycles lo attain IOmR.
+s 20,000 cycles to attain IOmR.
+I
+(a) (b) 0.1 mm ’
+Fig. 9. Specimens from fretting (a) solid palladium rider versus (b) gold flat
+(3.8.ym cladding). Gold has transferred to the palladium, making the
+system all-gold; there is little wear debris. Type III (good) contact
+resistance behavior: 50 g, 20-pm wipe, lo5 cycles.
+Authorized licensed use limited to: SOUTHWEST JIAOTONG UNIVERSITY. Downloaded on April 08,2026 at 07:36:04 UTC from IEEE Xplore. Restrictions apply.
+
+--- Page 10 (mid 50%) ---
+
+96
+IEEE TRANSACTIONS ON COMPONENTS, HYBRIDS, AND MANUFACTURING TECHNOLOGY, VOL. CHMT-8,.NO. 1, MARCH 1985
+may be possible to design electronic connectors with reliable
+all-palladium contacts. Systems having DG R156 on one
+member are superior to all-palladium contacts from 50 to 200
+g 0%. lW3N.
+B. Environmental
+The frictional polymer-forming tendencies of various or-
+ganic vapors in palladium-palladium fretting were studied by
+Hermance and Egan [8] and to a limited degree by other
+workers [40]-[42]. Most organics can form polymers, includ-
+ing those that outgas from the plastic materials of construction
+of electronic components [57].
+The effect of humidity and inorganic air pollutants on the
+contact resistance of fretting electrical contacts has not been
+systematically studied. However, one ‘investigator [23] who
+fretted tin alloy coated contacts in 0.2 percent SO2 found that
+the rate of degradation was similar to that in room air.
+The possible relationship of contact resistance changes due
+to fretting on temperature has not been explored.
+C. Contact Geometry
+b Contact geometry is claimed [23] to affect the rate of contact
+resistance change of fretting tin alloy plated surfaces. Contacts
+having a 90”’ or 120“ wedge shape were compared to domed
+contacts when mated to tin alloy plated flats. Motion was
+Fig. 18. Contact resistance from fretting of (a) solid palladium and (b) DG mechanically or thermally forced at right angles to the line of
+R-156 mated to palladium electroplate as a function of load. Palladium contact of the wedge. It was found that the contact resistance
+electroplate was 1.5~pm thick on 1.25pm nickel. Data are worst-case
+of the wedge contacts remained stable for more cycles of
+results from four runs at each condition. Contact resistance was stable at
+200 g, especially with DG R-156, compared to runs at lower load: 20$m fretting than domed contacts. In order to understand these
+wipe. results, work is necessary to determine the influence of contact
+shape
+
+--- Page 13 (mid 70%) ---
+
+99
+ANTLER: CONTACT FRETTING IN ELECTRICAL CONNECTORS
+compared. The surface treated with the 20percent’polypheny-
+lether solution is bright, whereas the comparable contact
+coated with J-percent polyphenylether is oxide covered, much
+like surfaces from unlubricated fretting (Fig. 7). It is recom-
+mended that thick organic coatings be used on base metal
+contacts which are used at fretting conditions. Such coatings
+also are able to reduce the instability of the contact resistance
+of gold versus solder, particularly when fretting distances are
+small [48].
+-ad--.J -
+VII. TRANSFER, WEAR, FILM FORMATION AND
+20% Mineral Oil CONTACT RESISTANCE
+A. Summary of Physical Processes
+loo 10’ 102 103 104 lo5 1
+Cycles Contact resistance changes during fretting by a variety of
+Fig. 23. Contact resistance versus fretting cycles for 6OSn4OPbv ersus SnPb processes involving transfer, metal removal, and chemical
+plated contacts. Flats lubricated by immersion and withdrawal from 5-, transformatiohs at the surface. Many of these processes have
+lo-, and 20-percent solutions of U.S.P. mineral oil in a volatile solvent.
+been cited in preceding sections, but it is useful to summarize
+The thicker the lubricant layer, the greater the stability of contact
+resistance: 50 g, 20-pm wipe. them in order to unify this treatment of contact behavior.
+Important examples of fretting include the following.
+a) Identical contact metals; itonfilm-forming (e.g., gold
+versus gold). Gold and high karat gold contacts form little
+film and, except for electrodeposits containing transition metals
+that come from gold cyanide baths [58], are particularly prone
+to transfer and back transfer. Transfer metal becomes work-
+hardened and few loose wear particles are produced, espe-
+cially with the ductile wrought forms of this metal.
+Contact resistance remains relatively, stable during fretting
+and may even fall as the area of contact grows.
+(a) b) Identical basec ontact metals; fretting corrosion (e.g.,
+tin-lead solder versus 
+
+### LAST 3 PAGES (Discussion/Conclusion)
+
+
+--- Page 16 ---
+
+102 IEEE TRANSACTIONS ON COMPONENTS. HYBRIDS, AND MANUFACTURING TECHNOLO6Y. VOL. CHMT-8, NO. 1, MARCH 1985
+is not predominantly sheet-like, which implies that much of it 8) The smaller the fretting rate, the fewer the number of
+is the result of the loosening of particles that had earlier cycles for base metals to attain a given increase of contact.
+transferred between members. resistance and, with catalytic metals, the lower the vapor
+It is likely that fretting with adhesive transfer of gold environmental concentration of organics which can produce:
+persists until the gold plate has worn away. There may then be significant amounts of frictional polymers.
+a short interval during which transfer continues, with metallic 9) The longer the Wipe, the more unstable will the contact
+copper from the flat now, being involved. Oxide soon builds resistance be with both fretting corrosion and friction polymer-
+up, however, during which the rate of adhesive transfer izing systems.
+diminishes to zero. Delamination wear would be expected to 10) Increasing contact normal load tends to stabilize contact
+become increasingly significant during this phase. resistance, especially with friction polymerizing metals.
+11) Contact resistance is less variable at a high open circuit
+ViII. SUMMARY AND CONCLUSIONS
+voltage due to the fritting of insulating films. However,
+1) The contacts of electrical connectors can fret due to resistive heating can also occur, especially in high-current
+external vibrations, ambient thermal fluctuations, or electro- contacts, which may lead to early contact failure.
+magnetic forces induced by ac current between parallel 12) Contact resistance transients during fretting may be
+conductors. significantly higher than contact resistance at rest. Contact
+2) Base metal contacts rapidly oxidize and produce debris resistance across the wear track is variable when the surfaces are
+which, due to the small amplitude of movement, tends to covered with fretting films, and tends to be at a maximum at or
+accumulate in the contact zone. As a consequence, the contact near the ends of the track due to the accumulation of insulating
+resistance increases. Contact resistance field failures have solids at these locations.
+been reported for connectors with tin and tin-lead solder- 13) Lubricants can stabilize contact resistance by retarding
+coated contacts. the rate of wear’ of thin noble metals on film-forming
+3) Palladium, rhodium, ruthenium, and several other substrates, by dispersing frictional polymers (lubricants also
+contact metals and their alloys catalyze the formation of contribute to polymer build-up), and. with .base metals by
+frictional polymers which originate in adsorbed organic air shielding the surfaces and wear debris from the environment,
+pollutants. However, unlike fretting corrosion, the contact thereby reducing the oxidation rate. The amounts of lubricant,
+surfaces experience little or no wear. such as polyphenylethbr, necessary for a high level of
+4) Gold forms little polymer and is a preferred contact effectiveness ranges from about 0.5 percent for wear reduc-
+material for electronic connectors. Palladium-silver and palla- tion, to about 2 percent in frictional poljrmerization, to about
+dium-silver-gold alloys, such as 60Pd40Ag and DG R-156, 20 percent in the fretting corrosion case. These values are the
+are also good connector contact materials at fretting condi- weight percent of lubricant dissolved in a volatile carrier such
+tions . as 1 ,l ,l-trichloroethane, which is used tp coat the contact by
+5) Contact resistance is determined by the composition of immersion and withdrawal. Lubricants aie used commercially
+the interface. Composition changes during fretting with to alleviate fretting corrosion problems ‘with tin and solder
+dissimilar metals due to transfer, wear, and film formation. In coated connectors.
+general, the direction of net metal movement is from soft to 14) The extensive laboratory modeling studies of contact
+hard surfaces. Gold mated to a harder material, such as metals which are discussed in this paper have’shown that some
+palladium, therefore becomes all-gold and contact resistance materials are preferred for connector usage from the fretting
+tends to remain low. Gold alloys which are harder than point of view, There are, of course, other factors which must
+palladium, such as 75Au25Cu, experience a transfer of be considered in materials selection such as their cost,
+palladium, and the contact becomes all-palladium with a corrosion stability, and resistance to mechanical wear. Some
+,consequent rise of contact resistance. The gold versus tin and of the poorer performing materials may be satisfactory for
+gold versus tin-lead solder combinations become all-base some applications depending on connector design, actual
+metal, and contact resistance may degrade even more rapidly service conditions, .expected lifetimes, and contact resistance
+than tin-tin or solder-solder contacts due to a greater difficulty changes which the ‘electrical circuit can tolerate. It is recom-
+which asperities of these dissimilar metal systems have in mended that before contact materials which perform poorly in
+fracturing oxide to reestablish clean metal contact. The poorer modeling studies are used, extensive evaluations of connector
+behavior of tin and solder contacts mated to gold has been reliability using the material be performed.
+observed in connectors in field service.
+REFERENCES
+6) A thin layer of a contact metal may wear out due to
+[l] M. Antler and M. H. Drozdowicz, “Fretting corrosion of gold plated
+fretting, especially in the absence of lubricant, and the contact
+connector contacts,” Wear, vol. 74, pp. 27-30, 1981-1982.
+resiStance changes, to that characteristic of the underlying [2] W. B.. Fagerstrom and E. T. Nicotera, “Fretting corrosion in
+tietal . connectors,” in Proc. Connectors and Interconnections Symp.,
+Philadelphia, PA: Electronic Connector Study Group, Inc., 1981, pp.
+7) Hard underplatings, such as nickel, and hard substrates
+303-312.
+may increase the durability of gold platings at fretting [3] E. M., Bock and J. H. Whitley, “Fretting corrosion in electric
+conditions. contacts,” in Proc. Helm Seminar on Electrical Contacts, Chicago:
+Authorized licensed use limited to: SOUTHWEST JIAOTONG UNIVERSITY. Downloaded on April 08,2026 at 07:36:04 UTC from IEEE Xplore. Restrictions apply.
+
+--- Page 17 ---
+
+103
+ANTLER: CONTACT FRETTING IN ELECTRICAL CONNECTORS
+Illinois Inst. Technol., 1974, pp. 128-138. WI W. 0. Freitag, “Wear, fretting and the role of lubricants in edge card
+r41 P. J. Thiesen and K. A. Forsell, “Connector dependent fretting connectors,” in Proc. Holm Seminar on Electrical Contacts,
+corrosion test system, ” in Proc. Helm Conf. Electrical Contacts, Chicago: Illinois Inst. Technol., 1975, pp. 17-23.
+Chicago: Illinois Inst. Technol., 1979, pp. 109-115. [271 W. A. Crossland and P. M. K. Murphy, “The formation of insulating
+PI J. L. Johnson and L. E. Moberly, “Separable electrical-power contacts organic films on palladium-silver contact alloys,” IEEE Trans. Parts,
+involving aluminum bus bars, ” in Proc. Helm Seminar on Electrical Hybrids, Packaging, vol. PHP-10, no. 1, pp. 64-73, 1977.
+Contacts, Chicago: Illinois Inst. Technol., 1975, pp. 53-59. WI M. Antler, “Fretting of electrical contacts,” in Materials Evaluation
+WI J. J. Mottine and B. T. Reagor, “Investigation of fretting corrosion at Under Fretting Conditions, Special Technical Publication, STP
+dissimilar metal interfaces in socketed IC device applications,” in 780, S. R. Brown, Ed. Philadelphia: ASTM, 1982, pp. 68-85.
+Proc. Helm Conf. Electrical Contacts, Chicago: Illinois Inst. [291 “Standard methods for measuring contact resistance of electrical
+Technol., 1983, p. 61-71. connections (Static Contacts),” B 539-80, Am. Sot. for Testing and
+L71 J. H. Whitley, “Investigation of fretting corrosion phenomena in Materials, Philadelphia.
+electric contacts,” in Proc. 8th Int. Conf. EleGtrical Contact [301 M. Antler, “Fretting of electrical contacts: An investigation of
+Phenomena, Tokyo, 1976, pp. 659-665. palladium mated to other materials,” Wear, vol. 81, pp. 159-173,
+PI H. W. Hermance and T. F. Egan, “Organic deposits on precious metal 1982.
+contacts,” Bell Syst. Tech. J., vol. 37, pp. 739-777, 1958. [311 E. Rabinowicz and S. W. Webber, “The formation of frictional
+r91 H. J. Keefer and .R. H. Gumley, “Relay contact behavior under polymers on noble metal surfaces,” in Proc. 11th Znt. Conf.
+noneroding conditions,” Bell Syst. Tech. J., vol. 37, pp. 778-814, Electrical Contact Phenomena, Berlin, West Germany, 1982, pp. 98-
+1958. 107.
+WI E. S. Sproles, “A comparison of Pd-Pd and Pd-Au connector contacts r321 W. H. Abbott, “Frictional polymer formation on precious metal
+in air and toluene saturated air, ” in Proc. Connectors and Zntercon- alloys, ” in Proc. Ho/m Conf. Electrical Contacts, Chicago: Illinois
+nections Symp., Philadelphia, 1981, pp. 267-280. Inst. Technol., 1979, pp. 11-16.
+Ull G. W. Mills, “Preliminary evaluation of DIP/socket connection [331 W. H. Abbott and W. E. Campbell, “Frictional polymer formation on
+reliability,” IEEE Trans. Components, Hybrids, Manuf. Technol., precious metals-Experimental observations,” in Proc. 9th Znt. Conf.
+vol. CHMT-2, no. 4, pp. 476-489, 1979. Electrical Contact Phenomena, Chicago: Illinois Inst. Technol, 1978,
+WI A. Fairweather, F. Lazenby, and A. E. Parker, “Development of pp. 359-362.
+resistance and microphonic noise at a disturbed contact,” in Proc. 2nd r341 T. R. Long and K. F. Bradford, “Contact resistance behavior of the j
+Znt. Conf. Electrical Contact Phenomena, Graz, Austria, 1964, pp. 6OPd40Ag alloy in tarnishing environments,” in Proc. Helm Seminar
+316-338. on Electrical Contacts, Chicago: Illinois Inst. Technol., 1975, pp.
+I131 W. H. Abbott and J. H. Whitley, “The lubrication and environmental 145-154.
+protection of alternatives to gold for electronic connectors,” in Proc. [351 C. A. Haque and M. Antler, “Atmospheric corrosion of clad palladium
+Holm Seminar on Electrical Contacts,” Chicago: Illinois Inst. and palladium silver alloys: Film growth and contamination effects,”
+Technol., 1975, pp. 9-16. Corrosion Sci., vol. 22, no. 10, pp. 939-949, 1982.
+[I41 M. Antler, “Gold connector contacts: Developments in the search for [361 P. Capp and A. Epstein, “An evaluation of palladium silver inlay as an
+alternate materials,” IEEE Trans. Parts, Hybrids, Packaging, vol. alternative to gold plated BeCu spring clips used in screw machine DIP
+11, pp. 216-220, 1975. sockets,” in Proc. Nat. Electronic Packaging Co&, 1982, pp. 238-
+v51 M. Antler and E. S. Sproles, “Effect of fretting on the contact 252.
+resistance of palladium,” IEEE Trans. Components, Hybrids, r371 F. I. Nobel, “Electroplated palladium silver alloys,” in Proc. 12th
+Man& Technol., vol. CHMT-5, no. 1, pp. 158-166, 1982. Znt. Conf. Electrical Contact Phenomena, Chicago: Illinois Inst.
+WI E. S. Sproles, “The effect of frictional polymer on the performance of Technol., 1984, pp. 137-154.
+palladium connector contacts,” in Proc. Electronic Components [381 H. Harmsen and H. Thiede, “Precious metal alloys as wear resistant
+Conf., 1980, pp. 317-325. contact materials for connectors, ” in Proc. Connector Symp., Cherry
+u71 W. H. Abbott, “Time distribution of intermittents versus contact Hill, NJ: Electron Connector Study Group, Oct. 19-20, 1977, pp.
+resistance for tin-tin connector interfaces during low amplitude 392-402.
+motion,” in Proc. Holm Conf. Electrical Contacts, Chicago: Illinois [391 F. E. Bader, “Diffused gold R156-A new inlay contact material for
+Inst. Technol., 1983, pp. 55-59. Bell System connectors, ” in Proc. IZth Znt. Conf. Electric Contact
+r181 W. H. Abbott and R. L. Schreiber, “Dynamic contact resistance of Phenomena, Berlin, West Germany, 1982, pp. 133-137.
+gold, tin, and palladium connector interfaces during low amplitude 1401 S. W. Chaikin, “On frictional polymer,” Wear, vol. 10, pp. 49-60,
+motion,” in Proc. Holm Conf. Electrical Contacts, Chicago: Illinois 1967.
+Inst. Technol., 1981, pp. 211-219. [411 W. E. Campbell and R. E. Lee, “Polymer formation on sliding metals.
+u91 H. S. Blanks, “Detection and accelerated testing of vibration-induced in air saturated with organic vapors,” ASLE Trans., vol. 5, pp. 91-
+connector wear,” in Proc. Holm Conf. Electrical Contacts, Chicago: 104, 1962.
+Illinois Inst. Technol., 1983, pp. 45-53. ~421 B. T. Reagor and L. Seibles, “Structural analysis of deuterated and
+PO1 M. Braunovic, N. S. McIntyre, W. J. Chauvin, and I. Aitchison, nondeuterated frictional polymers using Fourier transform infrared
+“Surface analysis of fretting damage in electrical contacts of aluminum spectroscopy and pyrolysis gas chromatography/mass spectroscopy,”
+with different contact materials,” in Proc. Hofm Conf. Electrical IEEE Trans. Components, Hybrids, Manyf. Technol. I vol. CHMT-
+Contacts, Chicago: Illinois Inst. Technol., 1983, pp. 231-242. 4, no. 1, pp. 102-108, 1981.
+WI M. Braunovic, “Effect of fretting on the contact resistance of r433 M. Antler, “Effect of lubricants on frictional polymerization of
+aluminium with different contact materials,” IEEE Trans. Compo- palladium electrical contacts,” ASLE Trans, vol. 22, no. 3, pp. 376-
+nents, Hybrids, Man& Technol., vol. CHMT-2, no. I, pp. 25-31, 380, 1983.
+1979. WI M. Antler, “Organometallics in lubrication,” Znd. Eng. Chem., vol.
+WI H. Kongsjorden, J. Kulsetas, and J. Sletbak, “Degradation of electrical 51, pp. 753-758, 1959.
+contacts caused by oscillatory micromotion between the contact r451 M. Antler, “The lubrication of gold,” Wear, vol. 6, pp. 44-65, 1963.
+members,” in Proc. 9th Znt. Conf. Electrical Contact Phenomena, I461 F. H. Reid, “Palladium plating-Processes and applications in the
+Chicago: Illinois Inst. Technol., 1978, pp. 87-92. United Kingdom,” Plating, vol. 52, pp. 531-539, 1965.
+~231 S. M. Garte, “The effect of design on contact fretting,” in Proc. 1471 D. T. Napp, “Substitution of palladium for gold in IBM products,” in
+Helm Seminar on Electrical Contacts, Chicago: Illinois Inst. Proc. Fifth Prating in the Electronic Industries Symp., New York:
+Technol., 1976, pp. 65-70. American Electroplaters’ Society, 1975, pp. 28-33.
+[241 D. Gvurina and E. F. Smith, “A laboratory study of the electrical [481 M. Antler, “Fretting corrosion of solder-coated electrical contacts,”
+properties of copper alloys in electric contact applications,” in Proc. IEEE Trans. Components, Hybrids, Man& Technol., vol. CHMT-
+Ho/m Conf. Electrical Contacts, Chicago: Illinois Inst. Technol., 7, no. 1, pp. 129-138, 1984.
+1980, pp. 85-93. [491 J. R. Osias and J. H. Tripp, “Mechanical disruption of surface films on
+WI W. 0. Freitag, “Lubricants for separable connectors,” in Proc. Holm metals,” Wear, vol. 9, pp. 388-397, 1966.
+Seminar on Electrical Contacts, Chicago: Illinois Inst. Technol., [501 J. B. P. Williamson, “The microworld of the contact spot,” in Proc.
+1976, pp. 57-63. Ho/m Conf. Electrical Contacts, Chicago: Illinois Inst. Technol.,
+Authorized licensed use limited to: SOUTHWEST JIAOTONG UNIVERSITY. Downloaded on April 08,2026 at 07:36:04 UTC from IEEE Xplore. Restrictions apply.
+
+--- Page 18 ---
+
+104
+IEEE TRANSACTIONS ON COMPONENTS, HYBRIDS, AND MANUFACTURING TECHNOLOGY, VOL. CHMT-8, NO. 1, MARCH 1985
+1981, pp. l-20. Trans. Components, Hybrids, Manuf. Technol., vol. CHMT-7, no.
+[511 T. Sato, Y. Matsui, M. Okada, K. Murakawa, and Z. Henmi, 4, pp. 363-369, 1984.
+“Palladium with a thin gold layer as a sliding contact material,” IEEE 1561 M. Antler and M. H. Drozdowicz, “Wear of gold electrodeposits:
+Trans. Comoonents. Hvbrids. Manuf. Technol.. vol. CHMT4. no. Effect of substrate and of nickel underplate,” Bell Syst. Tech. J., vol.
+1, pp. 10-14, 1981: - ” 58, no. 2, pp. 323-349, 1979.
+[521 H. Grossmann and M. Huck, “Tribological studies of electroplated [571 W. A. Crossland, P. M. K. Murphy, and I. A. Murdoch, “The
+sandwich layers on connectors, ” in Proc. 10th Znt. Electrical Contact evolution of organic vapors from plastic materials associated with
+Phenomena, Vol. I, Budapest, 1980, pp. 401-411. electromechanical relays,” IEEE Trans. Parts, Hybrids, Packaging,
+1531 1. H. Whitley, I-Y. Wei, and S. Krumbein, “A cost-effective, high vol. PHP-10, no. 1, pp. 60-64, 1974.
+performance alternative to conventional gold plating on connector [581 M. Antler, “Sliding‘ wear of metallic contacts,” IEEE Trans.
+contacts,” in Proc. Electronic Components Conf., Orlando, FL, Components, Hybrids, Manuf, Technol., vol. CHMT-4, no. 1, pp.
+1983, pp. 404-417. 15-29, 1981.
+[541 G. J. Russ, “A comparative study of electroplated palladium as a [591 N. P. Suh et al., “The delamination theory of wear,” Wear, vol. 44,
+contact finish,” in Proc. Electronic Components Conf., Orlando, pp. l-62, 1977; 12 papers.
+FL, 1983, pp. 394-399. WI I-M. Feng and B. G. Rightmire, “The mechanism of fretting,”
+1551 M. Antler, “Effect of fretting on the contact resistance of palladium Lubrication Eng., vol. 9, pp. 134-136, 158, 1953.
+having a gold flash, cobalt gold electroplate, and DG R156,” ZEEE
+Authorized licensed use limited to: SOUTHWEST JIAOTONG UNIVERSITY. Downloaded on April 08,2026 at 07:36:04 UTC from IEEE Xplore. Restrictions apply.

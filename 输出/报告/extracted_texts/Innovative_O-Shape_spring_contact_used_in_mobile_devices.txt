@@ -1,0 +1,41 @@
+FILE: Innovative_O-Shape_spring_contact_used_in_mobile_devices.pdf
+PAGES: 4
+
+Innovative O-Shape Spring Contact Used in Mobile
+Devices
+Ye-Hai Bi, Wilson Wu, Joe Zhou
+Shenzhen Sunway Communication Co., Ltd.
+Building 9, Changxing High-Tech Indsutrial Park, Shayi Wan’an Rd.,
+Shajing, Bao’an District, Shenzhen, P.R.China, Zip 518104
+jeff.bi@sz-sunway.com
+wilson.wu@sz-sunway.com
+joe.zhou@sz-sunway.com
+Abstract— A kind of innovative O-Shape spring contact with performance especially in high frequency, better
+benefits to both mechanical and electronic applications is
+consistency and stability for mass production etc.
+presented. It has lower RF impedance which is good for EMC
+connection and better current distribution which is good for The pogo pin is less used in mobile device designs
+antenna efficiency when used for antenna feeding and grounding. nowadays due to three reasons. First, the whole
+The less stress and larger spring force is helpful to the stability in
+structure of pogo pin design is less stable than C-
+mass production. Simulations and measurements in real
+applications are conducted. The promising results are shown as Clip and O-Clip spring contact. When the direction
+well. of the force onto pogo pin changes a little, the
+current path of the pogo may change, which will
+I. INTRODUCTION
+result in unstable electronic performance. Second,
+A spring contact [1] is normally used to connect
+the cost of pogo pin is higher than other universal
+two circuits and it is widely used in mobile device
+spring contacts because of the complex structure
+systems, for example, antenna feeding and
+and the customized design. Third, the life time of
+grounding connection, battery power connection,
+pogo pin is shorter than the C-Clip and O-Clip
+loud speaker connection to circuit and so on. There
+spring contacts. Now the C-Clip and O-Clip are
+are three types of contacts: pogo pin [2], C-shape
+widely used as they are more universal and cost
+spring contact(C-Clip) [3~6] and O-shape spring
+effective, and they canbe series standardized parts.
+contact(O-Clip) [7], as sho
